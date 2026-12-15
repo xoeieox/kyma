@@ -1,0 +1,205 @@
+[
+  {
+    "id": "alert",
+    "name": "Alert",
+    "description": "how or why they acquired the talent they can have it. You are keenly aware of your surroundings and virtually impossible Foci usually come in two levels, though some have only one. The to take unaware. first time a Focus is chosen, the benefits of the first level are gained.",
+    "level_1": "Gain Notice as a bonus skill. You cannot be surprised, nor The second time it\u2019s chosen, the benefits of the second level are added can others use the Execution Attack option on you. If the GM rolls to those of the first. initiative by sides, you can add a +1 bonus to your side\u2019s initiative roll, A new character may choose one Focus of any kind. Warriors though multiple Alert PCs don\u2019t stack this bonus. If you roll initiative and Partial Warriors may select another combat-related Focus, and individually, you can roll it twice and take the better result. Experts and Partial Experts may select another non-combat-related",
+    "level_2": "You always act first in a combat round unless someone else Focus. If a Focus is ambiguous, the GM decides whether or not it falls involved is also this Alert. into a particular category for the PC."
+  },
+  {
+    "id": "armored_magic",
+    "name": "Armored Magic",
+    "description": "Usable only by Mage heroes who would otherwise be prevented from casting spells or using arts while armored, this Focus reflects special training in channeling magic through the hindering materials of conventional armor.",
+    "level_1": "You can cast spells or use arts while wearing armor that has an Encumbrance value of no more than two. You can use a shield while casting, provided your other hand is empty for gesturing.",
+    "level_2": "You can cast spells while wearing armor of any Encum- brance. You\u2019ve also learned to cast spells while both your hands are full, though not bound."
+  },
+  {
+    "id": "armsmaster",
+    "name": "Armsmaster",
+    "description": "You have an unusual competence with thrown weapons and melee attacks. This Focus' benefits do not apply to unarmed attacks or non-thrown projectile weapons.",
+    "level_1": "Gain Stab as a bonus skill. You can Ready a Stowed melee or thrown weapon as an Instant action. You may add your Stab skill level to a melee or thrown weapon's damage roll or Shock damage, assuming it has any to begin with.",
+    "level_2": "The Shock from your melee attacks always treats the target as if they have AC 10. Gain a +1 bonus to hit with all thrown or melee attacks."
+  },
+  {
+    "id": "artisan",
+    "name": "Artisan",
+    "description": "You have remarkable gifts as a crafter and can often improvise tech- niques even in fields unrelated to your usual background. You are able to create mods for equipment even if you are not an Expert.",
+    "level_1": "Gain Craft as a bonus skill. Your Craft skill is treated as one level higher, up to a maximum of 5, for purposes of crafting and maintaining mods. Mods you build require one fewer unit of arcane salvage, down to a minimum of one. Your Craft skill is applicable to any normal crafting profession\u2019s work, allowing you to fashion their wares without penalty.",
+    "level_2": "The first mod you add to an item requires no Maintenance and only half the silver piece cost usually required. This benefit is in addition to the benefits of installing a mod in masterwork gear you build. You automatically succeed at any attempt to build masterwork gear, and once per month you can reduce a created mod\u2019s salvage cost by one further unit, down to a minimum of zero. 1.6.0 foCi"
+  },
+  {
+    "id": "assassin",
+    "name": "Assassin",
+    "description": "You are practiced at sudden murder, and have certain advantages in carrying out an Execution Attack.",
+    "level_1": "Gain Sneak as a bonus skill. You can conceal an object no larger than a knife from anything less invasive than a strip search. You can draw or produce this object as an On Turn action, and your point-blank thrown or melee attacks made during a surprise round with it cannot miss the target.",
+    "level_2": "You can take a Move action on the same round as you make an Execution Attack, closing rapidly with a target before you attack. You may split this Move action, taking part before and part after the attack. This movement happens too quickly to alert a victim or be hindered by bodyguards."
+  },
+  {
+    "id": "authority",
+    "name": "Authority",
+    "description": "Through wide travel, careful observation, or extensive study, you\u2019ve You have an uncanny kind of charisma about you, one that makes obtained a wide experience of the cultures of your region and an abil- others instinctively follow your instructions and further your causes. ity to navigate their customs, laws, and languages. You know what to At level 1, this is a knack of charm and personal magnetism, while do and say to impress others with the reasonableness of your wishes. level 2 might suggest latent magical powers or an ancient bloodline",
+    "level_1": "Gain Connect as a bonus skill. You can fluently speak all the of sorcerous rule. Where this Focus refers to followers, it means NPCs common languages of your native region and convey at least basic who have voluntarily chosen to be in your service. PCs never count information in the uncommon or esoteric ones. You can learn a new as followers. language with only a week\u2019s practice with a native speaker. Once Level 1: Gain Lead as a bonus skill. Once per day, you can make per game day, your polished ways automatically gain a minor favor a request from an NPC who is not openly hostile to you, rolling a from an NPC that would not put them to significant expense or risk, Cha/Lead skill check at a difficulty of the NPC\u2019s Morale score. If assuming the NPC isn\u2019t hostile to you. you succeed, they will comply with the request, provided it is not",
+    "level_2": "Once per game session, reroll a failed social skill check as significantly harmful or extremely uncharacteristic. you use your cultural knowledge to push your interlocutor toward Level 2: Those who follow you are fired with confidence. Any NPC the desired result. being directly led by you gains a Morale and hit roll bonus equal to your Lead skill and a +1 bonus on all skill checks. Your followers"
+  },
+  {
+    "id": "close_combatant",
+    "name": "Close Combatant",
+    "description": "applies retroactively if you take this Focus after first level. You auto- You\u2019ve had all too much practice at close-in fighting and desperate matically stabilize if Mortally Wounded, provided you have not been struggles with drawn blades. You\u2019re extremely skilled at avoiding incinerated, dismembered, or otherwise torn apart. injury in melee combat, and at level 2 you can dodge through a Level 2: The first time each day that you are reduced to zero hit melee scrum without fear of being knifed in passing. points by an injury, you instead survive with one hit point remaining.",
+    "level_1": "Gain any combat skill as a bonus skill. You can use knife- This ability can\u2019t save you from large-scale, instantly-lethal trauma. sized thrown weapons in melee without suffering penalties for the proximity of melee attackers. You ignore Shock damage from melee assailants, even if you\u2019re unarmored at the time, but invoking this benefit disrupts any spellcasting you might do that round due to the need for violently active evasion.",
+    "level_2": "The first time each day that you are reduced to zero hit melee scrum without fear of being knifed in passing. points by an injury, you instead survive with one hit point remaining. Level 1: Gain any combat skill as a bonus skill. You can use knife- This ability can\u2019t save you from large-scale, instantly-lethal trauma. sized thrown weapons in melee without suffering penalties for the proximity of melee attackers. You ignore Shock damage from melee assailants, even if you\u2019re unarmored at the time, but invoking this benefit disrupts any spellcasting you might do that round due to the need for violently active evasion. Level 2: The Shock damage from your melee attacks treats all targets as if they were AC 10. The Fighting Withdrawal combat action is treated as an On Turn action for you and can be performed freely. 1.6.0 foCi"
+  },
+  {
+    "id": "connected",
+    "name": "Connected",
+    "description": "You are practiced at sudden murder, and have certain advantages You\u2019re remarkably gifted at making friends and forging ties with the in carrying out an Execution Attack. people around you. Wherever you go, you always seem to know",
+    "level_1": "Gain Sneak as a bonus skill. You can conceal an object no somebody useful to your ends. larger than a knife from anything less invasive than a strip search. Level 1: Gain Connect as a bonus skill. If you\u2019ve spent at least a week You can draw or produce this object as an On Turn action, and your in a not-entirely-hostile location, you\u2019ll have built a web of contacts point-blank thrown or melee attacks made during a surprise round willing to do favors for you that are no more than mildly illegal. You with it cannot miss the target. can call on one favor per game day and the GM decides how far",
+    "level_2": "You can take a Move action on the same round as you they\u2019ll go for you. make an Execution Attack, closing rapidly with a target before you Level 2: Once per game session, if it\u2019s not entirely implausible, you attack. You may split this Move action when making an Execution meet someone you know who is willing to do modest favors for you. Attack, taking part of it before you murder your target and part of it You can decide when and where you want to meet this person, but afterwards. This movement happens too quickly to alert a victim or the GM decides who they are and what they can do for you. to be hindered by bodyguards."
+  },
+  {
+    "id": "cultured",
+    "name": "Cultured",
+    "description": "Through wide travel, careful observation, or extensive study, you've obtained a wide experience of the cultures of your region and an ability to navigate their customs, laws, and languages.",
+    "level_1": "Gain Connect as a bonus skill. You can fluently speak all the common languages of your native region and convey at least basic information in uncommon ones. You can learn a new language with only a week's practice with a native speaker. Once per game day, your polished ways automatically gain a minor favor from a non-hostile NPC.",
+    "level_2": "Once per game session, reroll a failed social skill check as you use your cultural knowledge to push your interlocutor toward compliance. This reroll can be attempted only once per check."
+  },
+  {
+    "id": "deadeye",
+    "name": "Deadeye",
+    "description": "or other Foci that add a skill\u2019s level to your damage or Shock.",
+    "level_1": "Gain Stab as a bonus skill. You can Ready a Stowed melee or thrown weapon as an Instant action. You may add your Stab skill level to a melee or thrown weapon\u2019s damage roll or Shock damage, assuming it has any to begin with.",
+    "level_2": "The Shock from your melee attacks always treats the target as if they have AC 10. Gain a +1 bonus to hit with all thrown or melee attacks."
+  },
+  {
+    "id": "developed_attribute",
+    "name": "Developed Attribute",
+    "description": "Level 2: Your henchmen are remarkably loyal and determined, and Your hero has a remarkable degree of development to one or more will fight for you against anything but clearly overwhelming odds. of their attributes. This may be derived from an eldritch bloodline, Whether through natural competence or their devotion to you, they\u2019re native brilliance, or sheer, stubborn determination. This Focus cannot treated as 2 HD combatants from their culture. You can make faithful be taken by heroes with the Mage or Partial Mage classes. henchmen out of skilled and highly-capable NPCs, but this requires",
+    "level_1": "Choose an attribute; its modifier is increased by +1, up to a that you actually have done them some favor or help that would maximum of +3. The actual score does not change, but the modifier reasonably earn such fierce loyalty. increases, and may increase again if later advancement improves the attribute enough. You can choose this Focus more than once to",
+    "level_2": "Your henchmen are remarkably loyal and determined, and Your hero has a remarkable degree of development to one or more will fight for you against anything but clearly overwhelming odds. of their attributes. This may be derived from an eldritch bloodline, Whether through natural competence or their devotion to you, they\u2019re native brilliance, or sheer, stubborn determination. This Focus cannot treated as 2 HD combatants from their culture. You can make faithful be taken by heroes with the Mage or Partial Mage classes. henchmen out of skilled and highly-capable NPCs, but this requires Level 1: Choose an attribute; its modifier is increased by +1, up to a that you actually have done them some favor or help that would maximum of +3. The actual score does not change, but the modifier reasonably earn such fierce loyalty. increases, and may increase again if later advancement improves the attribute enough. You can choose this Focus more than once to"
+  },
+  {
+    "id": "die_hard",
+    "name": "Die Hard",
+    "description": "You are exceptionally hard to kill. You cling to life with stubborn determination.",
+    "level_1": "Gain Exert as a bonus skill. You gain an extra 2 hit points per level. This bonus applies retroactively. You automatically stabilize if mortally wounded.",
+    "level_2": ""
+  },
+  {
+    "id": "diplomat",
+    "name": "Diplomat",
+    "description": "ic Grace high-quality armor. The benefits of this Focus don\u2019t stack with armor, Your skill at personal negotiations is enormous and uncanny. Some though Dexterity or shield modifiers apply. might even think it supernatural in nature.",
+    "level_1": "You have an innate Armor Class of 15 plus half your char- Level 1: Gain Convince as a bonus skill. You speak all the languages acter level, rounded up. common to your region of the world and can learn new ones to a",
+    "level_2": "Once per day, as an Instant action, you can shrug off any workable level in a week, becoming fluent in a month. Reroll 1s on single weapon attack or physical trauma inflicted by a foe. Envi- any skill check dice related to negotiation or diplomacy. ronmental damage, falling damage, or other harm that couldn\u2019t be Level 2: Once per day, silently consecrate a bargain; the target must forfended by strong armor cannot be resisted this way. make a Mental save to break the deal unless their life or something they love as much is imperiled by it. Most NPCs won\u2019t even try to"
+  },
+  {
+    "id": "gifted_chirurgeon",
+    "name": "Gifted Chirurgeon",
+    "description": "You have remarkable medical talents, able to save lives and treat injuries with a skill that borders on the miraculous.",
+    "level_1": "Gain Heal as a bonus skill. You may attempt to stabilize a mortally wounded companion as a Main Action rather than requiring ten minutes of work. Your first aid restores an additional hit die of healing beyond what would normally be recovered.",
+    "level_2": ""
+  },
+  {
+    "id": "henchkeeper",
+    "name": "Henchkeeper",
+    "description": "at an inanimate, non-creature target, you automatically hit unless you You have a distinct knack for picking up lost souls who willingly do roll a 2 on your Shoot skill check or the shot is physically impossible. your bidding. You might induce them with promises of money, pow- er, excitement, sex, or some other prize that you may or may not Dealmaker eventually grant. A henchman obtained with this Focus will serve You have an uncanny ability to sniff out traders and find good deals, in loyal fashion until clearly betrayed or placed in unacceptable licit or otherwise. Even those who might not normally be disposed danger. Henchmen are not \u201cimportant\u201d people in their society, and to bargain with you can sometimes be persuaded to pause and are usually marginal sorts, outcasts, the desperate, or other persons negotiate, if you have something they want. with few options.",
+    "level_1": "Gain Trade as a bonus skill. With a half hour of effort you You can use more conventional pay or inducements to acquire can find a buyer or seller for any good or service that can be traded additional henchmen, but these extra hirelings are no more loyal or in the community, legal or otherwise. Finding a marginally possible competent than your pay and treatment can purchase. service, like an assassin willing and able to target a king, or some Level 1: Gain Lead as a bonus skill. You can acquire henchmen within specific precious ancient artifact, may require an adventure if the 24 hours of arriving in a community, assuming anyone is suitable GM allows it at all. hench material. These henchmen will not fight except to save their",
+    "level_2": "Once per session, target a sentient who is not just then trying own lives, but will escort you on adventures and risk great danger to to kill you or your allies and make a request of it that it can compre- help you. Most henchmen will have the combat statistics of a normal hend. If it\u2019s at all plausible for it to make such terms, it will do so for a adult from their culture. You can have one henchmen at a time for price or favor it thinks you can grant, though the price for significant every three character levels you have, rounded up. You can release favors might be dear. henchmen with no hard feelings at any plausible time and pick them back up later should you be without a current henchman."
+  },
+  {
+    "id": "impervious_defense",
+    "name": "Impervious Defense",
+    "description": "Whether through uncanny luck, magical overprotection, or simply fantastic agility, you have an unusual capacity to resist attacks.",
+    "level_1": "Gain any combat skill as a bonus skill. While wearing armor of AC 15 or less, your base AC becomes 16.",
+    "level_2": "While wearing armor of AC 15 or less, your base AC becomes 18. Enemies attacking you cannot benefit from attack bonuses granted by Shock."
+  },
+  {
+    "id": "impostor",
+    "name": "Impostor",
+    "description": "break it. The deal must be for something specific and time-limited, You are exceedingly skilled at presenting yourself as something you and not an open-ended bargain. are not, including disguises, voice mimicry, and lightning-fast ward- robe changes. Some impostors rely on the acting skills of Perform, while others lean more to the nefarious tricks of Sneak. 1.6.0 foCi",
+    "level_1": "Gain Perform or Sneak as a bonus skill. Once per scene, against your poisons takes a penalty equal to your Heal skill. Your reroll any failed skill check or saving throw related to maintaining an ingested poisons count as an Execution Attack against unsuspecting imposture or disguise. Create one false identity of no great social im- targets, with Heal used for the Physical saving throw penalty and portance; you can flawlessly pretend to be that person, such that only 1d6 damage per level done on a success. Such poisons can be extremely persuasive proof can connect you with it. You can change non-lethal at your discretion. this identity with a week\u2019s worth of effort in building a new one.",
+    "level_2": "You can alter your clothing and armor such that a single Polymath Main Action lets you swap between any of three chosen appear- You have a passing acquaintance with a vast variety of practical skills ances. In addition to your original false identity, you can establish and pastimes, and can make a modest attempt at almost any exercise a new false identity in each city or significant community you spend of skill or artisanry. Note that the phantom skill levels granted by at least a day in. this Focus don\u2019t stack with normal skill levels or give a skill purchase discount. Only Experts or Partial Experts can take this Focus."
+  },
+  {
+    "id": "lucky",
+    "name": "Lucky",
+    "description": "",
+    "level_1": "Gain any one bonus skill. You treat all non-combat skills as Some fund of remarkable luck has preserved your life at least once if they were at least level-0 for purposes of skill checks, even if you in the past, and continues to give you an edge in otherwise hopeless lack them entirely. situations. This luck does not favor the already-blessed; this Focus can",
+    "level_2": "You treat all non-combat skills as if they were at least level-1 only be taken by a PC with at least one attribute modifier of -1 or less. for purposes of skill checks. Level 1: Once per week, a blow or effect that would otherwise have left you killed, mortally wounded, or rendered helpless somehow"
+  },
+  {
+    "id": "nullifier",
+    "name": "Nullifier",
+    "description": "You have an innate resistance to magic and can disrupt spellcasting in your vicinity.",
+    "level_1": "Gain Notice as a bonus skill. You can sense active magic within 30 feet. Once per scene, when targeted by a spell or magical effect, you may make a Mental save to negate it entirely.",
+    "level_2": ""
+  },
+  {
+    "id": "poisoner",
+    "name": "Poisoner",
+    "description": "You have a knowledge of poisons, venoms, and noxious substances. You can brew them from available materials and administer them with precision.",
+    "level_1": "Gain Heal as a bonus skill. You can identify poisons and their antidotes on sight or by symptom. Given ten minutes and access to common materials, you can create one dose of a basic poison (1d6 damage, onset 1 round, save negates). You can coat a weapon with poison as an On Turn action.",
+    "level_2": "You can create advanced poisons: paralytic (save or be paralyzed for 1d6 rounds), soporific (save or fall asleep for 1 hour), or lethal (2d6 damage per round for 3 rounds, save halves). You are immune to your own poisons."
+  },
+  {
+    "id": "rider",
+    "name": "Rider",
+    "description": "fails to connect or affect you. You make any rolls related to games Anyone with any level of Ride skill can fight competently on horseback of chance twice, taking the better roll. or keep their mount healthy. You have an almost supernatural bond Level 2: Once per session, in a situation of need or peril, you can with your steeds, however, and can push them beyond normal limits. trust to your luck and roll 1d6. On a 2 or more, something fortunate",
+    "level_1": "Gain Ride as a bonus skill. Your steeds all count as Morale will happen to further your goal, provide an escape from immediate 12 in battle, use your AC if it\u2019s higher than theirs, and can travel peril, or otherwise give you an advantage you need, if not immediate 50% further in a day than normal for their kind. You can intuitively victory. On a 1, the situation will immediately grow much worse, as communicate with riding beasts, gaining as much information from it the GM sees fit. as its intellect can convey.",
+    "level_2": "Once per session, in a situation of need or peril, you can with your steeds, however, and can push them beyond normal limits. trust to your luck and roll 1d6. On a 2 or more, something fortunate Level 1: Gain Ride as a bonus skill. Your steeds all count as Morale will happen to further your goal, provide an escape from immediate 12 in battle, use your AC if it\u2019s higher than theirs, and can travel peril, or otherwise give you an advantage you need, if not immediate 50% further in a day than normal for their kind. You can intuitively victory. On a 1, the situation will immediately grow much worse, as communicate with riding beasts, gaining as much information from it the GM sees fit. as its intellect can convey. Level 2: Once per scene, negate a successful attack against your"
+  },
+  {
+    "id": "shocking_assault",
+    "name": "Shocking Assault",
+    "description": "feel the presence or use of magic within twenty feet of you, though You\u2019re extremely dangerous to enemies around you. The ferocity of you can\u2019t discern details about it or the specific source. The first failed your melee attacks stresses and distracts enemies even when your saving throw against a magical effect you suffer in a day is turned blows don\u2019t draw blood. into a success.",
+    "level_1": "Gain Punch or Stab as a bonus skill. The Shock damage of",
+    "level_2": "Once per day, as an Instant action, you are simply not your weapon treats all targets as if they were AC 10, assuming your affected by an unwanted magical effect or supernatural monstrous weapon is capable of harming the target in the first place and the ability, even if it wouldn\u2019t normally allow a saving throw. Immunity target is not immune to Shock. to a persistent effect lasts for the rest of the scene. Level 2: In addition, you gain a +2 bonus to the Shock damage rating of all melee weapons and unarmed attacks that do Shock. As usual,"
+  },
+  {
+    "id": "sniper",
+    "name": "Sniper",
+    "description": "\u2019s Eye son, and you can keep as many doses fresh as you have levels. Blade You are an expert at placing a thrown knife or arrow on an unsus- venoms take a Main Action to apply and last for ten minutes or until pecting target. These special benefits only apply when making an a hit or Shock is inflicted, whichever comes first. Detecting poisoned Execution Attack with a bow, hurlant, or thrown weapon. food is a Wis/Notice skill check against 10, or 12 if the diner\u2019s not a",
+    "level_1": "Gain Shoot as a bonus skill. When making a skill check for noble or otherwise normally wary of poison. One dose can poison a ranged Execution Attack or target shooting, roll 3d6 and drop the up to a half-dozen diners. lowest die. Level 1: Gain Heal as a bonus skill. Gain a reroll on any failed saving",
+    "level_2": "You don\u2019t miss ranged Execution Attacks. A target hit by one throw versus poison. Your toxins inflict 2d6 damage plus your level takes a -4 penalty on the Physical saving throw to avoid immediate on a hit or Shock, with a Physical save for half. Your incapacitating mortal injury. Even if the save is successful, the target takes double or hallucinogenic toxins do the same, but those reduced to zero hit the normal damage inflicted by the attack. points are simply incapacitated for an hour. Level 2: You are immune to poison and can apply a universal antidote to any poisoned ally as a Main Action. Any attempt to detect or save 1.6.0 foCi"
+  },
+  {
+    "id": "special_origin",
+    "name": "Special Origin",
+    "description": "You are of a species or origin that is not entirely human. With the GM's permission, you can define the nature of your unique heritage.",
+    "level_1": "Gain one non-combat Focus of your choice that reflects your heritage. You gain one minor supernatural ability appropriate to your origin, as approved by the GM.",
+    "level_2": "Gain a more significant supernatural ability appropriate to your origin, as approved by the GM."
+  },
+  {
+    "id": "spirit_familiar",
+    "name": "Spirit Familiar",
+    "description": "AC 15 or less. You have a minor spirit, devil, construct, magical beast, or other Level 2: Even on a miss with a Punch attack, you do an unmodified creature as a devoted companion. While its abilities are limited, it is 1d6 damage, plus any Shock that the blow might inflict on the target. absolutely loyal to you.",
+    "level_1": "Choose a form for your familiar no smaller than a cat nor",
+    "level_2": "Even on a miss with a Punch attack, you do an unmodified creature as a devoted companion. While its abilities are limited, it is 1d6 damage, plus any Shock that the blow might inflict on the target. absolutely loyal to you. Level 1: Choose a form for your familiar no smaller than a cat nor"
+  },
+  {
+    "id": "trapmaster",
+    "name": "Trapmaster",
+    "description": "Once per round, you can Screen Ally against even intangible spells You have uncommon expertise in handling traps and snares, both or magical attacks or bodily shield them from an area-effect explosion mundane ones and the magical perils sometimes found in dungeons or magic. Such attempts require the usual successful opposing skill or the lairs of sorcerers. You know how to improvise traps with ma- check, with the assailant using their Magic skill. terials you easily carry. Level 2: The first Screen Ally skill check you make in a round is",
+    "level_1": "Gain Notice as a bonus skill. Once per scene, reroll any always successful. Gain +2 AC while screening someone. You can failed saving throw or skill check related to traps or snares. Given five screen against foes as large as ogres or oxen.",
+    "level_2": "The first Screen Ally skill check you make in a round is Level 1: Gain Notice as a bonus skill. Once per scene, reroll any always successful. Gain +2 AC while screening someone. You can failed saving throw or skill check related to traps or snares. Given five screen against foes as large as ogres or oxen."
+  },
+  {
+    "id": "unarmed_combatant",
+    "name": "Unarmed Combatant",
+    "description": "You are remarkably talented at a particular skill. Whether a marvelous Your empty hands are more dangerous than swords in the grip of the cat burglar, a famed athlete, a brilliant scholar, or some other savant, less gifted. Your unarmed attacks are counted as melee weapons your expertise is extremely reliable. You may take this Focus more when it comes to binding up opponents wielding bows and similar than once for different skills. ranged long arms, though you need at least one hand free to do so.",
+    "level_1": "Gain any skill as a bonus, except for Magic, Stab, Shoot, or Level 1: Gain Punch as a bonus skill. Your unarmed attacks become Punch. Roll 3d6 and drop the lowest die for all skill checks in this skill. more dangerous as your Punch skill increases. At level-0, they do",
+    "level_2": "Roll 4d6 and drop the two lowest dice for all skill checks 1d6 damage. At level-1, they do 1d8 damage. At level-2 they do in this skill. 1d10, level-3 does 1d12, and level-4 does 1d12+1. At Punch-1 or better, they have the Shock quality equal to your Punch skill against"
+  },
+  {
+    "id": "unique_gift",
+    "name": "Unique Gift",
+    "description": "You have some special gift or power that doesn't fall into any other Focus category. Work with the GM to define a unique talent.",
+    "level_1": "With the GM's permission, gain a unique ability roughly equivalent to a level 1 Focus benefit. This might be a minor supernatural power, an unusual talent, or some other special capacity.",
+    "level_2": "Your unique gift improves to a degree roughly equivalent to a level 2 Focus benefit, as approved by the GM."
+  },
+  {
+    "id": "valiant_defender",
+    "name": "Valiant Defender",
+    "description": "You are skilled at protecting your allies from harm, interposing yourself between them and danger.",
+    "level_1": "Gain any combat skill as a bonus skill. Once per round, when an ally within melee range is targeted by an attack, you may take the hit instead. You must be aware of the attack and able to physically interpose.",
+    "level_2": ""
+  }
+]

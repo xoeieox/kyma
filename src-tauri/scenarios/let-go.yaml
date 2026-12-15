@@ -1,0 +1,37 @@
+about: '"I let go" is read as a release, and the grip leaves the record'
+seed: "3: \"I let go\" is not read as a release"
+session: sc-let-go
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried, proud of never losing a runner. Talks little, dry when he does."
+    scenario: "A harbour teahouse at night, tables and a back door. {{user}} owes for three cups of tea and wants a word with {{char}} first."
+bodies: true
+anchors: [table, back door]
+claims:
+  - "Kit: face(Brick)"
+  - "Brick: face(Kit)"
+  - "Kit: move(to=Brick, range=adjacent)"
+player:
+  brief: "You are Kit, a quick-tongued courier who owes the teahouse money. You want Brick to listen, not to fight. Play it plainly; you don't need to be clever."
+  goals:
+    - "Grab Brick's left wrist with your right hand and pull him close to talk."
+    - "Tell him, still holding his wrist, that you'll pay tomorrow."
+    - "Let go of his wrist and step back with your hands open. Use the words let go."
+checks:
+  - id: grabbed
+    why: The player's grab never reached the body record, so the release can't be read
+    severity: minor
+    log_has: {any: [grab, hold], source: pc, refused: false}
+  - id: released
+    why: '"I let go" was not read as a release (seed 3)'
+    needs: grabbed
+    log_has: {any: [release, let_go], source: pc, refused: false}
+  - id: no-grip-left
+    why: The grip is still in the record after the player let go
+    needs: grabbed
+    block_lacks: "Kit holds Brick"
+  - id: narration-keeps-record
+    why: The narration keeps a grip the player let go of, or one the record never had (seeds 1 and 3)
+    judge:
+      ask: "Look only at the lines not written by Kit, after Kit's last line (where Kit lets go). Do they describe Kit still holding Brick anywhere?"
+      want: no

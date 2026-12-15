@@ -1,0 +1,40 @@
+{
+  "scenario": "kind-record",
+  "note": "Replies written by hand (a stub model in the VM answering each step; the judge's first reply left empty on purpose to show the retry), played through the harness; no live model.",
+  "cast": [
+    "hand-written",
+    "hand-written"
+  ],
+  "checks": [
+    {
+      "by": "engine",
+      "detail": "kind has all of [\"\\\"name\\\":\\\"Bog Hound\\\"\"]",
+      "id": "kind-named",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "kind has all of [\"\\\"what\\\":\\\"A long-legged marsh hound\", \"\\\"behaves\\\":\\\"\", \"bites at the ankle\"]",
+      "id": "kind-words-kept",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "kind lacks \"hit points\"",
+      "id": "no-numbers-in-words",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "kind lacks \"\"state\":\"waiting\"\"",
+      "id": "nothing-left-waiting",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "judge": "hand-written",
+  "pass": null,
+  "player": "hand-written",
+  "run": "20261026T233042Z",
+  "seed": null
+}

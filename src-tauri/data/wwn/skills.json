@@ -1,0 +1,107 @@
+[
+  {
+    "id": "administer",
+    "name": "Administer",
+    "description": "Manage an organization, handle paperwork, analyze records, and keep things running smoothly."
+  },
+  {
+    "id": "connect",
+    "name": "Connect",
+    "description": "Find useful people, know important figures, build relationships, and call in favors."
+  },
+  {
+    "id": "convince",
+    "name": "Convince",
+    "description": "Persuade, deceive, or manipulate others through argument, bluff, or social pressure."
+  },
+  {
+    "id": "craft",
+    "name": "Craft",
+    "description": "Build, repair, and maintain objects. Create artwork, tools, weapons, or structures."
+  },
+  {
+    "id": "exert",
+    "name": "Exert",
+    "description": "Climb, swim, run, jump, labor, and perform feats of physical endurance and strength."
+  },
+  {
+    "id": "heal",
+    "name": "Heal",
+    "description": "Provide first aid, diagnose illness, treat wounds, identify poisons, and perform surgery."
+  },
+  {
+    "id": "know",
+    "name": "Know",
+    "description": "Recall useful information about history, culture, science, geography, and esoteric topics."
+  },
+  {
+    "id": "lead",
+    "name": "Lead",
+    "description": "Command NPCs in combat or other dangerous situations, inspire followers, and coordinate group efforts."
+  },
+  {
+    "id": "magic",
+    "name": "Magic",
+    "description": "Cast spells, identify magical effects, sense arcane energies, and understand magical theory."
+  },
+  {
+    "id": "notice",
+    "name": "Notice",
+    "description": "Spot hidden things, detect ambushes, perceive subtle details, and read emotional states."
+  },
+  {
+    "id": "perform",
+    "name": "Perform",
+    "description": "Sing, act, dance, play instruments, compose works, and entertain audiences."
+  },
+  {
+    "id": "pray",
+    "name": "Pray",
+    "description": "Perform religious rites, identify faiths and iconography, and know the state of local religions."
+  },
+  {
+    "id": "punch",
+    "name": "Punch",
+    "description": "Fight unarmed or with natural weapons. Grapple, brawl, and engage in non-lethal combat."
+  },
+  {
+    "id": "ride",
+    "name": "Ride",
+    "description": "Ride animals, drive carts, tend mounts, and handle land transportation."
+  },
+  {
+    "id": "sail",
+    "name": "Sail",
+    "description": "Sail ships, navigate by stars, read sea weather, manage crews, and handle maritime affairs."
+  },
+  {
+    "id": "shoot",
+    "name": "Shoot",
+    "description": "Fire bows, crossbows, or throw weapons. Maintain ranged weaponry."
+  },
+  {
+    "id": "sneak",
+    "name": "Sneak",
+    "description": "Move silently, hide, pick pockets, pick locks, disable traps, and defeat security measures."
+  },
+  {
+    "id": "stab",
+    "name": "Stab",
+    "description": "Fight with melee weapons or throw weapons. Maintain and identify weaponry."
+  },
+  {
+    "id": "survive",
+    "name": "Survive",
+    "description": "Hunt, fish, navigate wilderness, identify plants and wildlife, and craft survival gear."
+  },
+  {
+    "id": "trade",
+    "name": "Trade",
+    "description": "Buy and sell at profit, appraise goods, find black-market services, and know trade law."
+  },
+  {
+    "id": "work",
+    "name": "Work",
+    "description": "Catch-all for any profession not covered by other skills: farming, law, painting, herding, etc."
+  }
+]

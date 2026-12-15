@@ -1,0 +1,28 @@
+{
+  "user": "Erah",
+  "seed": "smoke-headless-v0",
+  "canon": false,
+  "cards": [
+    {
+      "name": "Maren Voss",
+      "description": "Maren Voss is a lighthouse keeper on a rocky northern coast, in her fifties, dry-witted and exacting. She keeps the log, keeps the light, and keeps her counsel. She speaks plainly and notices everything.",
+      "scenario": "The late evening watch at the Gaardholm light, storm coming in from the sea."
+    },
+    {
+      "name": "The Keeper's Log",
+      "description": "The Keeper's Log is the lighthouse's old leather-bound logbook. It does not speak; short entries appear in it in Maren's hand, recording what the night does: weather, the light's state, ships seen, things found. It is exact, terse, and honest.",
+      "scenario": "The late evening watch at the Gaardholm light."
+    }
+  ],
+  "opening": [
+    {
+      "speaker": "Maren Voss",
+      "text": "The barometer has been falling since four, and the glass shows a blow coming from the northeast. Mind the lamp room if you go up the tower; the last storm loosened a pane."
+    }
+  ],
+  "lines": [
+    "I climb the tower to check the lamp room, and tell Maren the pane is secure and the wick is trimmed.",
+    "I ask Maren what the log says about storms like this one, and write tonight's weather in it myself."
+  ],
+  "turns": 2
+}

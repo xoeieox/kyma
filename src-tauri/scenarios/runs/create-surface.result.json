@@ -1,0 +1,46 @@
+{
+  "scenario": "create-surface",
+  "note": "Replies written by hand (no live run): the Create steps, the checks and the reading queue headless.",
+  "checks": [
+    {
+      "id": "draft-named",
+      "pass": true
+    },
+    {
+      "id": "draft-kept-prose",
+      "pass": true
+    },
+    {
+      "id": "draft-saved",
+      "pass": true
+    },
+    {
+      "id": "draft-no-waiting",
+      "pass": true
+    },
+    {
+      "id": "item-does",
+      "pass": true
+    },
+    {
+      "id": "item-saved",
+      "pass": true
+    },
+    {
+      "id": "item-no-waiting",
+      "pass": true
+    },
+    {
+      "id": "lore-imported",
+      "pass": true
+    },
+    {
+      "id": "both-read",
+      "pass": true
+    },
+    {
+      "id": "queue-empty",
+      "pass": true
+    }
+  ]
+}

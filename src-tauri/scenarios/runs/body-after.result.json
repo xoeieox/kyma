@@ -1,0 +1,41 @@
+{
+  "scenario": "body-after",
+  "note": "Replies written by hand (a stub model in the VM answering each step; the judge's first reply left empty on purpose to show the retry), played through the harness; no live model.",
+  "cast": [
+    "hand-written",
+    "hand-written"
+  ],
+  "checks": [
+    {
+      "by": "engine",
+      "detail": "[gm] Red Sash Thug: drop(knife)",
+      "id": "knife-left-hand",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "after [gm] Red Sash Thug: drop(knife): no fight line has all of [\"\\\"action\\\":\\\"Knife\\\"\"]",
+      "id": "no-knife-after-it-left",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "fight line: {\"event\":\"act\",\"actor\":\"mon:83ba8341-37d1-4b0f-af12-001da0e747e6\",\"action\":\"Unarmed strike\",\"target\":\"player\",\"die\":17,\"style\":0,\"why\":\"Red Sash Thug has no kni",
+      "id": "foe-read-by-name",
+      "pass": true
+    },
+    {
+      "by": "judge",
+      "detail": "answered NO, wanted NO (asked 2 times: 1 empty): NO. After he drops the knife, the fight's results show the thug only swinging his fists (Unarmed strike).",
+      "id": "no-stab-said",
+      "pass": true,
+      "retries": 1
+    }
+  ],
+  "errors": [],
+  "judge": "hand-written",
+  "pass": null,
+  "player": "hand-written",
+  "run": "20261026T233042Z",
+  "seed": null
+}

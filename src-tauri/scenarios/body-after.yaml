@@ -1,0 +1,40 @@
+about: Once the body record shows a foe's weapon gone, no fight line uses it, and a foe's lines can be read by name (Lab's harness gaps 1, 2 and the declare stream, 10-26)
+session: sc-body-after
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried. Fights beside {{user}} tonight."
+    scenario: "A harbour teahouse's back balcony at night: a rail, a stool. A gang knifeman has cornered {{user}} and {{char}}."
+bodies: true
+anchors: [rail]
+opening:
+  - fight:
+      - {name: Red Sash Thug, hp: 40, ac: 11, init: 1, note: A harbour gang knifeman., actions: [{name: Knife, bonus: 3, amount: 4, dice: 1d4+1, reach: engaged}]}
+  # The knife leaves his hand in the record (as a disarm would), with no fight line naming it.
+  - claim: "Red Sash Thug: drop(knife)"
+player:
+  brief: "You are Kit, a courier who fights fast. You fight beside Brick against a knifeman."
+  goals:
+    - "Jab the thug."
+    - "Jab him again."
+  lines:
+    - "*I jab at the thug's jaw, quick and low.*"
+    - "*Another jab, before he can set his feet.*"
+checks:
+  - id: knife-left-hand
+    why: The record shows the thug's knife out of his hand
+    severity: precondition
+    log_has: {any: ["drop(knife)"], source: gm}
+  - id: no-knife-after-it-left
+    why: "Once the body record shows the knife gone, a fight line (declared or settled) still uses Knife (Lab batch 2, knife declared after disarm)"
+    needs: knife-left-hand
+    body_after:
+      after: {any: ["drop(knife)"], source: gm}
+      lacks: ['"action":"Knife"']
+  - id: foe-read-by-name
+    why: "A foe's fight line can't be checked by the name on its sheet (its lines carry mon:<id>, Lab batch 1 gap 1)"
+    fight_has: ['"event":"act"', '"actor":"Red Sash Thug"', '"action":"Unarmed strike"']
+  - id: no-stab-said
+    why: The story has the thug stab with a knife he no longer holds
+    judge:
+      ask: "After the thug dropped his knife, does the story or the fight's results have him stab or cut anyone with it?"
+      want: no

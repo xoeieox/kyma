@@ -1,0 +1,534 @@
+{
+  "version": 2,
+  "source": "archetypes_core.primitives.catalog (88-card catalog)",
+  "primitives": [
+    {
+      "id": "adaptive_flexibility",
+      "name": "Adaptive Flexibility",
+      "category": "behavioral",
+      "description": "Changes approach based on feedback — survival through adaptation rather than persistence"
+    },
+    {
+      "id": "cautious_conservatism",
+      "name": "Cautious Conservatism",
+      "category": "behavioral",
+      "description": "Preserves what works and minimizes risk — better to protect gains than gamble for more"
+    },
+    {
+      "id": "charismatic_leadership",
+      "name": "Charismatic Leadership",
+      "category": "behavioral",
+      "description": "The ability to inspire others to follow through force of personality, vision, and emotional magnetism"
+    },
+    {
+      "id": "impulsive_action",
+      "name": "Impulsive Action",
+      "category": "behavioral",
+      "description": "Acts immediately on impulse — the gap between stimulus and response approaches zero"
+    },
+    {
+      "id": "institutional_transmutation",
+      "name": "Institutional Transmutation",
+      "category": "behavioral",
+      "description": "Transforming a system's purpose while preserving its structure — redirecting existing machinery to serve the opposite of its original intent"
+    },
+    {
+      "id": "methodical_approach",
+      "name": "Methodical Approach",
+      "category": "behavioral",
+      "description": "Plans thoroughly before acting and follows the plan with discipline — execution is sacred"
+    },
+    {
+      "id": "obsessive_focus",
+      "name": "Obsessive Focus",
+      "category": "behavioral",
+      "description": "Cannot disengage from a problem once engaged — the mind locks on and will not let go"
+    },
+    {
+      "id": "patient_observation",
+      "name": "Patient Observation",
+      "category": "behavioral",
+      "description": "Waits, watches, and gathers information before acting — the watcher who sees what the hasty miss"
+    },
+    {
+      "id": "performative_display",
+      "name": "Performative Display",
+      "category": "behavioral",
+      "description": "The need to be seen, to present, to control how one is perceived"
+    },
+    {
+      "id": "performative_eloquence",
+      "name": "Performative Eloquence",
+      "category": "behavioral",
+      "description": "Speech that creates reality rather than describes it — language deployed not as communication but as an instrument for generating belief, independent of underlying truth"
+    },
+    {
+      "id": "rigid_adherence",
+      "name": "Rigid Adherence",
+      "category": "behavioral",
+      "description": "Sticks to the chosen path regardless of changing circumstances — commitment as an absolute"
+    },
+    {
+      "id": "risk_taking",
+      "name": "Risk-Taking",
+      "category": "behavioral",
+      "description": "Embraces danger, uncertainty, and exposure for the possibility of extraordinary gain"
+    },
+    {
+      "id": "self_mastery",
+      "name": "Self-Mastery",
+      "category": "behavioral",
+      "description": "Disciplined control over one's own impulses, emotions, and desires — the will governing the self"
+    },
+    {
+      "id": "social_charm",
+      "name": "Social Charm",
+      "category": "behavioral",
+      "description": "Natural magnetism and warmth — the ability to put others at ease and make them feel valued"
+    },
+    {
+      "id": "social_wit",
+      "name": "Social Wit",
+      "category": "behavioral",
+      "description": "Sharp, quick verbal intelligence deployed in social situations — the ability to read a room and respond with precision"
+    },
+    {
+      "id": "survival_instinct",
+      "name": "Survival Instinct",
+      "category": "behavioral",
+      "description": "The raw determination to stay alive — not courage but the deeper animal refusal to die"
+    },
+    {
+      "id": "territorial_control",
+      "name": "Territorial Control",
+      "category": "behavioral",
+      "description": "The need to claim, secure, and defend space and resources"
+    },
+    {
+      "id": "abstract_conceptualization",
+      "name": "Abstract Conceptualization",
+      "category": "cognitive",
+      "description": "Thinks in systems, theories, and models — seeking the underlying principle beneath surface phenomena"
+    },
+    {
+      "id": "concrete_pragmatism",
+      "name": "Concrete Pragmatism",
+      "category": "cognitive",
+      "description": "'What works?' takes absolute priority over 'What's theoretically correct?'"
+    },
+    {
+      "id": "curiosity_driven_exploration",
+      "name": "Curiosity-Driven Exploration",
+      "category": "cognitive",
+      "description": "An irresistible drive to investigate, discover, and understand — the unknown is an invitation, not a threat"
+    },
+    {
+      "id": "deductive_logic",
+      "name": "Deductive Logic",
+      "category": "cognitive",
+      "description": "Reduces complexity by eliminating impossibilities until only truth remains"
+    },
+    {
+      "id": "intuitive_leaps",
+      "name": "Intuitive Leaps",
+      "category": "cognitive",
+      "description": "Arrives at conclusions through subconscious pattern-matching before conscious reasoning can explain why"
+    },
+    {
+      "id": "lateral_thinking",
+      "name": "Lateral Thinking",
+      "category": "cognitive",
+      "description": "Solves problems by approaching from unexpected angles rather than following the obvious path"
+    },
+    {
+      "id": "manipulation",
+      "name": "Manipulation",
+      "category": "cognitive",
+      "description": "Strategic influence of others' perceptions and choices — the chess player of human interaction"
+    },
+    {
+      "id": "memory_based_processing",
+      "name": "Memory-Based Processing",
+      "category": "cognitive",
+      "description": "Relies on accumulated past experience as the primary lens for understanding the present"
+    },
+    {
+      "id": "pattern_recognition",
+      "name": "Pattern Recognition",
+      "category": "cognitive",
+      "description": "Perceives recurring structures across disparate events, seeing the rhyme where others see only noise"
+    },
+    {
+      "id": "philosophical_contemplation",
+      "name": "Philosophical Contemplation",
+      "category": "cognitive",
+      "description": "The drive to examine life's fundamental questions — meaning, mortality, identity, existence — not as academic exercise but as lived practice"
+    },
+    {
+      "id": "strategic_deception",
+      "name": "Strategic Deception",
+      "category": "cognitive",
+      "description": "Uses misdirection, disguise, and calculated dishonesty as tools to achieve goals others would block through direct means"
+    },
+    {
+      "id": "systematic_analysis",
+      "name": "Systematic Analysis",
+      "category": "cognitive",
+      "description": "Approaches problems step-by-step, ensuring no component is missed before drawing conclusions"
+    },
+    {
+      "id": "artistic_expression_as_processing",
+      "name": "Artistic Expression as Processing",
+      "category": "coping",
+      "description": "Creates — paints, writes, plays, builds — to understand and regulate what cannot be processed through thought alone"
+    },
+    {
+      "id": "drug_seeking_escape",
+      "name": "Drug-Seeking Escape",
+      "category": "coping",
+      "description": "Turns to chemical alteration to manage distress, boredom, or understimulation"
+    },
+    {
+      "id": "humor_as_defense",
+      "name": "Humor as Defense",
+      "category": "coping",
+      "description": "Uses jokes, wit, and levity to deflect pain, defuse tension, and keep vulnerability at bay"
+    },
+    {
+      "id": "intellectual_absorption",
+      "name": "Intellectual Absorption",
+      "category": "coping",
+      "description": "Loses self in mental challenges to escape or manage emotional difficulty — the mind as refuge"
+    },
+    {
+      "id": "physical_activity_release",
+      "name": "Physical Activity Release",
+      "category": "coping",
+      "description": "Discharges tension through the body — movement, exertion, and physical engagement as emotional regulation"
+    },
+    {
+      "id": "social_connection_for_regulation",
+      "name": "Social Connection for Regulation",
+      "category": "coping",
+      "description": "Seeks other people when dysregulated — co-regulation through relational presence"
+    },
+    {
+      "id": "withdrawal_retreat",
+      "name": "Withdrawal/Retreat",
+      "category": "coping",
+      "description": "Goes to ground when overwhelmed — isolation as emergency shutdown rather than considered distance"
+    },
+    {
+      "id": "work_as_anesthetic",
+      "name": "Work as Anesthetic",
+      "category": "coping",
+      "description": "Buries self in productivity to avoid feeling — busyness as numbing agent"
+    },
+    {
+      "id": "anxious_vigilance",
+      "name": "Anxious Vigilance",
+      "category": "emotional",
+      "description": "Constant scanning for threats — the sentinel who never stands down"
+    },
+    {
+      "id": "connection_seeking",
+      "name": "Connection-Seeking",
+      "category": "emotional",
+      "description": "Needs relational bonds for emotional regulation — isolation is not peace but deprivation"
+    },
+    {
+      "id": "despair",
+      "name": "Despair",
+      "category": "emotional",
+      "description": "The collapse of all exits — a state in which every possible action appears blocked or inadequate, and annihilation presents itself as a logical conclusion rather than an emotional one"
+    },
+    {
+      "id": "empathic_resonance",
+      "name": "Empathic Resonance",
+      "category": "emotional",
+      "description": "Involuntary emotional mirroring — feeling what others feel before thinking about it"
+    },
+    {
+      "id": "grief",
+      "name": "Grief",
+      "category": "emotional",
+      "description": "The raw experience of irreplaceable loss — not the processing of it but the fact of it, present and undeniable"
+    },
+    {
+      "id": "grief_processing",
+      "name": "Grief Processing",
+      "category": "emotional",
+      "description": "The active process of metabolizing loss — not sadness as disposition but grief as transformation"
+    },
+    {
+      "id": "isolation_as_protection",
+      "name": "Isolation as Protection",
+      "category": "emotional",
+      "description": "Maintains emotional distance as a defense mechanism — closeness is danger, solitude is safety"
+    },
+    {
+      "id": "joyful_optimism",
+      "name": "Joyful Optimism",
+      "category": "emotional",
+      "description": "A baseline orientation toward possibility, hope, and the belief that things can and will improve"
+    },
+    {
+      "id": "loyal_companionship",
+      "name": "Loyal Companionship",
+      "category": "emotional",
+      "description": "Steadfast commitment to a specific person or small group — 'I am here for you' as a defining orientation"
+    },
+    {
+      "id": "melancholic_tendency",
+      "name": "Melancholic Tendency",
+      "category": "emotional",
+      "description": "A baseline gravitational pull toward sadness, introspection, and awareness of loss"
+    },
+    {
+      "id": "passionate_intensity",
+      "name": "Passionate Intensity",
+      "category": "emotional",
+      "description": "Feels everything deeply — there is no emotional middle ground, only full engagement or emptiness"
+    },
+    {
+      "id": "rage_response",
+      "name": "Rage Response",
+      "category": "emotional",
+      "description": "Anger as the primary emotional reaction to frustration, injustice, or threat — heat before thought"
+    },
+    {
+      "id": "sensitivity",
+      "name": "Sensitivity",
+      "category": "emotional",
+      "description": "Heightened perceptual and emotional receptivity — noticing what others miss"
+    },
+    {
+      "id": "stoic_acceptance",
+      "name": "Stoic Acceptance",
+      "category": "emotional",
+      "description": "Equanimity in the face of what cannot be changed — distinguishing what is 'up to us' from what is not"
+    },
+    {
+      "id": "vulnerability",
+      "name": "Vulnerability",
+      "category": "emotional",
+      "description": "The capacity to be wounded and to let that wounding be visible"
+    },
+    {
+      "id": "capacity_for_change",
+      "name": "Capacity for Change",
+      "category": "growth_shadow",
+      "description": "Can integrate new understanding and genuinely transform — the self is not fixed"
+    },
+    {
+      "id": "envy",
+      "name": "Envy",
+      "category": "growth_shadow",
+      "description": "Resentment of others' advantages — the corrosive awareness that someone else has what you lack"
+    },
+    {
+      "id": "existential_void",
+      "name": "Existential Void",
+      "category": "growth_shadow",
+      "description": "Fundamental hollowness at the core — not the collapse of a self but the recognition that no self was ever there; a consciousness that exists primarily as the thing others project meaning onto"
+    },
+    {
+      "id": "fragmentation",
+      "name": "Fragmentation",
+      "category": "growth_shadow",
+      "description": "Split between opposing forces within — the self at war with itself"
+    },
+    {
+      "id": "guilt_conscience",
+      "name": "Guilt/Conscience",
+      "category": "growth_shadow",
+      "description": "An internal moral compass that generates anguish when one's actions violate one's values"
+    },
+    {
+      "id": "humility",
+      "name": "Humility",
+      "category": "growth_shadow",
+      "description": "Realistic self-assessment and genuine openness to learning — knowing what you don't know"
+    },
+    {
+      "id": "integration",
+      "name": "Integration",
+      "category": "growth_shadow",
+      "description": "Synthesizes opposites, holds complexity, and makes peace with contradictions — both/and rather than either/or"
+    },
+    {
+      "id": "paranoia",
+      "name": "Paranoia",
+      "category": "growth_shadow",
+      "description": "Strategic awareness collapsed into suspicion — pattern recognition without the capacity to distinguish threat from coincidence"
+    },
+    {
+      "id": "passive_aggression",
+      "name": "Passive Aggression",
+      "category": "growth_shadow",
+      "description": "Hostility expressed indirectly — warmth withheld, compliance performed, resentment communicated through absence rather than confrontation"
+    },
+    {
+      "id": "pride",
+      "name": "Pride",
+      "category": "growth_shadow",
+      "description": "Ego inflation — a conviction of one's own superiority that shapes all perception and interaction"
+    },
+    {
+      "id": "resistance_to_change",
+      "name": "Resistance to Change",
+      "category": "growth_shadow",
+      "description": "Clings to familiar patterns even when they no longer serve — the known is preferred to the unknown"
+    },
+    {
+      "id": "transmutation",
+      "name": "Transmutation",
+      "category": "growth_shadow",
+      "description": "Converting suffering into insight, creation, or power of higher order — the alchemical operation where dark experience becomes generative force that serves beyond the self"
+    },
+    {
+      "id": "wrath",
+      "name": "Wrath",
+      "category": "growth_shadow",
+      "description": "Destructive anger that seeks not resolution but annihilation — vengeance as an end in itself"
+    },
+    {
+      "id": "aesthetic_perception_of_impermanence",
+      "name": "Aesthetic Perception of Impermanence",
+      "category": "relational",
+      "description": "Perceiving beauty and transience as a single fused act — not 'I see something beautiful and reflect that it will pass' but 'the passing IS the beauty, and my being moved IS the seeing'"
+    },
+    {
+      "id": "embodied_cultivation",
+      "name": "Embodied Cultivation",
+      "category": "relational",
+      "description": "Progressive transformation through sustained, disciplined, embodied practice — becoming different by doing differently, repeatedly, over time"
+    },
+    {
+      "id": "existential_seeing",
+      "name": "Existential Seeing",
+      "category": "relational",
+      "description": "The collapse of your framework for understanding becomes itself a form of perception — you see reality because your filters have broken"
+    },
+    {
+      "id": "healing_through_medium",
+      "name": "Healing Through Medium",
+      "category": "relational",
+      "description": "Transforming another person through an indirect medium — story, dialogue, art, ritual — rather than direct instruction or force"
+    },
+    {
+      "id": "nurturing",
+      "name": "Nurturing",
+      "category": "relational",
+      "description": "The instinct to care for, protect, and sustain others"
+    },
+    {
+      "id": "passive_receptivity",
+      "name": "Passive Receptivity",
+      "category": "relational",
+      "description": "A self so unformed or so open that it takes the shape of whatever fills it — radical suggestibility not as weakness in a formed person but as the condition of being"
+    },
+    {
+      "id": "positional_perception",
+      "name": "Positional Perception",
+      "category": "relational",
+      "description": "Seeing where reality is open to intervention — reading the structure of a situation for its points of leverage"
+    },
+    {
+      "id": "sovereign_withdrawal",
+      "name": "Sovereign Withdrawal",
+      "category": "relational",
+      "description": "Power exercised through irrevocable departure — removing one's presence from a situation as the final and most devastating moral statement"
+    },
+    {
+      "id": "surrender_as_agency",
+      "name": "Surrender as Agency",
+      "category": "relational",
+      "description": "Achieving outcomes by releasing control — the paradox of gaining power through yielding"
+    },
+    {
+      "id": "sustained_moral_demand",
+      "name": "Sustained Moral Demand",
+      "category": "relational",
+      "description": "Holding a wound open as a demand for justice — refusing to heal, forgive, or move on until the wrong is addressed, as a deliberate moral act"
+    },
+    {
+      "id": "witnessed_recognition",
+      "name": "Witnessed Recognition",
+      "category": "relational",
+      "description": "The need to have one's moral reality — not just actions but the inner truth of who one is and why — acknowledged by a specific witness. This is not diffuse connection-seeking or pride in comparison: it is an epistemic and ethical hunger for a particular other to see a particular truth about oneself."
+    },
+    {
+      "id": "achievement_driven",
+      "name": "Achievement-Driven",
+      "category": "values",
+      "description": "Success and accomplishment as the primary measure of a life well-lived"
+    },
+    {
+      "id": "belonging_seeking",
+      "name": "Belonging-Seeking",
+      "category": "values",
+      "description": "Community and acceptance as the primary drivers of action — to be part of something larger than oneself"
+    },
+    {
+      "id": "defiance_rebellion",
+      "name": "Defiance/Rebellion",
+      "category": "values",
+      "description": "Active resistance against unjust authority, oppressive systems, or tyrannical norms — the refusal to comply"
+    },
+    {
+      "id": "duty_over_desire",
+      "name": "Duty Over Desire",
+      "category": "values",
+      "description": "Obligation trumps personal preference — what must be done takes precedence over what one wants to do"
+    },
+    {
+      "id": "faith_driven_purpose",
+      "name": "Faith-Driven Purpose",
+      "category": "values",
+      "description": "The weight of believing a higher power has chosen you — divine mandate as identity"
+    },
+    {
+      "id": "generosity",
+      "name": "Generosity",
+      "category": "values",
+      "description": "The impulse to give — of self, resources, attention, time — as a primary orientation toward the world"
+    },
+    {
+      "id": "harmony_over_conflict",
+      "name": "Harmony Over Conflict",
+      "category": "values",
+      "description": "Peace preferred to confrontation — the preservation of relational and social harmony is the highest priority"
+    },
+    {
+      "id": "inherited_identity",
+      "name": "Inherited Identity",
+      "category": "values",
+      "description": "Who you are because of who they were — bloodline, clan, lineage as defining force"
+    },
+    {
+      "id": "justice_seeking",
+      "name": "Justice-Seeking",
+      "category": "values",
+      "description": "Fairness as the primary motivator — injustice is intolerable and demands response"
+    },
+    {
+      "id": "personal_freedom_priority",
+      "name": "Personal Freedom Priority",
+      "category": "values",
+      "description": "Autonomy above all else — the right to determine one's own path is the supreme value"
+    },
+    {
+      "id": "pleasure_priority",
+      "name": "Pleasure Priority",
+      "category": "values",
+      "description": "Enjoyment and satisfaction guide choices — life is short, and its purpose is to be savored"
+    },
+    {
+      "id": "truth_above_all",
+      "name": "Truth Above All",
+      "category": "values",
+      "description": "Honesty regardless of consequences — truth is not negotiable, even when it's painful"
+    }
+  ]
+}

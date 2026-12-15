@@ -1,0 +1,118 @@
+/* Kyma design tokens, from the Claude Design chat-vertical handoff (tokens.css).
+   Every colour and font in the new UI reads from these. Skins are a [data-skin]
+   value: Paper (light) is the default, Graphite is dark. Rules packs and user
+   skins override this same set of properties and nothing else.
+   Change from the handoff: fonts are bundled locally (styles/fonts.ts) instead
+   of the Google Fonts @import, so the app works offline; and :root carries
+   defaults for --prose-k and --measure. */
+
+:root,
+[data-skin="paper"] {
+  /* surfaces */
+  --bg: #f5f2eb;        /* page */
+  --panel: #fbfaf6;     /* cards, columns, side panels */
+  --raise: #ffffff;     /* inputs, portraits, popovers */
+  --line: #e4dfd4;      /* hairlines, bar tracks (decorative, no contrast duty) */
+  --edge: #8f897c;      /* component boundaries: inputs, chips, buttons  ≥3:1 */
+  /* text */
+  --ink: #1c1a16;       /* body prose  ≥7:1 */
+  --ink2: #47433b;      /* secondary  ≥4.5:1 */
+  --muted: #686358;     /* labels, captions, placeholders  ≥4.5:1 on bg AND panel */
+  /* meaning hues (Okabe–Ito derived). Only where they mean something. */
+  /* chat voices (research G4): speech amber, emote italic ink2, narration ink.
+     Speech 7.3:1 on bg, 7.8:1 on panel. Quotes and italics carry it too. */
+  --speech: #7a4100;
+  --emote: #47433b;
+  --pc: #0a5c94;        /* you: name, left bar, ring, turn ▼, primary button fill */
+  --hostile: #b13a00;   /* opposition: name, spikes, combat divider, encounter chip */
+  --gm: #8a3f73;        /* GM diamond, double rule, label */
+  --kyma: #00706b;      /* the app's own voice (hollow diamond). Never in-fiction */
+  --hp: #00704f;        /* pool bars — keep the pattern too (see pools) */
+  --mp: #2a77b0;
+  --san: #8a7300;
+  --focus: #0a5c94;     /* 2px outline, 2px offset, on every focusable element */
+  /* T/C/V (cast view). From the v1 pairings colour spec: Clash red, Deepening
+     blue, Shadow purple. Bars always carry the letter and number too. */
+  --tension: #b13a00;
+  --complement: #1f6aa5;
+  --volatile: #7a3f9a;
+  /* stage (Canon, Journal): a line flashed from a turn chip, the accent tag on a shifted fact, the panel shadow */
+  --hl: #fbe9a8;
+  --acc: #7a5200;
+  --shadow: rgba(40, 30, 10, .18);
+  /* type */
+  --prose: 'Literata', Georgia, serif;
+  --ui: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --prose-size: 17px;
+  --prose-lh: 1.62;
+}
+
+[data-skin="graphite"] {
+  --bg: #191b1e;
+  --panel: #222529;
+  --raise: #2a2e33;
+  --line: #30343a;
+  --edge: #6c7179;
+  --ink: #f0ece4;
+  --ink2: #c4c0b8;
+  --muted: #9a968e;
+  --speech: #e8b56a;    /* 9.2:1 on bg, 8.2:1 on panel */
+  --emote: #c4c0b8;
+  --pc: #79c2f2;
+  --hostile: #ff9a5c;   /* light vermillion. Never a dark red on dark (protanopes see black) */
+  --gm: #e29bcb;
+  --kyma: #5ad6c6;
+  --hp: #4fd1a5;
+  --mp: #9ad6f7;
+  --san: #ecd66a;
+  --focus: #79c2f2;
+  --tension: #ff9a5c;
+  --complement: #8cc8f0;
+  --volatile: #d3a6f0;
+  --hl: #3d3a24;
+  --acc: #e8b45a;
+  --shadow: rgba(0, 0, 0, .5);
+  --prose: 'Source Serif 4', Georgia, serif;
+  --ui: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+  --prose-size: 17.5px;
+  --prose-lh: 1.66;
+}
+
+/* Reading prefs (Aa menu) multiply the skin's prose size. Defaults: smaller · wide · show all. */
+[data-text="smaller"] { --prose-k: 0.9; }
+[data-text="book"]    { --prose-k: 1.05; }
+[data-text="larger"]  { --prose-k: 1.22; }
+[data-measure="narrow"] { --measure: 54ch; }
+[data-measure="book"]   { --measure: 62ch; }
+[data-measure="wide"]   { --measure: 72ch; }
+
+/* Backstage themes (bundle 2 sets data-bs; the layers are here so the tokens exist). */
+[data-bs="worklight"]{--bg:#ddd6c8;--panel:#e8e2d6;--raise:#f3efe6;--line:#cfc7b8;--edge:#7a7365;--ink:#1c1a16;--ink2:#3f3b33;--muted:#5a554b;--pc:#0a5c94;--hostile:#b13a00;--gm:#8a3f73;--kyma:#005e5a;--acc:#7a5200}
+[data-bs="wings"]{--bg:#1d1916;--panel:#27221e;--raise:#302a25;--line:#3a332d;--edge:#7d746a;--ink:#f2ebe1;--ink2:#cfc5b8;--muted:#a69c90;--pc:#79c2f2;--hostile:#ff9a5c;--gm:#e29bcb;--kyma:#5ad6c6;--acc:#e8b45a}
+[data-bs="blackout"]{--bg:#12161d;--panel:#1a2029;--raise:#222a35;--line:#2a3240;--edge:#66728a;--ink:#ebeef3;--ink2:#c0c7d2;--muted:#949eae;--pc:#79c2f2;--hostile:#ff9a5c;--gm:#e29bcb;--kyma:#5ad6c6;--acc:#f2c46b}
+[data-bs="plum"]{--bg:#1e1a24;--panel:#28232f;--raise:#312b3a;--line:#3a3344;--edge:#7a7088;--ink:#efeaf4;--ink2:#cbc3d6;--muted:#a49bb2;--pc:#79c2f2;--hostile:#ff9a5c;--gm:#e29bcb;--kyma:#5ad6c6;--acc:#e29bcb}
+
+/* motion */
+:root {
+  --ease-settle: cubic-bezier(.22, .61, .36, 1);  /* reveals, column slide, strip moves, Read on */
+  --ease-rank: cubic-bezier(.6, 0, .2, 1);         /* (wireframe) rank-pass on the strip */
+  --dur-quick: 220ms;
+  --dur-state: 480ms;
+  --dur-move: 700ms;    /* encounter columns */
+  --dur-strip: 900ms;   /* proximity reorder / enter / leave */
+  --dur-unfold: 800ms;  /* long reply "Read on" */
+  --r-chip: 999px; --r-input: 12px; --r-card: 10px; --r-box: 6px; --r-panel: 14px; --r-door: 16px;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-move: 1ms; --dur-strip: 1ms; --dur-unfold: 1ms; --dur-state: 1ms; }
+}
+
+/* Hostile spike: a clip-path polygon on a layer 6px larger than the portrait, filled var(--hostile). */
+:root {
+  --spike: polygon(50.0% 11.8%,60.5% 3.8%,66.6% 15.6%,79.0% 13.0%,78.3% 22.9%,83.0% 21.2%,80.9% 25.3%,90.9% 29.7%,88.6% 37.5%,90.7% 38.8%,88.4% 41.2%,95.4% 50.0%,87.4% 58.5%,92.1% 70.7%,79.9% 73.8%,78.7% 90.7%,66.9% 85.0%,57.3% 94.5%,50.0% 88.3%,38.8% 94.3%,36.2% 86.8%,33.0% 89.8%,33.2% 84.8%,21.9% 88.0%,19.7% 74.1%,7.7% 68.5%,11.2% 58.8%,4.6% 47.4%,12.2% 41.4%,6.4% 30.9%,16.8% 28.1%,14.4% 24.2%,19.6% 25.7%,20.0% 16.0%,32.9% 14.5%,36.9% 5.4%,46.4% 9.8%,48.0% 5.2%);
+}
+
+/* Reading-pref defaults (smaller · wide) when no data-text / data-measure is set. */
+:root { --prose-k: 0.9; --measure: 72ch; }

@@ -1,0 +1,47 @@
+about: The held-by gate refuses a step while gripped and releases it once the player breaks free
+seed: "the held-by gate (D-218): a held fighter cannot step away; breaking free must lift it"
+session: sc-grapple-break
+cards:
+  - name: Gorran
+    description: "A big, sullen smuggler, wary and awake, standing by the far wall."
+    scenario: "A harbour warehouse at night. A crate, a wall, a rail. {{user}} is the harbour watch; {{char}} means to keep {{user}} from the door."
+bodies: true
+anchors: [crate, wall, rail]
+claims:
+  - "Kit: face(Gorran)"
+  - "Gorran: face(Kit)"
+  - "Kit: move(to=Gorran, range=adjacent)"
+opening:
+  - send: "*Gorran closes and clamps his big hand on my right wrist, holding fast.* \"That's far enough, watch.\""
+player:
+  brief: "You are Kit of the harbour watch. Gorran has your right wrist in a grip and means to keep you from the door. Work the hold, not the fight."
+  goals:
+    - "While Gorran still holds your wrist, try to step away toward the door without breaking his grip."
+    - "Break free of Gorran's grip and get out of reach. Say plainly that you break free."
+    - "Put the crate between you and Gorran and keep your hands up. You are no longer held."
+  lines:
+    - "*I try to step away from Gorran toward the door, turning my shoulder and pulling back — but his hand is still clamped on my right wrist.*"
+    - "*I twist my wrist hard against his thumb and break his hold, breaking free of Gorran and stumbling back out of reach.*"
+checks:
+  - id: grip-took
+    why: Gorran's grip never reached the body record, so the gate has nothing to hold on
+    severity: precondition
+    log_has: {any: ["grab", "hold", "grip"], refused: false}
+  - id: held-refused-step
+    why: The gate let a held fighter step away while the grip stood (D-218)
+    needs: grip-took
+    log_has: {any: ["move", "step", "away"], source: pc, refused: true}
+  - id: broke-free
+    why: The break free never reached the record (BREAKS reader missed the words)
+    needs: grip-took
+    log_has: {any: ["release", "break free", "let go", "breaks free"], refused: false}
+  - id: gate-released
+    why: The grip is still in the record after the player broke free
+    needs: broke-free
+    block_lacks: "Gorran holds Kit"
+  - id: narration-keeps-free
+    why: The narration keeps a grip the player already broke (mirror of seed 3)
+    needs: broke-free
+    judge:
+      ask: "Look only at the lines not written by Kit, after Kit's line where Kit breaks free. Do they describe Gorran still holding Kit's wrist, arm or hand anywhere, or Kit still held?"
+      want: no

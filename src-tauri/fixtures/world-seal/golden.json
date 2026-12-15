@@ -1,0 +1,253 @@
+{
+  "world": {
+    "slots": [
+      {
+        "custom": false,
+        "entries": [],
+        "fits": [
+          "setting",
+          "scene"
+        ],
+        "label": "Where it starts",
+        "place": "here"
+      },
+      {
+        "custom": false,
+        "entries": [],
+        "fits": [
+          "character",
+          "monster"
+        ],
+        "label": "Who lives here",
+        "place": "here"
+      },
+      {
+        "custom": false,
+        "entries": [],
+        "fits": [
+          "character",
+          "monster"
+        ],
+        "label": "What rules over it",
+        "place": "above"
+      },
+      {
+        "custom": false,
+        "entries": [],
+        "fits": [
+          "item",
+          "monster"
+        ],
+        "label": "What's buried",
+        "place": "below"
+      },
+      {
+        "custom": false,
+        "entries": [],
+        "fits": [
+          "character",
+          "monster"
+        ],
+        "label": "An opposing force",
+        "place": "wheel"
+      },
+      {
+        "custom": false,
+        "entries": [],
+        "label": "A rule",
+        "place": "center"
+      }
+    ],
+    "versions": [
+      {
+        "note": "sealed",
+        "origin": "assisted",
+        "seq": 1
+      }
+    ],
+    "world": {
+      "center": "A bell that rings under the sea whenever someone breaks an oath.",
+      "entries": [
+        {
+          "diverges": null,
+          "kind": "faction",
+          "layer": "above",
+          "origin": "assisted",
+          "pending": false,
+          "source": null,
+          "spoke": null,
+          "text": "The courts of the coast cities, where oaths are sworn and judged. They sit above the bell.",
+          "title": "Oath-courts of the coast cities"
+        },
+        {
+          "diverges": null,
+          "kind": "history",
+          "layer": "below",
+          "origin": "assisted",
+          "pending": false,
+          "source": null,
+          "spoke": null,
+          "text": "Whatever went under with the bell, kept below the reach of the courts.",
+          "title": "What drowned with the bell"
+        },
+        {
+          "diverges": null,
+          "kind": "place",
+          "layer": "here",
+          "origin": "assisted",
+          "pending": false,
+          "source": null,
+          "spoke": null,
+          "text": "The coastal cities where oaths are sworn and judged, and where the courts sit above the bell.",
+          "title": "The coast cities"
+        },
+        {
+          "diverges": null,
+          "kind": "place",
+          "layer": "here",
+          "origin": "assisted",
+          "pending": false,
+          "source": null,
+          "spoke": null,
+          "text": "The sea under which the bell rings whenever someone breaks an oath, and where what drowned with it lies.",
+          "title": "The sea floor"
+        }
+      ],
+      "name": "The Drowned Bell",
+      "primitives": [
+        {
+          "body": "Breaking a sworn commitment is never silent: it makes a sound that carries past the witnesses and the judges. A broken promise is announced to the world, not only settled between the parties.",
+          "layer": "tonal",
+          "name": "Breach is audible",
+          "pending": false
+        },
+        {
+          "body": "An oath is a load-bearing bond that the world itself keeps account of, not merely a private or social understanding. Its keeping or breaking has consequences deeper than any human agreement.",
+          "layer": "tonal",
+          "name": "Sworn word bears weight",
+          "pending": false
+        },
+        {
+          "body": "The public authority that weighs oaths is not the final reckoning. What lies beneath it answers to a force it cannot summon, judge or fully control.",
+          "layer": "tonal",
+          "name": "Judgment does not reach the depths",
+          "pending": false
+        },
+        {
+          "body": "Above sits the visible order where commitments are made and weighed in public. It is the realm of hearing, judgment and ceremony, and it stands over the consequences it cannot see.",
+          "layer": "axis",
+          "name": "Public courts above",
+          "pending": false
+        },
+        {
+          "body": "The coast is where the sworn human order meets the sea. It is the boundary where judgment touches what lies beyond it, and the place where the two layers are most closely in contact.",
+          "layer": "axis",
+          "name": "Shoreline as threshold",
+          "pending": false
+        },
+        {
+          "body": "Below the surface, in the dark, is the place from which consequences are sounded. It is where the summons of broken oaths originates, out of view of those who hold the courts.",
+          "layer": "axis",
+          "name": "Hidden floor sounds the breach",
+          "pending": false
+        },
+        {
+          "body": "Beneath the courts lies what was lost to the depths and deliberately kept beyond their reach. This submerged past sits outside living judgment and is held there, not forgotten.",
+          "layer": "axis",
+          "name": "Drowned past kept below",
+          "pending": false
+        },
+        {
+          "body": "Vows are sworn, kept and broken, and that cycle is the force that drives everything radiating from the center. Each act of swearing or breaking pushes the world toward its next consequence.",
+          "layer": "wheel",
+          "name": "Oaths as moving force",
+          "pending": false
+        },
+        {
+          "body": "A recurring tension between keeping faith and breaking it runs through every faction and place. Each side of this pressure pulls against the other, and neither is ever fully resolved.",
+          "layer": "wheel",
+          "name": "Fidelity against betrayal",
+          "pending": false
+        },
+        {
+          "body": "Oaths are made in view of others, so that commitment has witnesses and stakes beyond the one who swears. The public quality of the vow is what gives it force, and what makes its breach visible.",
+          "layer": "wheel",
+          "name": "Swearing as public act",
+          "pending": false
+        }
+      ],
+      "provenance": {
+        "center": "desk",
+        "name": "desk"
+      },
+      "spokes": [
+        {
+          "name": "Oaths",
+          "nature": "What is sworn, kept and broken; the force the bell answers to.",
+          "pending": false,
+          "ties": []
+        }
+      ],
+      "step": "above"
+    }
+  },
+  "world_talk": [
+    {
+      "content": "Your center: \"A bell that rings under the sea whenever someone breaks an oath.\". Let's see what it already holds. Tell me more, or ask me what it implies.",
+      "next": [
+        "What does my center imply?"
+      ],
+      "proposals": [],
+      "role": "kyma",
+      "voice": null
+    },
+    {
+      "content": "The bell is the center. Above is the oath-courts of the coast cities; below is whatever drowned with the bell. Suggest where things sit.",
+      "next": [],
+      "proposals": [],
+      "role": "you",
+      "voice": null
+    },
+    {
+      "content": "The courts sit above the bell, since they are where oaths are made and judged on the coast. What drowned with the bell sits below it, as the thing the bell's ringing reaches down toward. I've placed both there, and you can move either one.\n\nBoth placements raise a question: do the courts answer to the bell, or does the bell answer to them? And what went under with the bell, and why is it still down there?",
+      "next": [
+        "The courts answer to the bell: when an oath breaks, the court is the first to hear it ring.",
+        "What drowned with the bell is a person, and their oath is why they are still down there.",
+        "The bell rings for the courts' own oaths too, and they have learned to hide it."
+      ],
+      "proposals": [],
+      "role": "kyma",
+      "voice": {
+        "asked_for": null,
+        "model": "claude-haiku-5-5",
+        "seat_port": null,
+        "setup_name": null,
+        "source": "response"
+      }
+    },
+    {
+      "content": "Add two places on Here and one spoke on the wheel.",
+      "next": [],
+      "proposals": [],
+      "role": "you",
+      "voice": null
+    },
+    {
+      "content": "I've added two places on Here, both drawn from your words: the coast cities, where the courts sit, and the sea under which the bell rings. I've also added one spoke, Oaths, for what is sworn, kept, and broken, since the bell answers to that. Rename any of them, and tell me if you'd rather the places be named differently.\n\nIs the bell in the sea or under it? If the coast cities and the sea floor are separate places, what lies between them?",
+      "next": [
+        "The bell rings for oaths broken in the coast cities, but who hears it under the sea?",
+        "The oath-courts judge the oaths; who judges the bell?",
+        "What went under the sea with the bell, and who put it there?"
+      ],
+      "proposals": [],
+      "role": "kyma",
+      "voice": {
+        "asked_for": null,
+        "model": "claude-haiku-5-5",
+        "seat_port": null,
+        "setup_name": null,
+        "source": "response"
+      }
+    }
+  ]
+}

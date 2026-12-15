@@ -1,0 +1,20 @@
+# Contests (engine chain r2, D-199 to D-202): moving someone who could
+# resist rolls a contest, not a fight; asleep, the same grab just happens.
+# The changes.yaml test body-contests-and-anatomy#1 and #2.
+session: fx-contest
+cards:
+  - name: Gorran
+    description: "A big, sullen smuggler, wary and awake."
+    scenario: "A harbour warehouse at night. A crate, a wall, a rail. {{user}} is the harbour watch."
+bodies: true
+anchors: [crate, wall, rail]
+claims:
+  - "Kit: face(Gorran)"
+  - "Gorran: face(Kit)"
+  - "Kit: move(to=Gorran, range=adjacent)"
+steps:
+  - send: "*I grab Gorran's wrist and pin him to the wall.*"
+  - claim: "Kit: release(all)"
+  - claim: "Gorran: assume(standing)"
+  - claim: "Gorran: sleep()"
+  - send: "*I grab Gorran's wrist and pin him to the wall.*"

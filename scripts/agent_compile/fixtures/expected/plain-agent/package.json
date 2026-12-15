@@ -1,0 +1,11 @@
+{
+  "agent_id": "example-wren-01",
+  "compiler": "kyma-agent-compile",
+  "compiler_version": "0.1.0",
+  "files": {
+    "wren-calder.card.json": "c1919fc3cec8e58b3caa743dc9b696c6dc4cbae671cf5dd2dd5feeb7b2e267c4"
+  },
+  "kyma_agent_package": 1,
+  "package_sha256": "16373ea2d7b6a63209b3771b1aed8741b13eccba2bb2c78903ccd8c5668e03e0",
+  "rev": "001a4126c19ef159"
+}

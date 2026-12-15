@@ -1,0 +1,19 @@
+about: A monster kind made With Kyma can be checked by its record, not only by the story (Lab's harness gap 4, 10-26)
+session: sc-kind-record
+opening:
+  - monster: Bog Hound
+  - monster_say: "A marsh hunter that stalks through reeds and bites low."
+  - monster_accept
+checks:
+  - id: kind-named
+    why: The kind record lacks the monster's name
+    kind_has: ['"name":"Bog Hound"']
+  - id: kind-words-kept
+    why: What Kyma suggested and the author accepted isn't in the kind's record
+    kind_has: ['"what":"A long-legged marsh hound', '"behaves":"', "bites at the ankle"]
+  - id: no-numbers-in-words
+    why: The kind's words carry numbers that belong on its stat block
+    kind_lacks: "hit points"
+  - id: nothing-left-waiting
+    why: A suggestion still waits after everything was accepted
+    kind_lacks: '"state":"waiting"'

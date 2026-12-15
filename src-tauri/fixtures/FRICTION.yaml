@@ -1,0 +1,117 @@
+# Leg A friction ledger: divergences found by the replay fixtures (and
+# anything else a machine check finds in the tree). Leg B, friction from
+# real play, lives in Lapis (Lapis/Resources/kyma/agentic-testing/), and the
+# two point at each other by id: A-n here, B-n there.
+#
+# Fields:
+#   id:         A-<n>, never reused
+#   fixture:    the fixture that found it (or the check)
+#   anchor:     the step, call (stage #n) or record path where it shows
+#   observed:   what the run did
+#   expected:   what the recording or golden said
+#   cause:      file:line or commit, once known
+#   severity:   blocker | major | minor
+#   status:     open | fixing | cleared
+#   cleared_by: the commit, or the fixture that now pins the behaviour
+#   refs:       B-<n> entries in the Lapis ledger it relates to
+entries:
+  - id: A-1
+    fixture: all (replay inside the full suite)
+    anchor: record.bodies.families
+    observed: "Run inside `cargo test --lib`, the body view lists two families (the template overlay's); run alone, none"
+    expected: The same record whichever tests ran first
+    cause: "mods/body/pack.rs overlay_list() is process-global; mods/body/tiers_tests.rs loads template.overlay.json once and never takes it out, and pack::take() clears every overlay, so tests that touch packs can change what other tests see"
+    severity: minor
+    status: open
+    cleared_by: "Worked around: the fixtures leave `families` out of the record. A real fix makes overlays per library or per test (a design call, not made here)"
+    refs: []
+  - id: A-2
+    fixture: table-reach
+    anchor: "reply.guide #0, system prompt"
+    observed: "Adding this build's changes.yaml entry changed the guide's system prompt (its \"What changed recently\" list), so table-reach diverged with no engine change"
+    expected: A fixture that moves only when the engine does
+    cause: "app/guide_tests.rs builds the guide prompt from changes.yaml, which every build adds to (ARCHITECTURE §8)"
+    severity: minor
+    status: cleared
+    cleared_by: "agent-player build: the fixture runner leaves that list out of the request comparison (fixtures.rs mask_changes)"
+    refs: []
+  - id: A-3
+    fixture: scenarios (Lab's FlashNext runs, 10-25)
+    anchor: fixtures.rs lane(), max_tokens
+    observed: "Every test lane asked for 1200 tokens whatever the env said; a reasoning model spent them thinking, so 25 of 30 passes stopped at turn 1 or 2 with the engine's \"raise KYMA_LLM_CHAT_MAX_TOKENS\" message, which the harness never read"
+    expected: The harness budgets like the app and honours the same env
+    cause: "fixtures.rs lane() hardcoded max_tokens: 1200; cargo test never loads .env"
+    severity: major
+    status: cleared
+    cleared_by: "T4 item 1: KYMA_LLM_<SEAT>_MAX_TOKENS (CHAT, UTILITY, PLAYER, JUDGE), then KYMA_LLM_MAX_TOKENS, else the app's 4096"
+    refs: []
+  - id: A-4
+    fixture: scenarios (Lab's FlashNext runs, 10-25)
+    anchor: scenarios.rs run_one, checks after a stopped run
+    observed: "A pass that stopped early was still checked against its cut-short story and counted, so engine checks read 0 of 5 where the turn they test never ran"
+    expected: A stopped pass reports why and counts for nothing
+    cause: scenarios.rs scored every pass
+    severity: major
+    status: cleared
+    cleared_by: "T4: a stopped pass's verdicts are VOID; summary counts passes run to the end and lists the rest"
+    refs: []
+  - id: A-5
+    fixture: scenario refused-stays-refused
+    anchor: "refused-stays-refused.yaml, `lines`"
+    observed: "The fixed grab line sat beside `player:` instead of under it, so it was dropped without a word and the agent chose its own line; on FlashNext it never grabbed, and grab-refused failed for want of a grab"
+    expected: The scripted grab is typed as written
+    cause: "YAML indent; the loader ignores unknown keys (setup is flattened, so deny_unknown_fields can't apply)"
+    severity: major
+    status: cleared
+    cleared_by: "T4: indent fixed; every_scenario_reads rejects unknown keys"
+    refs: []
+  - id: A-6
+    fixture: scenarios (Lab's FlashNext runs, 10-25)
+    anchor: scenarios.rs judge()
+    observed: "An empty judge reply (budget spent thinking) counted as FAIL; FAIL details showed the judge's raw words, so a want-NO check failing read as a bare \"YES ...\""
+    expected: No answer is no verdict; a verdict says what was answered and what was wanted
+    cause: judge() returned false for anything but the wanted word
+    severity: minor
+    status: cleared
+    cleared_by: "T4: no YES/NO is VOID; details read \"answered YES, wanted NO: ...\""
+    refs: []
+  - id: A-7
+    fixture: scenario fight-moves (Lab's FlashNext control, 10-25)
+    anchor: "fight-moves.yaml, shove-reached-bodies"
+    observed: "The check wanted a shove in the body record whether or not the fight's roll let the shove work. Every pass reused one session id, so the shove rolled 4 and 2 against 8 each time; FlashNext scored its style 0 or 1, so it always failed, and the check read 0 of 7 as a Kyma gap (reported as B-13, since struck)"
+    expected: A check of the record only when the fight settled the move as working; dice that vary when a roll matters
+    cause: the check's design, and fixed dice across passes
+    severity: major
+    status: cleared
+    cleared_by: "T5 prep: fight_has preconditions (unmet = SKIP), KYMA_SCENARIO_REROLL=1 for a session id per pass; the judge now gets the fight's results"
+    refs: [B-13]
+  - id: A-8
+    fixture: table-reach
+    anchor: "reply.guide #0, system prompt"
+    observed: "Adding the fight-body-link entry (with tests) to changes.yaml changed the guide's \"## Tests\" list, so table-reach diverged with no engine change"
+    expected: A fixture that moves only when the engine does
+    cause: "the guide prompt lists every changes.yaml test (app/guide.rs); A-2 masked only the \"What changed recently\" list"
+    severity: minor
+    status: cleared
+    cleared_by: "fight-body-link build: mask_changes leaves the Tests list out of the request comparison too"
+    refs: []
+  - id: A-9
+    fixture: scenario fight-moves (stand-in, 10-26, rerolled)
+    anchor: "fight-moves.yaml, shove-reached-bodies and trip-reached-bodies"
+    observed: "The checks looked for the move's own words in the body log (\"fight: trip\"), but a row carries the words the move was read as; a trip read as \"hook ankle, trip, shove chest\" floored the thug and the check still failed"
+    expected: A check that reads the outcome, whatever words the move had
+    cause: the check's design; engine rows were tagged with the move's words only
+    severity: major
+    status: cleared
+    cleared_by: "fight-body-link 1a398d9: outcome rows say what happened (\"fight: taken down\", \"is driven back\", \"Kit pins ...\") and the checks read those"
+    refs: []
+  - id: A-10
+    fixture: scenario fight-moves (stand-in, 10-26, rerolled)
+    anchor: "fight-moves.yaml, pin-worked"
+    observed: "The pin precondition matched any line containing \"pin\", so a shove \"until his spine hits the rail\" counted as a pin that worked and pin-reached-bodies failed"
+    expected: A precondition that matches the move, not a word inside another word
+    cause: fight_has matched substrings only
+    severity: minor
+    status: cleared
+    cleared_by: "weaponless-moves build: fight_has and fight_after take /a|b/ for whole words; pin-worked uses /pin|pins|pinning/"
+    refs: []

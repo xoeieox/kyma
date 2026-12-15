@@ -1,0 +1,197 @@
+/* Base rules for the new Kyma shell. Scoped to .kyma-app so the older
+   GM-companion routes keep their own look during the pivot. */
+
+.kyma-app {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--ui);
+  font-size: 14px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+.kyma-app *,
+.kyma-app *::before,
+.kyma-app *::after {
+  box-sizing: border-box;
+}
+
+.kyma-app button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  text-align: inherit;
+}
+
+.kyma-app a {
+  color: var(--pc);
+}
+.kyma-app a:hover {
+  color: var(--ink);
+}
+
+/* Non-negotiable 11: every focusable element gets a 2px --focus outline, 2px offset. */
+.kyma-app :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.kyma-app .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Shared control styles from the handoff */
+.kyma-app .k-primary {
+  background: var(--pc);
+  color: var(--bg);
+  font-weight: 700;
+  border-radius: 8px;
+}
+.kyma-app .k-outline {
+  border: 1.5px solid var(--edge);
+  border-radius: 8px;
+  font-weight: 700;
+}
+.kyma-app .k-popover {
+  position: absolute;
+  background: var(--raise);
+  border: 1.5px solid var(--edge);
+  border-radius: 10px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+.kyma-app .k-label {
+  font: 500 10.5px var(--mono);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Chat voices (prose.ts). Shape first: emotes are italic, speech keeps its
+   quotes; colour is the third cue and can be switched off in Aa. */
+.kyma-app .voices p {
+  margin: 0;
+}
+.kyma-app .voices p + p {
+  margin-top: 0.7em;
+}
+.kyma-app .voices .emote {
+  font-style: italic;
+  color: var(--emote);
+}
+.kyma-app .voices .speech {
+  color: var(--speech);
+}
+.kyma-app[data-voices='plain'] .voices .speech {
+  color: inherit;
+}
+/* A thought (turn beats, D-120): yours alone. Shape first, a soft wash and
+   italic, so it never reads as said or done; colour stays even in plain. */
+.kyma-app .voices .thought {
+  font-style: italic;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--muted) 11%, transparent);
+  border-radius: 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 0 2px;
+}
+.kyma-app .voices .mk {
+  font-size: 0;
+}
+/* Out-of-character asides inside a paragraph, (( )) kept visible. */
+.kyma-app .ooc-inline {
+  font-family: var(--ui);
+  font-size: 0.86em;
+  color: var(--muted);
+  font-style: normal;
+  border: 1px dashed var(--edge);
+  border-radius: 6px;
+  padding: 0 5px;
+}
+
+/* Segmented control (Aa menu, Settings) */
+.kyma-app .k-seg {
+  display: flex;
+  border: 1.5px solid var(--edge);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.kyma-app .k-seg button {
+  flex: 1;
+  text-align: center;
+  padding: 5px 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink2);
+}
+.kyma-app .k-seg button[aria-checked='true'] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.kyma-app .voices .img-ref {
+  font: 12px var(--mono);
+  color: var(--muted);
+}
+
+/* A reply flowing in (prose.ts flowHtml): each word fades up in turn. */
+.kyma-app .voices .flow {
+  opacity: 0;
+  animation: kyma-flow 420ms var(--ease-settle) forwards;
+}
+@keyframes kyma-flow {
+  from {
+    opacity: 0;
+    filter: blur(1.5px);
+  }
+  to {
+    opacity: 1;
+    filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kyma-app .voices .flow {
+    opacity: 1;
+    animation: none;
+  }
+}
+
+/* Form fields take the skin (zero specificity, so a component's own style still wins):
+   without this, text inputs and selects fall back to the browser's white in Graphite. */
+:where(.kyma-app) :is(input:not([type]), input[type='text'], input[type='search'], input[type='number'], input[type='url'], input[type='email'], input[type='password'], select, textarea) {
+  background: var(--raise);
+  color: var(--ink);
+  border: 1.5px solid var(--edge);
+  border-radius: 8px;
+  padding: 5px 8px;
+  font: inherit;
+  font-size: 13.5px;
+  color-scheme: light;
+}
+:where(.kyma-app[data-skin='graphite']) :is(input, select, textarea) {
+  color-scheme: dark;
+}
+:where(.kyma-app) :is(input, textarea)::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+:where(.kyma-app) select {
+  cursor: pointer;
+}

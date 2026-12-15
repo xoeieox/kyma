@@ -1,0 +1,1051 @@
+{
+  "bodies": {
+    "adult_ok": false,
+    "anchors": [
+      "table",
+      "back door",
+      "crates",
+      "drainpipe",
+      "balcony",
+      "clothesline",
+      "wall"
+    ],
+    "block": "<BODIES>\nKit: climbing, right hand lifted; facing Brick. Holds glass of water (0.3 kg, 12 cm) in the right hand. Load 0.3 kg: light.\nBrick: climbing; facing Kit.\nRed Sash Thug: lying face down. Weight on: chest, waist. Holds knife (0.2 kg, 25 cm, quick in the hand, only at grappling range) in the right hand. Load 0.2 kg: light.\nRed Sash Lookout: standing. Holds knife (0.2 kg, 25 cm, quick in the hand, only at grappling range) in the right hand. Load 0.2 kg: light.\nContacts: Kit holds the wall (left hand); Brick rests against the wall (right shoulder); Brick has a foot on the drainpipe (left foot); Brick holds the wall (left hand).\nDistances: Kit–Brick within arm's reach; Kit–Red Sash Thug within arm's reach; Kit–Red Sash Lookout near; Brick–Red Sash Thug within arm's reach; Brick–Red Sash Lookout near; Red Sash Thug–Red Sash Lookout near.\nIn the room: table, back door, crates, drainpipe, balcony, clothesline, wall.\n</BODIES>",
+    "bodies": [
+      {
+        "adult": false,
+        "age": null,
+        "age_note": "no card",
+        "back_to": null,
+        "base": "standing",
+        "capacity_kg": 30.0,
+        "custom": null,
+        "face": "<id>",
+        "held": [
+          {
+            "hands": [
+              "hand_r"
+            ],
+            "item": "glass",
+            "label": "glass of water",
+            "profile": "glass of water (0.3 kg, 12 cm)"
+          }
+        ],
+        "lifted": [
+          "hand_r"
+        ],
+        "load_kg": 0.30000001192092896,
+        "name": "Kit",
+        "out": false,
+        "parts": [],
+        "pinned_by": null,
+        "posture": "climbing",
+        "posture_label": "climbing, right hand lifted",
+        "sensing": "",
+        "support": [
+          "hand_l",
+          "foot_l",
+          "foot_r"
+        ],
+        "tier": "light",
+        "worn": []
+      },
+      {
+        "adult": false,
+        "age": null,
+        "age_note": "not stated",
+        "back_to": null,
+        "base": "standing",
+        "capacity_kg": 30.0,
+        "custom": null,
+        "face": "pc",
+        "held": [],
+        "lifted": [],
+        "load_kg": -0.0,
+        "name": "Brick",
+        "out": false,
+        "parts": [],
+        "pinned_by": null,
+        "posture": "climbing",
+        "posture_label": "climbing",
+        "sensing": "",
+        "support": [
+          "hand_l",
+          "hand_r",
+          "foot_l",
+          "foot_r"
+        ],
+        "tier": "light",
+        "worn": []
+      },
+      {
+        "adult": false,
+        "age": null,
+        "age_note": "no card",
+        "back_to": null,
+        "base": "prone",
+        "capacity_kg": 30.0,
+        "custom": null,
+        "face": null,
+        "held": [
+          {
+            "hands": [
+              "hand_r"
+            ],
+            "item": "knife",
+            "label": "knife",
+            "profile": "knife (0.2 kg, 25 cm, quick in the hand, only at grappling range)"
+          }
+        ],
+        "lifted": [],
+        "load_kg": 0.20000000298023224,
+        "name": "Red Sash Thug",
+        "out": false,
+        "parts": [],
+        "pinned_by": null,
+        "posture": "prone",
+        "posture_label": "lying face down",
+        "sensing": "",
+        "support": [
+          "chest",
+          "waist"
+        ],
+        "tier": "light",
+        "worn": []
+      },
+      {
+        "adult": false,
+        "age": null,
+        "age_note": "no card",
+        "back_to": null,
+        "base": "standing",
+        "capacity_kg": 30.0,
+        "custom": null,
+        "face": null,
+        "held": [
+          {
+            "hands": [
+              "hand_r"
+            ],
+            "item": "knife",
+            "label": "knife",
+            "profile": "knife (0.2 kg, 25 cm, quick in the hand, only at grappling range)"
+          }
+        ],
+        "lifted": [],
+        "load_kg": 0.20000000298023224,
+        "name": "Red Sash Lookout",
+        "out": false,
+        "parts": [],
+        "pinned_by": null,
+        "posture": "standing",
+        "posture_label": "standing",
+        "sensing": "",
+        "support": [
+          "foot_l",
+          "foot_r"
+        ],
+        "tier": "light",
+        "worn": []
+      }
+    ],
+    "contacts": [
+      {
+        "from": "pc",
+        "kind": "holds",
+        "limb": "hand_l",
+        "pin": false,
+        "region": null,
+        "to": "anchor:wall",
+        "words": "Kit holds the wall (left hand)"
+      },
+      {
+        "from": "<id>",
+        "kind": "rests_on",
+        "limb": "shoulder_r",
+        "pin": false,
+        "region": null,
+        "to": "anchor:wall",
+        "words": "Brick rests against the wall (right shoulder)"
+      },
+      {
+        "from": "<id>",
+        "kind": "foot_on",
+        "limb": "foot_l",
+        "pin": false,
+        "region": null,
+        "to": "anchor:drainpipe",
+        "words": "Brick has a foot on the drainpipe (left foot)"
+      },
+      {
+        "from": "<id>",
+        "kind": "holds",
+        "limb": "hand_l",
+        "pin": false,
+        "region": null,
+        "to": "anchor:wall",
+        "words": "Brick holds the wall (left hand)"
+      }
+    ],
+    "distances": [
+      {
+        "a": "pc",
+        "b": "<id>",
+        "range": "adjacent"
+      },
+      {
+        "a": "pc",
+        "b": "mon:<id>",
+        "range": "adjacent"
+      },
+      {
+        "a": "pc",
+        "b": "mon:<id>",
+        "range": "near"
+      },
+      {
+        "a": "<id>",
+        "b": "mon:<id>",
+        "range": "adjacent"
+      },
+      {
+        "a": "<id>",
+        "b": "mon:<id>",
+        "range": "near"
+      },
+      {
+        "a": "mon:<id>",
+        "b": "mon:<id>",
+        "range": "near"
+      }
+    ],
+    "item_notes": [],
+    "log": [
+      {
+        "claim": "Brick: punch(hand_r -> Red Sash Thug.face)",
+        "n": 47,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick punches at Red Sash Thug's face with their right hand"
+      },
+      {
+        "claim": "Brick: step(toward=Red Sash Thug)",
+        "n": 46,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick and Red Sash Thug are within arm's reach"
+      },
+      {
+        "claim": "Brick: release(hand_r)",
+        "n": 45,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick lets go with their right hand"
+      },
+      {
+        "claim": "Brick: climb(wall)",
+        "n": 44,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick holds the wall (left hand)"
+      },
+      {
+        "claim": "Brick: climb(wall)",
+        "n": 43,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick holds the wall (right hand)"
+      },
+      {
+        "claim": "Brick: climb(wall)",
+        "n": 42,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick is now climbing"
+      },
+      {
+        "claim": "Brick: punch(hand_r -> Red Sash Thug.face)",
+        "n": 41,
+        "refused": true,
+        "source": "npc",
+        "words": "Brick tried \"punch(hand_r -> Red Sash Thug.face)\" and couldn't: Brick's right hand is on the wall (release it first)"
+      },
+      {
+        "claim": "fight: taken down",
+        "n": 40,
+        "refused": false,
+        "source": "engine",
+        "words": "Red Sash Thug is now lying face down"
+      },
+      {
+        "claim": "fight: Water blinds him, then a sweep",
+        "n": 39,
+        "refused": false,
+        "source": "engine",
+        "words": "Kit and Red Sash Thug are within arm's reach"
+      },
+      {
+        "claim": "fight: Knife",
+        "n": 38,
+        "refused": false,
+        "source": "engine",
+        "words": "Red Sash Thug and Brick are within arm's reach"
+      },
+      {
+        "claim": "fight: armed",
+        "n": 37,
+        "refused": false,
+        "source": "engine",
+        "words": "Red Sash Lookout holds the knife in the right hand"
+      },
+      {
+        "claim": "",
+        "n": 36,
+        "refused": false,
+        "source": "engine",
+        "words": "Red Sash Lookout is in the scene"
+      },
+      {
+        "claim": "fight: armed",
+        "n": 35,
+        "refused": false,
+        "source": "engine",
+        "words": "Red Sash Thug holds the knife in the right hand"
+      },
+      {
+        "claim": "",
+        "n": 34,
+        "refused": false,
+        "source": "engine",
+        "words": "Red Sash Thug is in the scene"
+      },
+      {
+        "claim": "Kit: move(to=Brick, range=adjacent)",
+        "n": 33,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit and Brick are within arm's reach"
+      },
+      {
+        "claim": "Kit: let_go(Brick)",
+        "n": 32,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit lets go of Brick"
+      },
+      {
+        "claim": "Brick: stand_on(foot_l -> drainpipe)",
+        "n": 30,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick has a foot on the drainpipe (left foot)"
+      },
+      {
+        "claim": "Brick: lean(shoulder_r -> wall)",
+        "n": 29,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick rests against the wall (right shoulder)"
+      },
+      {
+        "claim": "Kit: sweep(foot_r -> Brick.ankle_l)",
+        "n": 28,
+        "refused": true,
+        "source": "pc",
+        "words": "Kit tried \"sweep(foot_r -> Brick.ankle_l)\" and couldn't: Brick is near from Kit; step closer first"
+      },
+      {
+        "claim": "Kit: dodge()",
+        "n": 27,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit dodges"
+      },
+      {
+        "claim": "Brick: assume(climbing)",
+        "n": 26,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick is now climbing"
+      },
+      {
+        "claim": "Kit: climb(wall)",
+        "n": 25,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit holds the wall (left hand)"
+      },
+      {
+        "claim": "Kit: climb(wall)",
+        "n": 24,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit is now climbing, right hand lifted"
+      },
+      {
+        "claim": "Kit: climb(wall)",
+        "n": 23,
+        "refused": false,
+        "source": "pc",
+        "words": "there is a wall here"
+      },
+      {
+        "claim": "Kit: land()",
+        "n": 22,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit lands"
+      },
+      {
+        "claim": "Kit: land()",
+        "n": 21,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit is now crouching"
+      },
+      {
+        "claim": "Kit: jump()",
+        "n": 20,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit jumps"
+      },
+      {
+        "claim": "Kit: step(away=Brick)",
+        "n": 19,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit and Brick are near"
+      },
+      {
+        "claim": "Brick: step(toward=Kit)",
+        "n": 18,
+        "refused": false,
+        "source": "npc",
+        "words": "Brick and Kit are within arm's reach"
+      },
+      {
+        "claim": "Kit: assume(crouching)",
+        "n": 17,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit is now crouching"
+      },
+      {
+        "claim": "Kit: land()",
+        "n": 16,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit lands"
+      },
+      {
+        "claim": "Kit: land()",
+        "n": 15,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit is now crouching"
+      },
+      {
+        "claim": "Kit: vault(table)",
+        "n": 14,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit vaults over the table, one hand on it"
+      },
+      {
+        "claim": "Brick: move(to=Kit, range=near)",
+        "n": 13,
+        "refused": false,
+        "source": "gm",
+        "words": "Brick and Kit are near"
+      },
+      {
+        "claim": "Brick: face(Kit)",
+        "n": 12,
+        "refused": false,
+        "source": "gm",
+        "words": "Brick turns to face Kit"
+      },
+      {
+        "claim": "Kit: face(Brick)",
+        "n": 11,
+        "refused": false,
+        "source": "gm",
+        "words": "Kit turns to face Brick"
+      },
+      {
+        "claim": "Kit: take(glass, hand_r)",
+        "n": 10,
+        "refused": false,
+        "source": "gm",
+        "words": "Kit holds the glass of water in the right hand"
+      },
+      {
+        "claim": "room(clothesline)",
+        "n": 9,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a clothesline here"
+      },
+      {
+        "claim": "room(balcony)",
+        "n": 8,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a balcony here"
+      },
+      {
+        "claim": "room(drainpipe)",
+        "n": 7,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a drainpipe here"
+      },
+      {
+        "claim": "room(crates)",
+        "n": 6,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a crates here"
+      },
+      {
+        "claim": "room(back door)",
+        "n": 5,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a back door here"
+      },
+      {
+        "claim": "room(table)",
+        "n": 4,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a table here"
+      },
+      {
+        "claim": "",
+        "n": 3,
+        "refused": false,
+        "source": "engine",
+        "words": "Brick is in the scene"
+      },
+      {
+        "claim": "",
+        "n": 2,
+        "refused": false,
+        "source": "engine",
+        "words": "Kit is in the scene"
+      }
+    ],
+    "new_items": [],
+    "on": true,
+    "overrides": [],
+    "scene": {
+      "families": [],
+      "out": []
+    },
+    "ties": [],
+    "waiting": []
+  },
+  "fight": {
+    "acting": true,
+    "candidates": [
+      {
+        "has_sheet": false,
+        "name": "Kit",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      },
+      {
+        "has_sheet": false,
+        "name": "Brick",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      }
+    ],
+    "choosing": "player",
+    "initiative": "Initiative · Red Sash Lookout 20 · Brick 19 · Red Sash Thug 14 · Kit 2 · Red Sash Lookout acts first",
+    "intents": [
+      {
+        "actor": "mon:<id>",
+        "kind": "attempt",
+        "line": "ducks along the wall toward the stairs",
+        "name": "Red Sash Lookout",
+        "pick": false,
+        "reason": "His partner's pinned and it's not his fight. The stairs are still open.",
+        "side": "opposition",
+        "yours": false
+      },
+      {
+        "actor": "<id>",
+        "kind": "attempt",
+        "line": "steps square across the stairs, arms loose",
+        "name": "Brick",
+        "pick": false,
+        "reason": "Nobody leaves this room on his watch.",
+        "side": "party",
+        "yours": false
+      },
+      {
+        "actor": "mon:<id>",
+        "kind": "attempt",
+        "line": "heaves under the knee, clawing for his blade",
+        "name": "Red Sash Thug",
+        "pick": false,
+        "reason": "Pinned, but he won't lose the knife.",
+        "side": "opposition",
+        "yours": false
+      }
+    ],
+    "limits": [
+      {
+        "declared": false,
+        "name": "Brick",
+        "never_goes": [],
+        "wont_do": []
+      }
+    ],
+    "log": [
+      {
+        "kind": "start",
+        "round": 1,
+        "text": "Fight begins · 2 against the party · initiative Red Sash Lookout 20 · Brick 19 · Red Sash Thug 14 · Kit 2"
+      },
+      {
+        "kind": "declare",
+        "note": "1 model call in T s",
+        "round": 1,
+        "text": "Round 1 · 3 declared"
+      },
+      {
+        "kind": "chosen",
+        "round": 1,
+        "text": "Kit · means to try to Water blinds him, then a sweep"
+      },
+      {
+        "kind": "social",
+        "round": 1,
+        "text": "Red Sash Lookout → Kit · Taunt · 3 vs 6 · fail: no effect"
+      },
+      {
+        "kind": "social",
+        "round": 1,
+        "text": "Brick → Red Sash Thug · Taunt · 3 vs 6 · fail: no effect"
+      },
+      {
+        "kind": "act",
+        "round": 1,
+        "text": "Red Sash Thug → Brick · Knife · 11+3 vs AC 10 · hit −2 HP"
+      },
+      {
+        "kind": "attempt",
+        "round": 1,
+        "text": "Kit · tries to water blinds him, then a sweep · 2d6 3+1+2 vs 6 · success"
+      },
+      {
+        "kind": "declare",
+        "note": "1 model call in T s",
+        "round": 2,
+        "text": "Round 2 · 3 declared"
+      },
+      {
+        "kind": "chosen",
+        "round": 2,
+        "text": "Kit · means to try to Pins with knee, disarms knife; clever"
+      },
+      {
+        "kind": "attempt",
+        "round": 2,
+        "text": "Red Sash Lookout · tries to slip toward the stairs · 2d6 2+6 vs 8 · success"
+      },
+      {
+        "kind": "act",
+        "round": 2,
+        "text": "Brick → Red Sash Thug · Strike · 13+2+2 vs AC 11 · hit −3 HP"
+      },
+      {
+        "kind": "act",
+        "round": 2,
+        "text": "Red Sash Thug → Kit · Knife · 15+3-2 vs AC 10 · hit −2 HP"
+      },
+      {
+        "kind": "attempt",
+        "round": 2,
+        "text": "Kit · tries to pins with knee, disarms knife; clever · 2d6 3+2+2 vs 8 · fail"
+      },
+      {
+        "kind": "declare",
+        "note": "1 model call in T s",
+        "round": 3,
+        "text": "Round 3 · 3 declared"
+      }
+    ],
+    "phase": "choose",
+    "said": [
+      "Combat begins. On one side: Kit, Brick. Against them: Red Sash Thug (A harbour gang knifeman), Red Sash Lookout (Wiry, quick, cowardly).",
+      "",
+      "",
+      "Red Sash Lookout tries to goad Kit into coming for Red Sash Lookout (jeers at Kit for stepping to Brick's side, hanging back behind the thug): it doesn't work. No one is hurt by it.",
+      "Brick tries to goad Red Sash Thug into coming for Brick (flatly tells the knifeman the balcony is his last mistake of the night): it doesn't work. No one is hurt by it.",
+      "Red Sash Thug uses Knife on Brick (lunges low with the blade at Brick's ribs): a hit, a real but light wound; Brick is now barely hurt.",
+      "Kit tries to water blinds him, then a sweep: it works.",
+      "",
+      "",
+      "Red Sash Lookout tries to slip toward the stairs: it works.",
+      "Brick uses Strike on Red Sash Thug (steps in to put Red Sash Thug down with one heavy strike): a hit, a serious wound; Red Sash Thug is now hurt but steady.",
+      "Red Sash Thug uses Knife on Kit (swipes the knife at Kit while wiping water from his eyes): a hit, a real but light wound; Kit is now barely hurt.",
+      "Kit tries to pins with knee, disarms knife; clever: it doesn't work.",
+      ""
+    ],
+    "stale": null,
+    "state": {
+      "active": true,
+      "dm": false,
+      "fighters": [
+        {
+          "conditions": [],
+          "down": false,
+          "entrant": {
+            "initiative": 2,
+            "name": "Kit",
+            "note": "",
+            "sheet": {
+              "ac": 10,
+              "actions": [
+                {
+                  "amount": 3,
+                  "bonus": 2,
+                  "effect": null,
+                  "name": "Strike",
+                  "reach": "engaged"
+                }
+              ],
+              "hp": 10,
+              "init": 0
+            },
+            "side": "party",
+            "zone": "near"
+          },
+          "hp": 8
+        },
+        {
+          "conditions": [],
+          "down": false,
+          "entrant": {
+            "initiative": 19,
+            "name": "Brick",
+            "note": "",
+            "sheet": {
+              "ac": 10,
+              "actions": [
+                {
+                  "amount": 3,
+                  "bonus": 2,
+                  "effect": null,
+                  "name": "Strike",
+                  "reach": "engaged"
+                }
+              ],
+              "hp": 10,
+              "init": 0
+            },
+            "side": "party",
+            "zone": "near"
+          },
+          "hp": 8
+        },
+        {
+          "conditions": [],
+          "down": false,
+          "entrant": {
+            "initiative": 14,
+            "name": "Red Sash Thug",
+            "note": "A harbour gang knifeman.",
+            "sheet": {
+              "ac": 11,
+              "actions": [
+                {
+                  "amount": 4,
+                  "bonus": 3,
+                  "dice": "1d4+1",
+                  "effect": null,
+                  "name": "Knife",
+                  "reach": "engaged"
+                }
+              ],
+              "hp": 7,
+              "init": 1
+            },
+            "side": "opposition",
+            "zone": "near"
+          },
+          "hp": 4
+        },
+        {
+          "conditions": [],
+          "down": false,
+          "entrant": {
+            "initiative": 20,
+            "name": "Red Sash Lookout",
+            "note": "Wiry, quick, cowardly.",
+            "sheet": {
+              "ac": 12,
+              "actions": [
+                {
+                  "amount": 4,
+                  "bonus": 3,
+                  "dice": "1d4+1",
+                  "effect": null,
+                  "name": "Knife",
+                  "reach": "engaged"
+                }
+              ],
+              "hp": 5,
+              "init": 2
+            },
+            "side": "opposition",
+            "zone": "near"
+          },
+          "hp": 5
+        }
+      ],
+      "order": [
+        "mon:<id>",
+        "<id>",
+        "mon:<id>",
+        "player"
+      ],
+      "pending": [
+        {
+          "action": "bolt for the stairs",
+          "actor": "mon:<id>",
+          "dc": 8,
+          "kind": "attempt",
+          "line": "ducks along the wall toward the stairs",
+          "reason": "His partner's pinned and it's not his fight. The stairs are still open.",
+          "style": 0,
+          "target": ""
+        },
+        {
+          "action": "block the stairs",
+          "actor": "<id>",
+          "dc": 8,
+          "kind": "attempt",
+          "line": "steps square across the stairs, arms loose",
+          "reason": "Nobody leaves this room on his watch.",
+          "style": 0,
+          "target": "mon:<id>"
+        },
+        {
+          "action": "wrench free of the knee and grab for the knife",
+          "actor": "mon:<id>",
+          "dc": 8,
+          "kind": "attempt",
+          "line": "heaves under the knee, clawing for his blade",
+          "reason": "Pinned, but he won't lose the knife.",
+          "style": 0,
+          "target": ""
+        }
+      ],
+      "round": 3,
+      "stale": null,
+      "turn": 0
+    }
+  },
+  "messages": [
+    {
+      "beat": null,
+      "content": "I keep the glass of water in my right hand, vault the nearest table with my left as Brick lunges for me, and land in a crouch on the far side. \"Evening!\"",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "Brick rounds the end of the table in two unhurried steps, his eyes on the glass in Kit's hand rather than on Kit.\n\n\"Evening.\" He stops at arm's length and nods at the glass. \"That's the third water tonight. Don't think I didn't count.\"",
+      "kind": "npc",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "I sprint out the back door into the alley, jump onto the stack of crates and climb the drainpipe one-handed, holding the glass out to the side.",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "Brick doesn't break stride. He's through the back door before it stops swinging, and he takes the crates in one heavy step, the wood groaning under him. Above him Kit is already halfway up the drainpipe, one hand clamped on the iron, the glass held out to the side like an offering.\n\nHe looks up at the water, then at the balcony, and his jaw tightens.\n\n\"Put it down and I'll pretend I didn't see that,\" he calls. Then he reaches for the pipe.",
+      "kind": "npc",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "{\"actor_id\":\"<id>\",\"actor\":\"Brick\",\"action\":\"Brick climbs the drainpipe after Kit, one hand on the iron, pulling himself up the wall toward the balcony\",\"difficulty\":\"moderate\",\"dc\":12,\"die\":11,\"modifier\":0,\"total\":11,\"outcome\":\"cost\"}",
+      "kind": "check",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "The drainpipe shudders as Brick's weight comes onto it. A bracket near the top pulls loose from the brick with a crack, and the whole pipe sags away from the wall. Brick gets his other hand on the iron and holds, teeth set, until it settles.\n\n\"Don't,\" he grunts up at Kit, \"make me come up there properly.\"\n\nHe keeps climbing, slower now, testing each bracket before he trusts it.",
+      "kind": "npc",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "As he reaches for my collar I duck under his arm and hook his ankle with my foot.",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "Brick's arm closes on empty air where Kit's collar was, and his ankle catches on Kit's foot. The pipe jerks under both of them. He slams his shoulder against the brickwork and jams one boot onto a bracket to keep from swinging loose.\n\n\"Clever,\" he says, breathing hard. He's not smiling, but something close to it crosses his face. \"Now you're on my pipe.\"\n\nHe sets his grip on the iron and looks up at Kit, waiting for the next move.",
+      "kind": "npc",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "*Two men in red sashes vault onto the balcony with knives.* \"Friends of yours?\" *I let go of Brick and step back to his side.*",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "Brick's gaze goes up to the balcony rail, where the two red sashes are already spreading out. He takes in the knives, then the drop, then the pipe, and lets out a slow breath through his nose.\n\n\"Never seen them in my life,\" he says. \"Which is a point in their favour, since most of the people I see are trouble.\"\n\nHe shifts his weight onto the boot on the bracket and doesn't look away from the men. \"You let go of the wall for them, Kit. That was a mistake.\"",
+      "kind": "npc",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"start\",\"entrants\":[{\"id\":\"player\",\"name\":\"Kit\",\"side\":\"party\",\"sheet\":{\"hp\":10,\"ac\":10,\"init\":0,\"actions\":[{\"name\":\"Strike\",\"bonus\":2,\"amount\":3,\"reach\":\"engaged\",\"effect\":null}]},\"zone\":\"near\",\"initiative\":2,\"note\":\"\"},{\"id\":\"<id>\",\"name\":\"Brick\",\"side\":\"party\",\"sheet\":{\"hp\":10,\"ac\":10,\"init\":0,\"actions\":[{\"name\":\"Strike\",\"bonus\":2,\"amount\":3,\"reach\":\"engaged\",\"effect\":null}]},\"zone\":\"near\",\"initiative\":19,\"note\":\"\"},{\"id\":\"mon:<id>\",\"name\":\"Red Sash Thug\",\"side\":\"opposition\",\"sheet\":{\"hp\":7,\"ac\":11,\"init\":1,\"actions\":[{\"name\":\"Knife\",\"bonus\":3,\"amount\":4,\"dice\":\"1d4+1\",\"reach\":\"engaged\",\"effect\":null}]},\"zone\":\"near\",\"initiative\":14,\"note\":\"A harbour gang knifeman.\"},{\"id\":\"mon:<id>\",\"name\":\"Red Sash Lookout\",\"side\":\"opposition\",\"sheet\":{\"hp\":5,\"ac\":12,\"init\":2,\"actions\":[{\"name\":\"Knife\",\"bonus\":3,\"amount\":4,\"dice\":\"1d4+1\",\"reach\":\"engaged\",\"effect\":null}]},\"zone\":\"near\",\"initiative\":20,\"note\":\"Wiry, quick, cowardly.\"}],\"dm\":false,\"said\":\"Combat begins. On one side: Kit, Brick. Against them: Red Sash Thug (A harbour gang knifeman), Red Sash Lookout (Wiry, quick, cowardly).\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"declare\",\"round\":1,\"intents\":[{\"actor\":\"mon:<id>\",\"kind\":\"social\",\"action\":\"Taunt\",\"target\":\"player\",\"line\":\"jeers at Kit for stepping to Brick's side, hanging back behind the thug\",\"reason\":\"Wiry and quick, he'd rather talk big than get his hands dirty first\",\"style\":0,\"dc\":0},{\"actor\":\"<id>\",\"kind\":\"social\",\"action\":\"Taunt\",\"target\":\"mon:<id>\",\"line\":\"flatly tells the knifeman the balcony is his last mistake of the night\",\"reason\":\"Patient and proud of never losing a runner; he doesn't need to rush\",\"style\":0,\"dc\":0},{\"actor\":\"mon:<id>\",\"kind\":\"attack\",\"action\":\"Knife\",\"target\":\"<id>\",\"line\":\"lunges low with the blade at Brick's ribs\",\"reason\":\"He came up the balcony to cut someone, and Brick is the biggest body in reach\",\"style\":0,\"dc\":0}],\"chosen\":false,\"ms\":0,\"calls\":1,\"said\":\"\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "I throw the glass of water in the thug's face and sweep his legs out from under him.",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"declare\",\"round\":1,\"intents\":[{\"actor\":\"player\",\"kind\":\"attempt\",\"action\":\"Water blinds him, then a sweep\",\"target\":\"mon:<id>\",\"line\":\"try to Water blinds him, then a sweep\",\"style\":2,\"why\":\"Water blinds him, then a sweep (grapples and shoves get their own rules later; for now it's an attempt)\",\"dc\":6}],\"chosen\":true,\"ms\":0,\"calls\":0,\"said\":\"\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"social\",\"actor\":\"mon:<id>\",\"action\":\"Taunt\",\"target\":\"player\",\"die\":3,\"against\":6,\"style\":0,\"why\":\"jeers at Kit for stepping to Brick's side, hanging back behind the thug\",\"result\":\"fail\",\"condition\":null,\"said\":\"Red Sash Lookout tries to goad Kit into coming for Red Sash Lookout (jeers at Kit for stepping to Brick's side, hanging back behind the thug): it doesn't work. No one is hurt by it.\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"social\",\"actor\":\"<id>\",\"action\":\"Taunt\",\"target\":\"mon:<id>\",\"die\":3,\"against\":6,\"style\":0,\"why\":\"flatly tells the knifeman the balcony is his last mistake of the night\",\"result\":\"fail\",\"condition\":null,\"said\":\"Brick tries to goad Red Sash Thug into coming for Brick (flatly tells the knifeman the balcony is his last mistake of the night): it doesn't work. No one is hurt by it.\"}",
+      "kind": "combat",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"act\",\"actor\":\"mon:<id>\",\"action\":\"Knife\",\"target\":\"<id>\",\"die\":11,\"style\":0,\"why\":\"lunges low with the blade at Brick's ribs\",\"result\":\"hit\",\"delta\":-2,\"effect\":null,\"dmg\":\"1d4+1: 1+1 = 2\",\"said\":\"Red Sash Thug uses Knife on Brick (lunges low with the blade at Brick's ribs): a hit, a real but light wound; Brick is now barely hurt.\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"attempt\",\"actor\":\"player\",\"what\":\"Water blinds him, then a sweep\",\"dice\":[3,1],\"style\":2,\"dc\":6,\"result\":\"success\",\"said\":\"Kit tries to water blinds him, then a sweep: it works.\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"declare\",\"round\":2,\"intents\":[{\"actor\":\"mon:<id>\",\"kind\":\"attempt\",\"action\":\"slip toward the stairs\",\"target\":\"\",\"line\":\"edges toward the stairs, hoping to slip away while the others are busy\",\"reason\":\"Not paid to die on a balcony; shouting for help would only draw attention to himself.\",\"style\":0,\"dc\":8},{\"actor\":\"<id>\",\"kind\":\"attack\",\"action\":\"Strike\",\"target\":\"mon:<id>\",\"line\":\"steps in to put Red Sash Thug down with one heavy strike\",\"reason\":\"The knifeman cut him, and Brick has never let a runner walk away from a lesson.\",\"style\":0,\"dc\":0},{\"actor\":\"mon:<id>\",\"kind\":\"attack\",\"action\":\"Knife\",\"target\":\"player\",\"line\":\"swipes the knife at Kit while wiping water from his eyes\",\"reason\":\"Kit made a fool of him, and he wants that answered in blood.\",\"style\":0,\"dc\":0}],\"chosen\":false,\"ms\":0,\"calls\":1,\"said\":\"\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "The glass cracks against the thug's face and sprays water across the balcony boards. He staggers as Kit's sweep catches his legs, and the knife comes around wild. It isn't aimed at Kit. It's a low, ugly lunge at Brick's ribs.\n\nBrick twists on the pipe. The blade opens his side for a hand's width. He grunts, more annoyed than hurt, and blood starts to run under his shirt.\n\n\"That's one,\" he says. He doesn't look at the wound. His eyes stay on the thug. \"The balcony's your last mistake of the night, friend. Think about that while you wipe your eyes.\"\n\nUp on the balcony, the wiry lookout has backed to the rail. He sneers at Kit, loud enough for everyone to hear. \"Hero, is it? Standing next to a man on a drainpipe? Real brave.\" Then his gaze slides toward the stairs, and his heels start to inch that way.\n\nThe thug blinks water out of his eyes and grips the knife tighter. He's looking at Kit now, and the blade is already drifting toward them.\n\nKit's push holds. The thug is still off balance and has to give ground, and Brick doesn't move to help. He just keeps his grip on the iron and his weight on the bracket, watching the knifeman's feet.",
+      "kind": "npc",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "I pin the thug with my knee and twist the knife out of his hand.",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"declare\",\"round\":2,\"intents\":[{\"actor\":\"player\",\"kind\":\"attempt\",\"action\":\"Pins with knee, disarms knife; clever\",\"target\":\"mon:<id>\",\"line\":\"try to Pins with knee, disarms knife; clever\",\"style\":2,\"why\":\"Pins with knee, disarms knife; clever\",\"dc\":8}],\"chosen\":true,\"ms\":0,\"calls\":0,\"said\":\"\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"attempt\",\"actor\":\"mon:<id>\",\"what\":\"slip toward the stairs\",\"dice\":[2,6],\"style\":0,\"dc\":8,\"result\":\"success\",\"said\":\"Red Sash Lookout tries to slip toward the stairs: it works.\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"act\",\"actor\":\"<id>\",\"action\":\"Strike\",\"target\":\"mon:<id>\",\"die\":13,\"style\":0,\"why\":\"steps in to put Red Sash Thug down with one heavy strike\",\"result\":\"hit\",\"delta\":-3,\"effect\":null,\"dmg\":\"3\",\"edge\":2,\"said\":\"Brick uses Strike on Red Sash Thug (steps in to put Red Sash Thug down with one heavy strike): a hit, a serious wound; Red Sash Thug is now hurt but steady.\"}",
+      "kind": "combat",
+      "speaker": "Brick"
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"act\",\"actor\":\"mon:<id>\",\"action\":\"Knife\",\"target\":\"player\",\"die\":15,\"style\":0,\"why\":\"swipes the knife at Kit while wiping water from his eyes\",\"result\":\"hit\",\"delta\":-2,\"effect\":null,\"dmg\":\"1d4+1: 1+1 = 2\",\"edge\":-2,\"said\":\"Red Sash Thug uses Knife on Kit (swipes the knife at Kit while wiping water from his eyes): a hit, a real but light wound; Kit is now barely hurt.\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"attempt\",\"actor\":\"player\",\"what\":\"Pins with knee, disarms knife; clever\",\"dice\":[3,2],\"style\":2,\"dc\":8,\"result\":\"fail\",\"said\":\"Kit tries to pins with knee, disarms knife; clever: it doesn't work.\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"event\":\"declare\",\"round\":3,\"intents\":[{\"actor\":\"mon:<id>\",\"kind\":\"attempt\",\"action\":\"bolt for the stairs\",\"target\":\"\",\"line\":\"ducks along the wall toward the stairs\",\"reason\":\"His partner's pinned and it's not his fight. The stairs are still open.\",\"style\":0,\"dc\":8},{\"actor\":\"<id>\",\"kind\":\"attempt\",\"action\":\"block the stairs\",\"target\":\"mon:<id>\",\"line\":\"steps square across the stairs, arms loose\",\"reason\":\"Nobody leaves this room on his watch.\",\"style\":0,\"dc\":8},{\"actor\":\"mon:<id>\",\"kind\":\"attempt\",\"action\":\"wrench free of the knee and grab for the knife\",\"target\":\"\",\"line\":\"heaves under the knee, clawing for his blade\",\"reason\":\"Pinned, but he won't lose the knife.\",\"style\":0,\"dc\":8}],\"chosen\":false,\"ms\":0,\"calls\":1,\"said\":\"\"}",
+      "kind": "combat",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "Brick hauls himself up the last bracket and swings a leg over the balcony rail. He lands on the boards in one heavy step, already moving. The thug is still heaving under Kit's knee, and Brick doesn't waste a word on him. He tears his right hand off the wall, steps in, and drives that fist into the man's face. The thug folds to one knee, badly hurt but not down.\n\nThe lookout has his back to the wall and is edging toward the stairwell, low and quick, his eyes flicking between Brick and the stairs.\n\nThe thug jerks his head, wiping water from his eyes with his sleeve, and his arm comes around in a swipe that's meant for Kit. The blade catches Kit's forearm and leaves a shallow, stinging line.\n\nKit pushes forward, but the thug has already found his footing, and the push goes nowhere.\n\nBrick shifts his weight toward the top of the stairs, arms loose, as if he means to stand right across them. \"You're not going down those stairs,\" he says to the lookout. \"Not with that much blood on your hands.\"\n\nOn the boards, the thug heaves under Kit's knee, fingers clawing toward the knife.",
+      "kind": "npc",
+      "speaker": "Brick"
+    }
+  ]
+}

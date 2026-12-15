@@ -1,0 +1,11 @@
+# World creation, opening A (D-205, W2 to W4): Kyma's world conversation from
+# a named center, its proposals accepted, primitives derived and accepted,
+# the world sealed.
+session: fx-world-seal
+steps:
+  - world: {name: The Drowned Bell, center: "A bell that rings under the sea whenever someone breaks an oath."}
+  - world_say: "The bell is the center. Above is the oath-courts of the coast cities; below is whatever drowned with the bell. Suggest where things sit."
+  - world_accept
+  - world_say: "Add two places on Here and one spoke on the wheel."
+  - world_accept
+  - world_seal

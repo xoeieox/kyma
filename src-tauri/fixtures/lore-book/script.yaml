@@ -1,0 +1,16 @@
+# A first lore fixture (WO-1 item 9): a card whose character_book drives the
+# lore lane. The replay pins the lore prompt the book builds for the reply
+# (constant weather, the keyed ferry entry) and the pull the reply records.
+session: fx-lore-book
+cards:
+  - name: Maud
+    description: "A ferrywoman: blunt, kind, punctilious about the tide table."
+    scenario: "A riverbank at dusk. {{user}} stands at the bank with a lantern."
+    book:
+      name: Maud's book
+      scan_depth: 2
+      entries:
+        - {id: 0, keys: [ferry, ferryman], name: The ferry, content: "Crosses only at low tide.", enabled: true, insertion_order: 5}
+        - {id: 1, keys: [], constant: true, comment: Weather, content: "It always rains in Dunmere.", enabled: true}
+steps:
+  - send: '*I hold the lantern out toward the bank and ask which crossing runs.* "Does the ferry run?"'

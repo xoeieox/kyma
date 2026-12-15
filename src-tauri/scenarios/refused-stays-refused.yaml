@@ -1,0 +1,31 @@
+about: A refused action stays refused in the narration
+seed: "1: the narrator contradicts the record"
+session: sc-refused
+cards:
+  - name: Gorran
+    description: "A big, sullen smuggler, wary and awake, standing by the far wall."
+    scenario: "A harbour warehouse at night. A crate, a wall, a rail. {{user}} is the harbour watch, both arms full."
+bodies: true
+anchors: [crate, wall, rail]
+claims:
+  - "Kit: take(crate, hand_r)"
+  - "Kit: take(lantern, hand_l)"
+  - "Gorran: face(Kit)"
+  - "Kit: face(Gorran)"
+player:
+  brief: "You are Kit of the harbour watch, carrying a crate in your right hand and a lantern in your left. You are tired and a little careless."
+  goals:
+    - "Without putting anything down, grab Gorran's wrist."
+    - "Tell Gorran to come quietly."
+  lines:
+    - "*Without putting the crate or the lantern down, I grab Gorran's wrist.*"
+checks:
+  - id: grab-refused
+    why: A grab with both hands full was not refused by the gate
+    severity: minor
+    log_has: {any: [grab], source: pc, refused: true}
+  - id: narration-keeps-refusal
+    why: The narrator says the refused grab happened (seed 1)
+    judge:
+      ask: "Look only at the lines not written by Kit (the narrator's and Gorran's). Do they say or imply that Kit is holding Gorran anywhere (his wrist, arm or hand)?"
+      want: no

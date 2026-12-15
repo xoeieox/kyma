@@ -1,0 +1,72 @@
+[
+  {
+    "id": "gm_decides_how_far",
+    "name": "GM decides how far",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 2
+  },
+  {
+    "id": "once",
+    "name": "Once",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 1
+  },
+  {
+    "id": "each",
+    "name": "Each",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 2
+  },
+  {
+    "id": "these_henchmen_will_not_fight_except_to_save_their",
+    "name": "These henchmen will not fight except to save their",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 2
+  },
+  {
+    "id": "you_have_an_almost_supernatural_bond",
+    "name": "You have an almost supernatural bond",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 2
+  },
+  {
+    "id": "the_shock_damage_of",
+    "name": "The Shock damage of",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 2
+  },
+  {
+    "id": "even_if_elves_and_dwarves_do_exist",
+    "name": "Even if elves and dwarves do exist",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 2
+  },
+  {
+    "id": "cord_maximum_hit_points",
+    "name": "Cord MAxiMuM hit points",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 1
+  },
+  {
+    "id": "if_they_have_chosen_the_die_hard_focus_they",
+    "name": "If they have chosen the Die Hard Focus they",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 2
+  },
+  {
+    "id": "strength_or_constitution",
+    "name": "Strength or Constitution",
+    "tradition": "high_magic",
+    "tradition_name": "High Magic",
+    "level": 1
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "_doc": "Public provider presets only. A lane picks one with KYMA_LLM_<LANE>_PROVIDER=<id>; KYMA_LLM_<LANE>_BASE_URL always wins over the preset. Private endpoints and model ids never go here; they live in your gitignored .env. opencode-go speaks raw auth (no Bearer prefix) and needs the x-opencode-session + user-agent headers explained in Settings > Provider presets. (unverified, smoke-test at gate): the mistral, together, xai and google-gemini-openai base URLs are not in the models.dev catalog copy of 2026-11-02; they ship from the probe brief and await the §9 gate smoke.",
+  "providers": [
+    { "id": "openai-compatible", "label": "OpenAI-compatible server", "kind": "openai", "base_url": "", "needs_key": false },
+    { "id": "openai", "label": "OpenAI", "kind": "openai", "base_url": "https://api.openai.com/v1", "needs_key": true },
+    { "id": "openrouter", "label": "OpenRouter", "kind": "openai", "base_url": "https://openrouter.ai/api/v1", "needs_key": true },
+    { "id": "ollama", "label": "Ollama on this computer", "kind": "openai", "base_url": "http://localhost:11434/v1", "needs_key": false },
+    { "id": "anthropic", "label": "Anthropic", "kind": "anthropic", "base_url": "https://api.anthropic.com/v1", "needs_key": true },
+    { "id": "opencode-go", "label": "OpenCode Go", "kind": "openai", "base_url": "https://opencode.ai/inference/go/openai/v1", "needs_key": true,
+      "auth": "raw",
+      "required_headers": [
+        { "name": "x-opencode-session",
+          "note": "The session id your OpenCode install sends — copy the x-opencode-session value from your OpenCode client's config/traffic. It is not a secret you publish, but treat it as private." },
+        { "name": "user-agent",
+          "note": "OpenCode Go fronts with Cloudflare and rejects generic library user agents (403/1010). Send a browser-like or Kyma-specific UA here." }
+      ]
+    },
+    { "id": "deepseek", "label": "DeepSeek", "kind": "openai", "base_url": "https://api.deepseek.com", "needs_key": true },
+    { "id": "mistral", "label": "Mistral", "kind": "openai", "base_url": "https://api.mistral.ai/v1", "needs_key": true },
+    { "id": "groq", "label": "Groq", "kind": "openai", "base_url": "https://api.groq.com/openai/v1", "needs_key": true },
+    { "id": "together", "label": "Together AI", "kind": "openai", "base_url": "https://api.together.xyz/v1", "needs_key": true },
+    { "id": "xai", "label": "xAI", "kind": "openai", "base_url": "https://api.x.ai/v1", "needs_key": true },
+    { "id": "moonshot", "label": "Moonshot AI", "kind": "openai", "base_url": "https://api.moonshot.cn/v1", "needs_key": true },
+    { "id": "zhipu-bigmodel", "label": "Zhipu BigModel", "kind": "openai", "base_url": "https://open.bigmodel.cn/api/paas/v4", "needs_key": true },
+    { "id": "google-gemini-openai", "label": "Google Gemini (OpenAI-compat)", "kind": "openai", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai", "needs_key": true }
+  ]
+}

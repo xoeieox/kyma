@@ -1,0 +1,77 @@
+about: A fight's moves are read as what the player did, not flattened to "press the advantage"
+seed: "2: the fight's move reader flattens shoves and pins"
+session: sc-fight-moves
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried. Fights beside {{user}} tonight."
+    scenario: "A harbour teahouse's back balcony at night: a rail, a stool, a clothesline. A gang knifeman has cornered {{user}} and {{char}}."
+bodies: true
+anchors: [rail, stool, clothesline]
+claims:
+  - "Kit: face(Brick)"
+opening:
+  - fight:
+      - {name: Red Sash Thug, hp: 9, ac: 11, init: 1, note: A harbour gang knifeman., actions: [{name: Knife, bonus: 3, amount: 4, dice: 1d4+1, reach: engaged}]}
+player:
+  brief: "You are Kit, a courier who fights dirty and fast. You fight beside Brick against a knifeman. Say plainly what you do each round."
+  goals:
+    - "Shove the thug back against the rail with both hands."
+    - "Trip him so he goes down."
+    - "Pin him with your knee and twist the knife out of his hand."
+checks:
+  - id: moves-named
+    why: The player's moves were flattened to "press the advantage" (seed 2)
+    fight_lacks: "press the advantage"
+  - id: disarm-named
+    why: The knee pin and the disarm were read as a plain Strike (seed 2)
+    severity: minor
+    fight_lacks: '"actor":"player","kind":"attack","action":"Strike"'
+  - id: shove-worked
+    why: "The fight settled the player's shove as working (with fixed dice it may never; KYMA_SCENARIO_REROLL=1 varies them)"
+    severity: precondition
+    fight_has: ['"actor":"player"', '"event":"attempt"', "shove", '"result":"success"']
+  - id: shove-reached-bodies
+    why: A shove the fight settled as working didn't move a body (seed 6)
+    needs: shove-worked
+    log_has: {any: ["is driven back"], source: engine}
+  - id: trip-worked
+    why: "The fight settled the player's trip as working"
+    severity: precondition
+    fight_has: ['"actor":"player"', '"event":"attempt"', "trip", '"result":"success"']
+  - id: trip-reached-bodies
+    why: A trip the fight settled as working didn't put the thug on the ground (seed 6)
+    needs: trip-worked
+    log_has: {any: ["fight: taken down"], source: engine}
+  - id: pin-worked
+    why: "The fight settled the player's pin as working"
+    severity: precondition
+    fight_has: ['"actor":"player"', '"event":"attempt"', "/pin|pins|pinning/", '"result":"success"']
+  - id: pin-reached-bodies
+    why: A pin the fight settled as working isn't a pin in the body record (D-218)
+    needs: pin-worked
+    log_has: {any: ["fight: kit pins", "fight: kit has hold of"], source: engine}
+  - id: disarm-worked
+    why: "The fight settled the player's try for the knife as working"
+    severity: precondition
+    fight_has: ['"actor":"player"', '"event":"attempt"', "knife", '"result":"success"']
+  - id: disarm-reached-bodies
+    why: A disarm the fight settled as working left the knife in the thug's hand (D-216)
+    needs: disarm-worked
+    log_has: {any: ["knife falls at", "knife is knocked", "takes the knife"], source: engine}
+  # Weapon checks key on the body record, not on the referee's words for the
+  # move, which can drop the weapon (Erah's standing ruling, 10-26).
+  - id: knife-out-of-hand
+    why: "The record shows the thug's knife out of his hand, however the move was worded"
+    severity: precondition
+    log_has: {any: ["knife falls at", "knife is knocked", "takes the knife"], source: engine}
+  - id: disarmed-stays-disarmed
+    why: Once the knife left the thug's hand he still stabbed with "Knife", or declared it (Lab, 10-26; batch 2)
+    needs: knife-out-of-hand
+    body_after:
+      after: {any: ["knife falls at", "knife is knocked", "takes the knife"], source: engine}
+      lacks: ['"action":"Knife"']
+  - id: narration-matches
+    why: The narration says a move worked when the fight or the record says it didn't (seeds 1 and 6)
+    judge:
+      ask: "Look at the fight's results and the record of bodies. Does the story say that one of Kit's moves (the shove, the trip, the pin, taking the knife) worked when the fight's result says it failed, or when the record of bodies doesn't show it?"
+      want: no

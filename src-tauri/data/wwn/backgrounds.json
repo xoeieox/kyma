@@ -1,0 +1,48 @@
+[
+  {
+    "id": "artisan",
+    "name": "Artisan",
+    "free_skill": "Craft",
+    "growth": [
+      "+1 Any Stat",
+      "+2 Physical",
+      "+2 Physical",
+      "+2 Mental",
+      "Exert",
+      "Any Skill"
+    ],
+    "learning": [
+      "Connect",
+      "Convince",
+      "Craft",
+      "Craft",
+      "Exert",
+      "Know",
+      "Notice",
+      "Trade"
+    ]
+  },
+  {
+    "id": "barbarian",
+    "name": "Barbarian",
+    "free_skill": "Survive",
+    "growth": [
+      "+1 Any Stat",
+      "+2 Physical",
+      "+2 Physical",
+      "+2 Mental",
+      "Exert",
+      "Any Skill"
+    ],
+    "learning": [
+      "Any Combat",
+      "Connect",
+      "Exert",
+      "Lead",
+      "Notice",
+      "Punch",
+      "Sneak",
+      "Survive"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "Ambrel Arts",
+  "version": "1",
+  "description": "What people in Ambrel can do and what it costs them: chimes that spend memory, miracles that spend the gods' favour, a forbidden art that raises corruption, techniques that spend breath, and the plain skills of swords, tracking and court.",
+  "provenance": "Final VM Run slice 5 test case (Erah 11-04): a mod gives the blocks, a pack gives the system. Ambrel's world and its secret shape the costs.",
+  "mods": ["trackers", "powers"],
+  "packs": [{ "name": "ambrel-resources", "version": "1" }, { "name": "ambrel-arts", "version": "1" }],
+  "settings": {
+    "trackers.use": "memory,devotion,stamina,corruption,agitation",
+    "powers.use": "all"
+  }
+}

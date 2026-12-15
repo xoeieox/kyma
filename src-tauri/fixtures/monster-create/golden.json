@@ -1,0 +1,85 @@
+{
+  "monster": {
+    "adult_from": null,
+    "cultures": [],
+    "extends": null,
+    "facets": {},
+    "life": {
+      "lifespan": null,
+      "phases": [],
+      "stages": []
+    },
+    "mindless": true,
+    "name": "Tide Hound",
+    "saved": true,
+    "source": "yours",
+    "words": {
+      "behaves": "",
+      "found": "",
+      "looks": "",
+      "what": ""
+    }
+  },
+  "monster_talk": [
+    {
+      "content": "Let's build Tide Hound. Tell me what it should feel like, or ask me for any part of it. Nothing changes until you accept it.",
+      "next": [],
+      "proposals": [],
+      "role": "kyma",
+      "voice": null
+    },
+    {
+      "content": "A dog-shaped thing of wet sand and kelp that hunts along the tideline at night. Give it words, then its combat numbers.",
+      "next": [],
+      "proposals": [],
+      "role": "you",
+      "voice": null
+    },
+    {
+      "content": "Tide Hound reads as a tide-born predator: it lives on the wet edge of the shore, is built from what the sea leaves behind, and comes apart and reforms with the waves. I've drafted the four word fields below. The combat numbers are drafted separately on the monster's profile, so I've kept the fight to how it moves and what it does.",
+      "next": [
+        "Make it hunt alone, and keep it near the water.",
+        "Give it a sound that warns people before it strikes.",
+        "Make it hunt in pairs that split the shoreline between them."
+      ],
+      "proposals": [
+        {
+          "after": "A hunting thing of wet sand and kelp, shaped like a dog, that the tide leaves behind and then takes back.",
+          "before": "",
+          "field": "what",
+          "op": "replace",
+          "state": "waiting"
+        },
+        {
+          "after": "Long-legged and low, its body is packed sand gone dark with seawater, with strands of kelp hanging from its ribs and tail. Each step leaves a print that fills with water. At night you hear it before you see it: sand sliding off its flanks, kelp slapping, a sound like a wave pulling back.",
+          "before": "",
+          "field": "looks",
+          "op": "replace",
+          "state": "waiting"
+        },
+        {
+          "after": "Keeps to the tideline and follows the wash, quartering back and forth as the tide turns. Waits low and still in the shallows until prey steps in, then bites and drags its victim toward the water. When badly hurt it sheds sand and falls apart, and reforms from the next wave. Won't follow onto dry ground past the reach of the spray.",
+          "before": "",
+          "field": "behaves",
+          "op": "replace",
+          "state": "waiting"
+        },
+        {
+          "after": "On tidal flats and shingle beaches after dark, most often at low tide, and wherever the wrack line is thick with kelp.",
+          "before": "",
+          "field": "found",
+          "op": "replace",
+          "state": "waiting"
+        }
+      ],
+      "role": "kyma",
+      "voice": {
+        "asked_for": null,
+        "model": "claude-haiku-5-5",
+        "seat_port": null,
+        "setup_name": null,
+        "source": "response"
+      }
+    }
+  ]
+}

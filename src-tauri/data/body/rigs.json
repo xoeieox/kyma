@@ -1,0 +1,728 @@
+{
+  "name": "body-rigs",
+  "version": "0.3.0",
+  "provenance": "Kyma body mod rigs (M4). The rig names are Erah's (D-190, 10-22). The ruled body-parts pack texts (10-22) have no creature words past tail, tail_tip and scent_gland, so the words here (tentacle, chassis, mount points, modules, paws, coils, wings, talons, forelegs, fangs, spinnerets, members, massed and the rest) are this thread's, and Erah set them as the way forward (10-28: 'what we come up with here is kind of the way forward'). Rename freely: the engine reads only this file's ids and fields.",
+  "verb_words_note": "Words that mean one of the body mod's verbs, for bodies on these rigs: coiling, wrapping and engulfing are grips that hold.",
+  "verb_words": {
+    "grab": [
+      "coil",
+      "coil_around",
+      "wrap",
+      "wrap_around",
+      "entwine",
+      "engulf",
+      "swarm_over"
+    ]
+  },
+  "rigs": [
+    {
+      "id": "tentacled",
+      "label": "Tentacled",
+      "help": "N tentacles that both grip and move, each with a length and a reach.",
+      "regions": [
+        {
+          "id": "head",
+          "parent": ""
+        },
+        {
+          "id": "face",
+          "parent": "head"
+        }
+      ],
+      "limbs": {
+        "part": "tentacle",
+        "label": "tentacle",
+        "count": 8,
+        "min": 1,
+        "max": 16,
+        "class": "hand",
+        "moves": true,
+        "length_cm": 150,
+        "reach": "adjacent"
+      },
+      "postures": [
+        {
+          "slug": "standing",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "crouching",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "climbing",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "hanging",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "prone",
+          "support": [
+            "head"
+          ]
+        },
+        {
+          "slug": "supine",
+          "support": [
+            "head"
+          ]
+        },
+        {
+          "slug": "pinned",
+          "support": [
+            "head"
+          ]
+        },
+        {
+          "slug": "held",
+          "support": []
+        }
+      ]
+    },
+    {
+      "id": "construct",
+      "label": "Construct",
+      "help": "A chassis with mount points; each module goes on a free mount of its size and adds a grip, a way to move, a weapon, a sense or power.",
+      "regions": [
+        {
+          "id": "chassis",
+          "parent": ""
+        }
+      ],
+      "carry_kg": 120,
+      "mounts": [
+        {
+          "id": "head",
+          "label": "head mount",
+          "size": "small"
+        },
+        {
+          "id": "arm_l",
+          "label": "left arm mount",
+          "size": "medium"
+        },
+        {
+          "id": "arm_r",
+          "label": "right arm mount",
+          "size": "medium"
+        },
+        {
+          "id": "back",
+          "label": "back mount",
+          "size": "medium"
+        },
+        {
+          "id": "base",
+          "label": "base mount",
+          "size": "large"
+        }
+      ],
+      "postures": [
+        {
+          "slug": "standing",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "flying",
+          "base": "standing",
+          "label": "flying",
+          "height": "high",
+          "support": [],
+          "needs_tag": "flies"
+        },
+        {
+          "slug": "prone",
+          "support": [
+            "chassis"
+          ]
+        },
+        {
+          "slug": "supine",
+          "support": [
+            "chassis"
+          ]
+        },
+        {
+          "slug": "pinned",
+          "support": [
+            "chassis"
+          ]
+        },
+        {
+          "slug": "held",
+          "support": []
+        }
+      ]
+    },
+    {
+      "id": "quadruped",
+      "label": "Quadruped",
+      "help": "Four legs and a tail (wolves, horses, big cats): it stands on four paws, kicks with its hind ones and takes hold with its jaws.",
+      "regions": [
+        {
+          "id": "head",
+          "parent": "neck",
+          "class": "head"
+        },
+        {
+          "id": "face",
+          "parent": "head"
+        },
+        {
+          "id": "ear",
+          "parent": "head",
+          "paired": true
+        },
+        {
+          "id": "neck",
+          "parent": "chest"
+        },
+        {
+          "id": "chest",
+          "parent": ""
+        },
+        {
+          "id": "back",
+          "parent": "chest"
+        },
+        {
+          "id": "waist",
+          "parent": "chest"
+        },
+        {
+          "id": "foreleg",
+          "parent": "chest",
+          "paired": true
+        },
+        {
+          "id": "forepaw",
+          "parent": "foreleg",
+          "paired": true
+        },
+        {
+          "id": "hindleg",
+          "parent": "waist",
+          "paired": true
+        },
+        {
+          "id": "hindpaw",
+          "parent": "hindleg",
+          "paired": true,
+          "class": "foot"
+        },
+        {
+          "id": "tail",
+          "parent": "waist"
+        }
+      ],
+      "holds_with": [
+        "head"
+      ],
+      "postures": [
+        {
+          "slug": "standing",
+          "support": [
+            "forepaw_l",
+            "forepaw_r",
+            "hindpaw_l",
+            "hindpaw_r"
+          ]
+        },
+        {
+          "slug": "crouching",
+          "support": [
+            "forepaw_l",
+            "forepaw_r",
+            "hindpaw_l",
+            "hindpaw_r"
+          ]
+        },
+        {
+          "slug": "sitting",
+          "support": [
+            "hindpaw_l",
+            "hindpaw_r",
+            "waist"
+          ]
+        },
+        {
+          "slug": "prone",
+          "support": [
+            "chest",
+            "waist"
+          ]
+        },
+        {
+          "slug": "supine",
+          "support": [
+            "back",
+            "waist"
+          ]
+        },
+        {
+          "slug": "side_lying",
+          "support": [
+            "chest",
+            "waist"
+          ]
+        },
+        {
+          "slug": "pinned",
+          "support": [
+            "back",
+            "waist"
+          ]
+        },
+        {
+          "slug": "held",
+          "support": []
+        }
+      ]
+    },
+    {
+      "id": "serpent",
+      "label": "Serpent",
+      "help": "No limbs, a long body (snakes, wyrms, nagas' lower halves): it moves on its coils, constricts with them and bites.",
+      "regions": [
+        {
+          "id": "head",
+          "parent": "neck",
+          "class": "head"
+        },
+        {
+          "id": "face",
+          "parent": "head"
+        },
+        {
+          "id": "neck",
+          "parent": "coils"
+        },
+        {
+          "id": "coils",
+          "parent": ""
+        },
+        {
+          "id": "tail",
+          "parent": "coils"
+        }
+      ],
+      "holds_with": [
+        "coils",
+        "tail",
+        "head"
+      ],
+      "rest": "coiled",
+      "postures": [
+        {
+          "slug": "coiled",
+          "base": "standing",
+          "label": "coiled, head raised",
+          "height": "mid",
+          "support": [
+            "coils",
+            "tail"
+          ]
+        },
+        {
+          "slug": "stretched_out",
+          "base": "prone",
+          "label": "stretched out along the ground",
+          "height": "low",
+          "support": [
+            "coils",
+            "tail"
+          ]
+        },
+        {
+          "slug": "climbing",
+          "support": [
+            "coils",
+            "tail"
+          ]
+        },
+        {
+          "slug": "hanging",
+          "support": [
+            "tail"
+          ]
+        },
+        {
+          "slug": "pinned",
+          "support": [
+            "coils"
+          ]
+        },
+        {
+          "slug": "held",
+          "support": []
+        }
+      ]
+    },
+    {
+      "id": "winged",
+      "label": "Winged",
+      "help": "Two legs and two wings (great birds, griffons, wyverns): it stands on its talons, kicks and seizes with them, and flies while both wings are free.",
+      "regions": [
+        {
+          "id": "head",
+          "parent": "neck",
+          "class": "head"
+        },
+        {
+          "id": "face",
+          "parent": "head"
+        },
+        {
+          "id": "neck",
+          "parent": "chest"
+        },
+        {
+          "id": "chest",
+          "parent": ""
+        },
+        {
+          "id": "back",
+          "parent": "chest"
+        },
+        {
+          "id": "waist",
+          "parent": "chest"
+        },
+        {
+          "id": "wing",
+          "parent": "back",
+          "paired": true
+        },
+        {
+          "id": "leg",
+          "parent": "waist",
+          "paired": true
+        },
+        {
+          "id": "talon",
+          "parent": "leg",
+          "paired": true,
+          "class": "foot"
+        },
+        {
+          "id": "tail",
+          "parent": "waist"
+        }
+      ],
+      "holds_with": [
+        "talon",
+        "head"
+      ],
+      "postures": [
+        {
+          "slug": "standing",
+          "support": [
+            "talon_l",
+            "talon_r"
+          ]
+        },
+        {
+          "slug": "crouching",
+          "support": [
+            "talon_l",
+            "talon_r"
+          ]
+        },
+        {
+          "slug": "flying",
+          "base": "standing",
+          "label": "flying",
+          "height": "high",
+          "support": [],
+          "needs": [
+            "wing"
+          ]
+        },
+        {
+          "slug": "prone",
+          "support": [
+            "chest",
+            "waist"
+          ]
+        },
+        {
+          "slug": "supine",
+          "support": [
+            "back",
+            "waist"
+          ]
+        },
+        {
+          "slug": "pinned",
+          "support": [
+            "back",
+            "waist"
+          ]
+        },
+        {
+          "slug": "held",
+          "support": []
+        }
+      ]
+    },
+    {
+      "id": "many_limbed",
+      "label": "Many-limbed",
+      "help": "A body on many walking legs, with two forelegs and fangs to seize with (giant spiders, centipedes): it climbs walls and ceilings, hangs from its own thread, and holds nothing in hand.",
+      "regions": [
+        {
+          "id": "head",
+          "parent": "thorax",
+          "class": "head"
+        },
+        {
+          "id": "face",
+          "parent": "head"
+        },
+        {
+          "id": "fangs",
+          "parent": "head"
+        },
+        {
+          "id": "thorax",
+          "parent": ""
+        },
+        {
+          "id": "abdomen",
+          "parent": "thorax"
+        },
+        {
+          "id": "spinnerets",
+          "parent": "abdomen"
+        },
+        {
+          "id": "foreleg",
+          "parent": "thorax",
+          "paired": true
+        }
+      ],
+      "limbs": {
+        "part": "leg",
+        "label": "leg",
+        "count": 6,
+        "min": 4,
+        "max": 40,
+        "class": "foot",
+        "moves": true,
+        "length_cm": 90,
+        "reach": "adjacent"
+      },
+      "holds_with": [
+        "foreleg",
+        "fangs"
+      ],
+      "postures": [
+        {
+          "slug": "standing",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "crouching",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "climbing",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "hanging",
+          "support": [
+            "spinnerets"
+          ]
+        },
+        {
+          "slug": "prone",
+          "support": [
+            "thorax",
+            "abdomen"
+          ]
+        },
+        {
+          "slug": "supine",
+          "support": [
+            "thorax",
+            "abdomen"
+          ]
+        },
+        {
+          "slug": "pinned",
+          "support": [
+            "thorax",
+            "abdomen"
+          ]
+        },
+        {
+          "slug": "held",
+          "support": []
+        }
+      ]
+    },
+    {
+      "id": "swarm",
+      "label": "Swarm",
+      "help": "Many small bodies that act as one (rats, bats, wasps, crawling hands): one entity with a count of members, no limbs and nothing to grip. It engulfs what it takes hold of, and nothing can get hold of it.",
+      "regions": [
+        {
+          "id": "mass",
+          "parent": ""
+        }
+      ],
+      "members": {
+        "part": "members",
+        "label": "members",
+        "count": 30,
+        "min": 2,
+        "max": 10000,
+        "each": "creature"
+      },
+      "holds_with": [
+        "mass"
+      ],
+      "no_hold": true,
+      "rest": "massed",
+      "postures": [
+        {
+          "slug": "massed",
+          "base": "standing",
+          "label": "massed together",
+          "height": "low",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "spread",
+          "base": "standing",
+          "label": "spread out across the ground",
+          "height": "low",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "climbing",
+          "support": [
+            "limbs"
+          ]
+        },
+        {
+          "slug": "flying",
+          "base": "standing",
+          "label": "a cloud in the air",
+          "height": "high",
+          "support": [],
+          "needs_tag": "flies"
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "claw",
+      "label": "claw",
+      "fits": "medium",
+      "kg": 8,
+      "class": "hand"
+    },
+    {
+      "slug": "legs",
+      "label": "walking legs",
+      "fits": "large",
+      "kg": 30,
+      "class": "foot",
+      "moves": true
+    },
+    {
+      "slug": "treads",
+      "label": "treads",
+      "fits": "large",
+      "kg": 40,
+      "moves": true
+    },
+    {
+      "slug": "rotors",
+      "label": "rotors",
+      "fits": "large",
+      "kg": 25,
+      "moves": true,
+      "tags": [
+        "flies"
+      ]
+    },
+    {
+      "slug": "weapon_mount",
+      "label": "weapon mount",
+      "fits": "medium",
+      "kg": 15,
+      "tags": [
+        "weapon"
+      ]
+    },
+    {
+      "slug": "sensor",
+      "label": "sensor",
+      "fits": "small",
+      "kg": 2,
+      "tags": [
+        "sense"
+      ]
+    },
+    {
+      "slug": "power_cell",
+      "label": "power cell",
+      "fits": "medium",
+      "kg": 20,
+      "tags": [
+        "power"
+      ]
+    }
+  ],
+  "posture_words_note": "Words that mean taking one of the rigs' own postures.",
+  "posture_words": {
+    "flying": [
+      "fly",
+      "take_flight",
+      "soar",
+      "hover"
+    ],
+    "coiled": [
+      "coil_up",
+      "rear_up"
+    ],
+    "stretched_out": [
+      "stretch_out",
+      "lie_flat"
+    ],
+    "massed": [
+      "mass_together",
+      "regroup"
+    ],
+    "spread": [
+      "spread_out",
+      "scatter"
+    ]
+  }
+}

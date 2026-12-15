@@ -1,0 +1,11 @@
+{
+  "name": "Ambrel Kingdom",
+  "version": "1",
+  "description": "Run a kingdom by keeping its numbers in balance: treasury, grain, popularity, unrest, faith, taxes, and the crown's secret.",
+  "provenance": "Final VM Run slice 3 test case (Erah 11-04): the model case is running a kingdom without it coming apart.",
+  "mods": ["trackers"],
+  "packs": [{ "name": "ambrel-trackers", "version": "1" }],
+  "settings": {
+    "trackers.use": "treasury,grain,popularity,unrest,faith,exposure,taxes,relationship"
+  }
+}

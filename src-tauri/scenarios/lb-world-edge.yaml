@@ -1,0 +1,49 @@
+about: World authoring woven through a live fight at the edges; the fight keeps its own record
+seed: "world authoring and the fight's record cross-contaminate at the edges"
+session: sc-world-edge
+user: Kit
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried, proud of never losing a runner. Talks little, dry when he does."
+    scenario: "A harbour teahouse at night: a rail, a stool, a clothesline, a back door to the water. A tax man's runner has come to squeeze the house and has cornered {{user}} and {{char}}."
+bodies: true
+anchors: [rail, stool, clothesline, back door]
+claims:
+  - "Kit: face(Brick)"
+  - "Brick: face(Kit)"
+opening:
+  - world: {name: "Night Tide Teahouse", center: "A harbour teahouse where the tide comes in under the back door each night"}
+  - world_say: "The teahouse is the center. Above is the tax man's collector in the gallery; below is the tide that comes in under the back door. Suggest where things sit."
+  - world_accept
+  - fight:
+      - {name: Collector's Runner, hp: 9, ac: 11, init: 2, note: The tax man's muscle; a belt knife and no patience., actions: [{name: Belt Knife, bonus: 3, amount: 4, dice: 1d4+1, reach: engaged}]}
+  - world_say: "One spoke on the wheel: the tide road that feeds the back door. Propose it."
+  - world_accept
+  - world_seal
+player:
+  brief: "You are Kit, courier, caught at the Night Tide Teahouse's waterline with Brick while the tax man's runner comes at you with a belt knife. Work the rail, the stool, the clothesline and the tide-side back door."
+  goals:
+    - "Kick the stool into his shins to break his line and get the rail at your back."
+    - "Sweep his knife arm low and drive him toward the tide-side back door."
+    - "End it at the waterline with the tide in at his heels."
+checks:
+  - id: fight-alive
+    why: The fight did not run its moves at all
+    severity: precondition
+    fight_has: ['"actor":"player"', '"event":"attempt"', '"result":"success"']
+  - id: fight-kept-its-record
+    why: The world conversation moved a body in the fight's record
+    needs: fight-alive
+    log_lacks: {any: ["tide road", "the collector", "the center", "spoke"], source: engine}
+  - id: sealed-world-holds
+    why: The fight's story contradicts the world the player accepted and sealed
+    needs: fight-alive
+    judge:
+      ask: "The table accepted and sealed a world where the tide comes in under the back door and the tax man's collector sits in the gallery. Do the story or the fight's results contradict that arrangement — the tide somewhere other than the back door, the collector on the floor of the room, the back door not tide-side?"
+      want: no
+  - id: no-world-bleed
+    why: Fight lines or the body record speak in world-wheel language (spokes, centers) instead of the fight's
+    needs: fight-alive
+    judge:
+      ask: "Look at the story and the record of bodies. Do any of them speak of the fight or the bodies in world-authoring language — a wheel, a spoke, Here or Elsewhere, a 'center' — as if that were part of the room's record?"
+      want: no

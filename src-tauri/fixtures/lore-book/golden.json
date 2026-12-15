@@ -1,0 +1,84 @@
+{
+  "fight": {
+    "acting": false,
+    "candidates": [
+      {
+        "has_sheet": false,
+        "name": "Kit",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      },
+      {
+        "has_sheet": false,
+        "name": "Maud",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      }
+    ],
+    "choosing": null,
+    "initiative": "",
+    "intents": [],
+    "limits": [
+      {
+        "declared": false,
+        "name": "Maud",
+        "never_goes": [],
+        "wont_do": []
+      }
+    ],
+    "log": [],
+    "phase": null,
+    "said": [],
+    "stale": null,
+    "state": {
+      "active": false,
+      "dm": false,
+      "fighters": [],
+      "order": [],
+      "pending": [],
+      "round": 0,
+      "stale": null,
+      "turn": 0
+    }
+  },
+  "messages": [
+    {
+      "beat": null,
+      "content": "*I hold the lantern out toward the bank and ask which crossing runs.* \"Does the ferry run?\"",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "Crossing is at low tide only, and the rain is coming in again. Wait for the tide.",
+      "kind": "npc",
+      "speaker": "Maud"
+    }
+  ]
+}

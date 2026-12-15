@@ -1,0 +1,383 @@
+{
+  "bodies": {
+    "adult_ok": false,
+    "anchors": [
+      "crate",
+      "wall",
+      "rail"
+    ],
+    "block": "<BODIES>\nKit: leaning; facing Gorran.\nGorran: standing; facing Kit.\nContacts: Gorran rests against the wall (back); Kit holds Gorran's left wrist (right hand); Kit rests against the wall (back).\nDistances: Kit–Gorran in contact.\nIn the room: crate, wall, rail.\nTried, not yet possible (Kyma applies it if it becomes possible):\n- Kit tried pin(hand_r -> Gorran.wrist_l): Kit's right hand is on Gorran (release it first)\n</BODIES>",
+    "bodies": [
+      {
+        "adult": false,
+        "age": null,
+        "age_note": "no card",
+        "back_to": null,
+        "base": "standing",
+        "capacity_kg": 30.0,
+        "custom": null,
+        "face": "<id>",
+        "held": [],
+        "lifted": [],
+        "load_kg": -0.0,
+        "name": "Kit",
+        "out": false,
+        "parts": [],
+        "pinned_by": null,
+        "posture": "leaning",
+        "posture_label": "leaning",
+        "sensing": "",
+        "support": [
+          "foot_l",
+          "foot_r"
+        ],
+        "tier": "light",
+        "worn": []
+      },
+      {
+        "adult": false,
+        "age": null,
+        "age_note": "not stated",
+        "back_to": null,
+        "base": "standing",
+        "capacity_kg": 30.0,
+        "custom": null,
+        "face": "pc",
+        "held": [],
+        "lifted": [],
+        "load_kg": -0.0,
+        "name": "Gorran",
+        "out": false,
+        "parts": [],
+        "pinned_by": null,
+        "posture": "standing",
+        "posture_label": "standing",
+        "sensing": "",
+        "support": [
+          "foot_l",
+          "foot_r"
+        ],
+        "tier": "light",
+        "worn": []
+      }
+    ],
+    "contacts": [
+      {
+        "from": "<id>",
+        "kind": "rests_on",
+        "limb": "back",
+        "pin": false,
+        "region": null,
+        "to": "anchor:wall",
+        "words": "Gorran rests against the wall (back)"
+      },
+      {
+        "from": "pc",
+        "kind": "holds",
+        "limb": "hand_r",
+        "pin": false,
+        "region": "wrist_l",
+        "to": "<id>",
+        "words": "Kit holds Gorran's left wrist (right hand)"
+      },
+      {
+        "from": "pc",
+        "kind": "rests_on",
+        "limb": "back",
+        "pin": false,
+        "region": null,
+        "to": "anchor:wall",
+        "words": "Kit rests against the wall (back)"
+      }
+    ],
+    "distances": [
+      {
+        "a": "pc",
+        "b": "<id>",
+        "range": "contact"
+      }
+    ],
+    "item_notes": [],
+    "log": [
+      {
+        "claim": "Gorran: wake()",
+        "n": 25,
+        "refused": false,
+        "source": "npc",
+        "words": "Gorran is awake and alert"
+      },
+      {
+        "claim": "Kit: pin(hand_r -> Gorran.wrist_l)",
+        "n": 24,
+        "refused": true,
+        "source": "pc",
+        "words": "Kit tried \"pin(hand_r -> Gorran.wrist_l)\" and couldn't: Kit's right hand is on Gorran (release it first)"
+      },
+      {
+        "claim": "Kit: lean(back -> wall)",
+        "n": 23,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit rests against the wall (back)"
+      },
+      {
+        "claim": "Kit: lean(back -> wall)",
+        "n": 22,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit is now leaning"
+      },
+      {
+        "claim": "Kit: shove(hand_l -> Gorran.chest)",
+        "n": 21,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit shoves at Gorran's chest with their left hand"
+      },
+      {
+        "claim": "Kit: grab(hand_r -> Gorran.wrist_l)",
+        "n": 20,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit holds Gorran's left wrist (right hand)"
+      },
+      {
+        "claim": "Kit: step(toward=Gorran)",
+        "n": 19,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit and Gorran are within arm's reach"
+      },
+      {
+        "claim": "Gorran: sleep()",
+        "n": 18,
+        "refused": false,
+        "source": "gm",
+        "words": "Gorran is asleep"
+      },
+      {
+        "claim": "Gorran: assume(standing)",
+        "n": 17,
+        "refused": false,
+        "source": "gm",
+        "words": "Gorran is now standing"
+      },
+      {
+        "claim": "Kit: release(all)",
+        "n": 16,
+        "refused": false,
+        "source": "gm",
+        "words": "Kit lets go of everything"
+      },
+      {
+        "claim": "Kit: pin(hand_l -> Gorran.chest)",
+        "n": 15,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit pins Gorran's chest (left hand)"
+      },
+      {
+        "claim": "Gorran: lean(back -> wall)",
+        "n": 13,
+        "refused": false,
+        "source": "npc",
+        "words": "Gorran rests against the wall (back)"
+      },
+      {
+        "claim": "Gorran: lean(back -> wall)",
+        "n": 12,
+        "refused": false,
+        "source": "npc",
+        "words": "Gorran is now leaning"
+      },
+      {
+        "claim": "Kit: pin(hand_l -> Gorran.chest)",
+        "n": 11,
+        "refused": true,
+        "source": "pc",
+        "words": "Kit tried \"pin(hand_l -> Gorran.chest)\" and couldn't: Gorran is on their feet; take them down (or push them against something) first"
+      },
+      {
+        "claim": "Kit: grab(hand_r -> Gorran.wrist_l)",
+        "n": 10,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit holds Gorran's left wrist (right hand)"
+      },
+      {
+        "claim": "Kit: move(to=Gorran, range=adjacent)",
+        "n": 9,
+        "refused": false,
+        "source": "gm",
+        "words": "Kit and Gorran are within arm's reach"
+      },
+      {
+        "claim": "Gorran: face(Kit)",
+        "n": 8,
+        "refused": false,
+        "source": "gm",
+        "words": "Gorran turns to face Kit"
+      },
+      {
+        "claim": "Kit: face(Gorran)",
+        "n": 7,
+        "refused": false,
+        "source": "gm",
+        "words": "Kit turns to face Gorran"
+      },
+      {
+        "claim": "room(rail)",
+        "n": 6,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a rail here"
+      },
+      {
+        "claim": "room(wall)",
+        "n": 5,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a wall here"
+      },
+      {
+        "claim": "room(crate)",
+        "n": 4,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a crate here"
+      },
+      {
+        "claim": "",
+        "n": 3,
+        "refused": false,
+        "source": "engine",
+        "words": "Gorran is in the scene"
+      },
+      {
+        "claim": "",
+        "n": 2,
+        "refused": false,
+        "source": "engine",
+        "words": "Kit is in the scene"
+      }
+    ],
+    "new_items": [],
+    "on": true,
+    "overrides": [],
+    "scene": {
+      "families": [],
+      "out": []
+    },
+    "ties": [],
+    "waiting": [
+      {
+        "actor": "pc",
+        "claim": "Kit: pin(hand_r -> Gorran.wrist_l)",
+        "n": 24,
+        "reason": "limb-committed",
+        "say": "Kit's right hand is on Gorran (release it first)",
+        "source": "pc"
+      }
+    ]
+  },
+  "fight": {
+    "acting": false,
+    "candidates": [
+      {
+        "has_sheet": false,
+        "name": "Kit",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      },
+      {
+        "has_sheet": false,
+        "name": "Gorran",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      }
+    ],
+    "choosing": null,
+    "initiative": "",
+    "intents": [],
+    "limits": [
+      {
+        "declared": false,
+        "name": "Gorran",
+        "never_goes": [],
+        "wont_do": []
+      }
+    ],
+    "log": [],
+    "phase": null,
+    "said": [],
+    "stale": null,
+    "state": {
+      "active": false,
+      "dm": false,
+      "fighters": [],
+      "order": [],
+      "pending": [],
+      "round": 0,
+      "stale": null,
+      "turn": 0
+    }
+  },
+  "messages": [
+    {
+      "beat": null,
+      "content": "*I grab Gorran's wrist and pin him to the wall.*",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "{\"actor_id\":null,\"actor\":\"Kit\",\"action\":\"bring about: Kit holds Gorran's left wrist (right hand)\",\"difficulty\":\"moderate\",\"dc\":10,\"die\":12,\"modifier\":0,\"total\":12,\"outcome\":\"success\",\"against\":{\"actor_id\":\"<id>\",\"actor\":\"Gorran\"}}",
+      "kind": "check",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "*Kit's grip tightens on Gorran's wrist, and with a sharp shove Gorran's back hits the wall. The rail rattles behind him as Kit forces his arm up and against the brickwork, pinning him there. Gorran's breath comes out in a grunt, and he stays pressed against the wall, unable to pull free.*",
+      "kind": "npc",
+      "speaker": "Gorran"
+    },
+    {
+      "beat": null,
+      "content": "*I grab Gorran's wrist and pin him to the wall.*",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "*Gorran's jaw works, and his free hand curls into a fist at his side, but he doesn't lift it. His eyes narrow on Kit's face, the lantern light catching the sweat at his temple.*\n\n\"You've made your point, watch.\" *His voice is low and rough.* \"Now tell me what a harbour watchman wants with a man who's only unloading his own cargo.\"",
+      "kind": "npc",
+      "speaker": "Gorran"
+    }
+  ]
+}

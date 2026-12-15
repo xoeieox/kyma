@@ -1,0 +1,17 @@
+Kyma archetypes pack
+Copyright 2026 Erah / GravityWell
+
+This directory is licensed under the Apache License, Version 2.0 (see LICENSE
+here; canonical text at https://www.apache.org/licenses/LICENSE-2.0).
+
+It is derived from:
+  archetypes-core (commit 0c1c16e), Copyright 2026 Erah / GravityWell, Apache-2.0:
+    the 88-primitive scoring catalog (04-17 calibration) and the trajectory rules.
+  Archetypal Intelligence (local copy, last change 2026-03-27), Copyright 2026 Erah:
+    primitive and situation card bodies, the situation catalog, scenario blocks,
+    interaction textures, the archetype canonicals (sample cast), and the engine
+    (tcv, party, pressure, chain) ported to Rust in src-tauri/src/archetypes/.
+
+Modifications: compiled from YAML/Python to JSON by scripts/archetypes/compile_pack.py;
+character_examples removed from primitive card bodies; ids missing from the 88
+catalog reported as warnings in pack.json.

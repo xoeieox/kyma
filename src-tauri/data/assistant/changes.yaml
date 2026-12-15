@@ -1,0 +1,1074 @@
+- id: world-notes-more
+  date: 2026-11-09
+  commit: world-notes-more
+  title: Make a world from a folder of notes, say who owns a world's notes, and write a session as a read-only markdown note
+  plain: "On the Worlds page, From a folder of notes reads a folder of markdown (an Obsidian vault, say) as a draft world: every note comes in as written, kinds guessed from the folder, a type line or a tag, and with Split long notes at their headings on, a long note with three or more sections becomes one entry per section. The first time you use Notes on a world, Kyma asks who is the source of truth: Kyma (the notes are a copy) or the notes (Kyma follows them). When both a note and the world changed the same entry, a Kyma-owned world keeps Kyma's words; a notes-owned world takes the note's words unless Settings > Linked agents > carry my edits is on (the same switch agents use). Export a session from its menu as a Markdown note and it comes out as a read-only page with links to the people in the scene and what the story settled; with Settings > Session digests > also write each digest as a markdown note on, the digest folder gets one beside each digest, so pointing it at your vault keeps playthroughs with your worldbuilding."
+  where: create
+  tests:
+    - try: "On the Worlds page, press From a folder of notes and pick a folder with a few markdown notes, one of them long with several ## sections."
+      ask: Does the draft world hold one entry per short note and one per section of the long one, with the words exactly as written?
+    - try: "Press Notes on a world you have not used it on before."
+      ask: Does it first ask whether Kyma or the notes are the source of truth, and not ask again for that world?
+    - try: "From a story's menu choose Export the session digest and pick the Markdown note type."
+      ask: Is the note read-only, with the cast as links, the lines you said and the canon it settled, and nothing from the guide aside?
+  not_checked:
+    - Not run in a window beyond the type check
+    - No real Obsidian vault was tried; the folders used were invented from the Ambrel world
+- id: world-notes
+  date: 2026-11-09
+  commit: world-notes
+  title: A world can be written as a folder of markdown notes for Obsidian and the like, and notes you changed come back as changes you accept
+  plain: "On a world, Notes (down arrow) writes one markdown note per accepted entry into a folder you pick, with a hidden id in each note's top matter, links between notes, and a small record of which version it came from. Edit the notes in Obsidian or anywhere. Notes (up arrow) reads the folder and lists what differs: New notes, Changed ones, ones where you and Kyma both changed the same entry (Kyma's words stay unless you take the note's), and notes you deleted (the entry is set aside, kept but not in play, never deleted). Nothing is taken until you tick it and press Take; taking makes one new version. Entries re-rooted from another author's character leave as a name only and are never read back. The folder is a view: Kyma's own copy stays the truth."
+  where: create
+  tests:
+    - try: "Open a world with a center and a few entries, press Notes (down arrow) and pick an empty folder, then open it in a notes app."
+      ask: Is there one note per entry in People, Places, Items, Creatures, Factions and Lore folders, with a _World.md map linking to them?
+    - try: "Change a sentence in one note, add a new note, delete another, then press Notes (up arrow) on the same folder."
+      ask: Does it list one Changed, one New and one gone-from-the-notes row, and does nothing change in the world until you press Take?
+    - try: "Change the same entry in the world and in its note, then read the folder back."
+      ask: Does it show both versions side by side and keep Kyma's words unless you tick the note's?
+  not_checked:
+    - Not run in a window beyond the type check; the folder picker is the system dialog
+    - Reading a folder as a brand new world is in the engine (and the Ambrel sample run) but has no screen yet
+    - The carry-over setting for worlds is not wired; Kyma's edit is always kept on a conflict
+- id: community-sharing
+  date: 2026-11-06
+  commit: community-sharing
+  title: A Community tab where you share your characters, worlds and bundles, look at what others shared, take a copy, and publish your changed version
+  plain: "Community shows what the Seams node holds that other people shared, and what became of your own. A share button on a character, world or bundle sends it under its own kind, signed with your identity. Look opens one without installing or announcing anything. Take makes a copy you can play and remembers what it came from; with the box ticked it also sends a signed note, which is how 'picked up by' is counted. If you change a copy and share it, it goes as a changed version of what you took, and the creator sees it under 'changed by'. The node's answers are shown as they came. The real node today refuses every kind but sessions, so a share shows the node's own refusal and nothing is hidden; a node that accepts the kinds works end to end. When the node cannot say whether you may publish a changed version, Kyma does not."
+  where: settings
+  tests:
+    - try: "Open Community with the Seams test node running, then share a bundle from its screen."
+      ask: Does it say what the node answered, in the node's own words, whether that was a deposit or a refusal?
+    - try: "As a second identity, open Community, press Look on a shared bundle, then Take."
+      ask: Does Look say nothing was installed, and does Take make a copy that names who made it?
+    - try: "Change the copy and press Share."
+      ask: Does it go as a changed version of what was taken, or, if the node cannot answer, say plainly that it is held back and why?
+- id: seams-identity
+  date: 2026-11-06
+  commit: seams-identity
+  title: Settings has an Account for a Seams identity, and cards, bundles, worlds and sessions show what Seams did with them
+  plain: "Settings > Account makes one Ed25519 identity on this device (the private key stays in Kyma's data folder and is never sent), takes a display name, shows the fingerprint, registers the key with the node, and backs the key up to a file or brings one in, with a plain warning that anyone holding the file is you. Wrapped sessions can be sent to the node signed (switch on Send wrapped sessions automatically, or press Send on a lineage page); characters, bundles and worlds are tried with their true kind and whatever the node answers is shown word for word. Each card, bundle, world and session row has one line: Local only, Deposited (verified, with a receipt), Refused with the code and the node's words, or Not checked. The lineage page puts Kyma's own chain of versions beside what the node holds and says in words where they disagree. Asking the node before using something: if it cannot answer, only viewing is allowed and the screen says why. Only a node on this computer is allowed."
+  where: settings
+  tests:
+    - try: "Start the Seams test node on this computer, open Settings > Account, make an identity named Mara and press Register."
+      ask: Does it show a fingerprint and say the key is registered and verified, and is there no way to see the private key on the screen?
+    - try: "Wrap a short session with Send wrapped sessions on, then look at its row in Play."
+      ask: Does the row say Deposited (verified) with a receipt?
+    - try: "Open a character that has two versions and press its Seams line."
+      ask: Does the lineage page list both versions beside what the node holds and name the disagreement in words, such as the node holding none of them?
+  not_checked:
+    - Only a node on this computer was tried; nothing public is sent
+    - The node refuses characters, bundles and worlds today, so their line shows the refusal
+    - The screens were not run in a window beyond the type check
+- id: engine-speed
+  date: 2026-11-06
+  commit: engine-speed
+  title: Turns come back sooner because a reply is read for claims after it is shown, and Settings can show where a turn's wait went
+  plain: "After a reply is shown, Kyma now reads it for what it changed (a new item, a wound, a favour spent) while you read and type, instead of before the reply is handed back. Your next line waits for that reading only if it is not finished. Independent reads are asked at the same time, the prompts put the steady parts first, and the lore a reply carries is capped (Settings > Advanced > Speed has four switches; all default on, and 'inline' for Read replies once they are shown gives the old order). With Tester tools on, Settings > Turn budget lists the last turns: how long each waited, how many model calls were in the wait, how many ran after, and how much was sent."
+  where: play
+  tests:
+    - try: "Play three turns with the body mod on, then open Settings with Tester tools on and look at Turn budget."
+      ask: Does each turn list its wait and the number of calls, with the reply reading shown as 'after' rather than inside the wait?
+    - try: "In Settings > Advanced > Speed set Read replies once they are shown to inline and play a turn that takes something new (pick up an object)."
+      ask: Does the object still appear in the Bodies tab, and does the turn's wait now include the reading?
+- id: powers-skills-growth
+  date: 2026-11-05
+  commit: powers-skills-growth
+  title: Abilities (skills, spells, miracles, techniques) with needs, costs and limits that grow with use and are saved to the character's next version
+  plain: "Settings > Play > Powers switches abilities on for a story (the Ambrel Arts bundle ships thirteen). The stage panel has a Powers tab: each person's abilities, rank, what each needs and costs, uses left, and a Use button. The model is told what the speaker can do and uses an ability with use(ability, target=...). A use is checked in order (known, in play, limit, needs, cost); if it holds the cost is really paid from the trackers (memory, devotion, stamina, corruption), a skill rolls the core d20 with its rank, and the effect goes through the other mods; if not it is turned back in words with nothing paid. Packs say how abilities grow: uses (in danger, on success), lessons, milestones, rewards that can teach a new ability, losses. What grew is marked in the tab. Save growth writes it into the character's next version (the end of a sitting does it too) and the published card never changes in play. The Reader shows a card's abilities and lets you add, re-rank or take one off, or press Ask Kyma for suggestions from the loaded packs (keyword matching, not a model)."
+  where: play
+  tests:
+    - try: "Install the Ambrel Arts bundle, switch Powers to all, and give a priest card Blessing of the Hour and Nenn's Mercy in the Reader. Start a session with them and open the Powers tab."
+      ask: Does the sheet list both with their costs, and does Use on Nenn's Mercy lower Devotion in the Trackers tab by 3?
+    - try: "Press Use on Blessing of the Hour until Devotion runs out."
+      ask: Is the last one turned back in words naming Devotion and its number, with nothing paid?
+    - try: "Have a thief card with Cat Burglary use it three times in danger (the model, or a claim line), then press Save growth."
+      ask: Is Cat Burglary marked as grown, and does the Reader show the new version with the higher rank while the old version still shows the old one?
+    - try: "Press Use on a limited ability (Tapper's Warmth, three a scene) four times, then start a new scene."
+      ask: Is the fourth turned back with its limit, and does it work again after the new scene?
+  not_checked:
+    - The Powers tab and the Reader's abilities panel in a running window beyond the browser rig screenshots
+    - Ask Kyma as a model (it matches keywords in the card)
+    - Body needs where bodies are not tracked (hands and voice pass; an item need says nothing shows it)
+    - A model that claims rewards or milestones to grow its own characters (counted and logged; no gate on it yet)
+- id: images-portraits
+  date: 2026-11-05
+  commit: images-portraits
+  title: Make a character's portrait with Kyma in a refine session (Images plugin, test backend only here)
+  plain: "In Create, a draft's Portrait line has a new 'make one' next to 'drop one'. It opens a studio where Kyma drafts a look from the card, draws a small batch, and you answer in words or pick one to vary; every round is kept and you can step back to any of them. 'Use this as the portrait' puts the picked picture on the card. Settings > Content > Plugins sets where pictures are drawn: a test backend that draws colour blocks, or ComfyUI. Every picture is of an adult: a request to look under 18 is refused in words, and adult-marked card details are never sent. If you change the card later the portrait is marked out of date; nothing is redrawn on its own."
+  where: create
+  tests:
+    - try: "Settings > Content > Plugins: choose the test backend and Save. In Create, open a draft with an Age of 30 or more and press 'make one' on the Portrait line."
+      ask: Do three colour-block pictures appear, with Kyma's line describing the look?
+    - try: "Type 'older, a scar through the left brow, no hat' and send; then type 'make her look 16'."
+      ask: Does the first make round 2 with a changed look, and is the second refused in words with a round kept as it was?
+    - try: "Press 'Back to this one' on round 1, pick a picture and press 'More like this one', then 'Use this as the portrait'."
+      ask: Does round 1 come back with the same seeds, and is the picked picture now the draft's portrait?
+  not_checked:
+    - Any real image backend (ComfyUI was only run against a stand-in server in tests)
+    - The studio in the real app window beyond the browser rig screenshots
+    - Drawing from a card in the Reader (only from a Create draft)
+- id: trackers
+  date: 2026-11-04
+  commit: trackers
+  title: Running numbers for a story (a kingdom's treasury, trust, hunger) that the model must respect and that move through the gate
+  plain: "The stage panel has a Trackers tab. Switch on the trackers you want for this session and a strip above the tabs shows the ones shown to the player. The model reads each tracker's value and one-line meaning every reply and moves them with raise, lower, set, spend or gain; a claim past a limit is turned back with the reason, never silently. You can nudge a tracker with the + and - buttons, and the GM view also lists GM-only and hidden ones; Move it anyway forces a refused change and is recorded as table authority. Linked trackers push each other once per change (low grain lowers popularity), and crossing a threshold hands the model a line to work into the scene; it is an event, not a game over. Every tracker keeps a history, and rewinding a line takes its changes back. Kyma ships relationship, corruption, agitation, popularity, hunger and materials, the Ambrel Kingdom bundle adds treasury, grain, unrest, faith and a hidden exposure, and New tracker type makes your own."
+  where: play
+  tests:
+    - try: "Run the Ambrel Kingdom bundle in a session, open the Trackers tab and play a turn about a failed harvest."
+      ask: Does the strip show grain, popularity and unrest, and do their values match the tab?
+    - try: "In the tab, spend more crowns than the treasury holds."
+      ask: Is it refused in words with the reason, and does Move it anyway force it and say it was set by table authority?
+    - try: "Lower grain a lot, then read the history of popularity."
+      ask: Does popularity's history show a caused change naming the link, and then does rewinding that line undo both?
+    - try: "Push unrest up past 60, then play a turn."
+      ask: Does the story work in the threshold's event, and is the number still just a number (nothing ended)?
+  not_checked:
+    - The Trackers tab and strip layout in a running window (checked by type-check only)
+    - A tracker type the model invents mid-story (turned back; no accept chip yet)
+- id: items-grow-by-accept
+  date: 2026-11-04
+  commit: items-grow-by-accept
+  title: Items Kyma has never met are kept as a "New item?" chip instead of being dropped
+  plain: "When the story has someone hold, wear or pick up something no pack lists (a glass of lemonade, a sealed letter), the Bodies tab shows a New item? chip with Kyma's guess for it. Add to my items puts it in your own My items pack, and what the character did with it (held, passed, set down) is recorded. Not tracked leaves it as narration and Kyma doesn't ask again. Naming it again keeps one chip; rewinding takes a pending chip back. Weapons, clothes and anything gated never add themselves. Settings > Play > Items has Add small props myself (off by default) for plain props like cups and letters."
+  where: play
+  tests:
+    - try: "Have a character pick up something odd, like a glass of lemonade, with Bodies on. Open the Bodies tab."
+      ask: Is there a New item? chip for the lemonade, and is the body's held list still empty?
+    - try: "Press Add to my items on it."
+      ask: Does the character now hold the lemonade, and does the tab say it was added to my items?
+    - try: "Have someone pick up a sealed letter, then press Not tracked; have them pick it up again."
+      ask: Does the second try show no new chip, and does Kyma say it isn't tracking that?
+  not_checked:
+    - Editing the guessed weight or hands before adding
+    - Which pack a gated item would come from
+- id: bundles
+  date: 2026-11-04
+  commit: bundles
+  title: Mods, packs and bundles have their own screen, and a bundle can run in a world or a session
+  plain: "Settings > Content now has three tabs. Mods lists the rules built into Kyma and what each declares. Packs is the packs list, with what each pack extends, needs and where it came from, and why one is held back or failed. Bundles are mods, packs and settings shipped together; the Grounded duel comes with Kyma. Run a bundle in a world or in one session and its settings apply at the bundle level, with the source named (a session's own choice still wins). The copy is yours to edit: switch a pack off, swap or add one, remove a part; Save as bundle makes a new bundle that remembers which one it was branched from. A broken part is listed with the reason and never stops the bundle. A session's row shows the bundle it runs. A bundle exports as a folder and installs from one."
+  where: settings
+  tests:
+    - try: "Open Settings > Content > Bundles, run Grounded duel in a session, then open that session's table rules."
+      ask: Does Wounds on the body say fantasy, from the bundle Grounded duel, and does the session's row in the list show the bundle?
+    - try: "Switch a pack off in the running bundle, save it as a bundle with a new name, then look at Installed."
+      ask: Does the new bundle appear with a line saying which bundle it was branched from, and does the session's row show the new name?
+    - try: "Put a bundle folder with a bundle.json that names a mod Kyma doesn't have in your packs folder and read the packs again."
+      ask: Is the bundle listed with the missing mod named and the reason given, and can you still run it?
+  not_checked:
+    - Per-session pack choice (the mods read every pack that is switched on in the app)
+- id: linked-agent-carry-over
+  date: 2026-11-02
+  commit: linked-agent-carry-over
+  title: Your edits to an agent's character can ride on top of its next version
+  plain: "A character compiled from an outside agent can be edited in Kyma; the Reader's Linked agent group now says where this version differs from what the agent wrote. When the agent sends a new version, your edits either stay in the character's history (as before) or are carried over on top of it. Each character chooses in its Reader, or follows Settings › Linked agents. If the agent changed the same field you edited, your edit is kept, the toast names the field, and the agent's text is in the version under it. Lore compiled from a session's digest is not read back into that same session."
+  where: create
+  tests:
+    - try: "Edit an agent-linked character's personality, turn carry-over on in its Reader, then import the agent's newer card with a changed description."
+      ask: Does the new version have the new description and your personality, and does the Reader still mark personality as different from its source?
+    - try: "Do it again with the agent's card changing the personality too."
+      ask: Does the toast say your edit was kept, naming personality?
+  not_checked:
+    - Comparing your edit and the agent's side by side
+- id: held-state
+  date: 2026-11-02
+  commit: held-state
+  title: A character can be left holding a state into their next session
+  plain: "From a session's ⋯ menu, Leave a character holding…, or from their Reader's Held line, you can say what physical state they are left in (kneeling by the window, sitting at the desk). The next session they are in opens with that, word for word, as its first line, before any greeting. A new hold replaces the old one and Release ends it; neither deletes anything. An agent's compiled card can bring a hold of its own."
+  where: play
+  tests:
+    - try: "Leave a character holding something, then start a new session with them."
+      ask: Is the first line that state, word for word?
+    - try: "Release it in the Reader and start another session."
+      ask: Does it start without the line?
+  not_checked:
+    - The guide or judge repeating the held text without embellishing it
+- id: session-digests
+  date: 2026-11-02
+  commit: session-digests
+  title: A session can be written out as a digest another program reads
+  plain: "A digest is one file holding a session's record: every line, what the body tracker recorded on each, the lore that came in and the canon facts. A 'what they saw' digest keeps only what one character could perceive (no asides to the guide, no private thoughts) with the events and lore of those lines. Other characters appear by name and card fingerprint, never their card text. Export either from the session's ⋯ menu, or pick a folder in Settings › Session digests and Kyma writes the full digest and one for each character linked to an outside agent whenever you end a chapter. The same session always gives the same file. With gated content on, nothing is written unless you export it yourself and say yes."
+  where: play
+  tests:
+    - try: "In a session with two characters, open ⋯ and Export what one of them saw, then open the file."
+      ask: Does it hold that character's lines and the others' as heard, without your asides to the guide?
+    - try: "Pick a digest folder in Settings, end a chapter, then end it again after reopening without new lines."
+      ask: Is there one full digest (plus one per agent-linked character), and no second copy?
+  not_checked:
+    - Gate refusals with their reasons (the body log holds settled events only)
+    - Leaving the player's name out of a digest
+- id: agent-recompiles
+  date: 2026-11-02
+  commit: agent-recompiles
+  title: A character compiled from an outside agent is updated by bringing in a newer copy
+  plain: "Some cards are made by another program from an agent that lives outside Kyma; they carry a small stamp saying which agent and which revision. Import a newer copy of such a card and Kyma matches it by that agent, not by its name: if nothing in it is new, no version is made and the toast says it came in with nothing new; if anything changed (even only the name), it becomes the character's next version and the toast lists what changed (fields, and lore entries added, changed or removed). If you had edited the character in Kyma, your edits stay in its history. The reader shows 'linked agent' and the revision next to the card's credit, and an Export source button saves the card exactly as the agent's program wrote it."
+  where: create
+  tests:
+    - try: "Import a card with a source stamp, then import the same card again with only its rev changed."
+      ask: Does the toast say it came in with nothing new, and is there still one card in the roster?
+    - try: "Import it again with a changed description and a new lore entry."
+      ask: Is it the next version of the same character, and does the toast name the description and the new entry?
+  not_checked:
+    - Keeping your Kyma edits on top of a recompile (see linked-agent-carry-over)
+    - The look of the longer toast line
+- id: wave7-fixes
+  date: 2026-10-31
+  commit: wave7-fixes
+  title: Empty replies are asked for again, and models are told the finer places of a body
+  plain: "A character's reply that came back blank, or as only an actions block, used to stop the turn. Kyma now asks again, up to twice, and only stops if it stays empty. When the story touches a finer place (a palm, an instep, a kneecap, the throat, the nape, hair, an ear, a hip) the model is now told those words exist, so the Bodies log carries the finer place instead of the nearest limb ('Kit touches Vera's right palm', not her wrist). A line with more than eight moves now shows the extra ones as refused, with a reason, instead of vanishing."
+  where: play
+  tests:
+    - try: "Touch a character's palm, then their instep, in plain words, with a free hand and standing close."
+      ask: Does the Bodies tab say the palm and the instep (not the wrist and the foot)?
+    - try: "Play a few turns with a model that sometimes sends back only an actions block."
+      ask: Does the turn still get its words, instead of 'came back empty'?
+  not_checked:
+    - Against a live model (the prompt change is checked by tests and replay only)
+- id: bleeding-and-scars
+  date: 2026-10-31
+  commit: bleeding-and-scars
+  title: Open cuts bleed each round, and bad wounds leave scars after a rest
+  plain: "With the wounds rule on, a cut or a thrust that took a fifth of someone's health stays open and costs them 1 HP at the end of each round (up to 3, one per open wound), and the narrator hears it. First aid or a potion binds it; a full rest between fights heals every wound, and the bad ones (badly wounded or crippled) leave a scar the Bodies block names ('Scars: left forearm'), which the story can't move. A 'Grounded duel' preset in the table rules turns on wounds, bleeding and carry-over together; the tells, active defence and stamina of the duel will be more switches on it. Turn bleeding off on its own with 'Open wounds bleed each round'."
+  where: fight
+  tests:
+    - try: "With the Grounded duel preset on, let a sword cut land on someone, then play out a round."
+      ask: Does the log show a bleed line at the round's end, and does it stop after first aid?
+    - try: "Rest the party after a fight where someone was badly hurt, then open the Bodies tab."
+      ask: Is the wound gone and a scar listed in the same place?
+  not_checked:
+    - Scars across sessions and onto a character's next version (this holds within a session)
+    - The preset's tells, active defence and stamina (not built)
+- id: table-rules-and-rest
+  date: 2026-10-31
+  commit: table-rules-and-rest
+  title: Fight setup lists the session's table rules and lets the party rest
+  plain: "When you open ⚔ Fight, under who you face, there's now a 'Table rules' list: what the session's mods let you switch (health carrying between fights, wounds on the body), a preset menu that sets several together, and a note of where each value came from. A preset tells you what it replaced. After a fight, if anyone on your side is hurt, a 'Rest the party' button heals everyone, wounds included."
+  where: fight
+  tests:
+    - try: "Open ⚔ Fight, open Table rules, choose the Fantasy wounds preset."
+      ask: Does 'Wounds on the body' read fantasy (preset Fantasy wounds), and does it say what it changed?
+    - try: "Finish a fight where someone on your side was hurt, then open ⚔ Fight."
+      ask: Is there a Rest the party button, and does it bring everyone back to full?
+  not_checked:
+    - The look of the list in the narrow column
+- id: armour-and-damage-kinds
+  date: 2026-10-31
+  commit: armour-and-damage-kinds
+  title: Armour turns aside cuts, thrusts and blows differently where it covers
+  plain: "With the wounds rule on, weapons now hurt in a way: swords and axes cut, spears and daggers pierce, maces, hammers, staffs and fists are blunt. Armour has a share it stops of each kind: a mail shirt stops most of a cut and little of a mace blow, a breastplate and a helmet stop more of all three. Where a blow lands decides which pieces count, and layers stack. A blow always does at least 1, and the narrator hears which piece turned it aside."
+  where: fight
+  tests:
+    - try: "With wounds on, put a mail shirt on the foe and hit the chest with a sword, then a mace."
+      ask: Does the sword do less than the mace would have, and does the log say the mail turned it aside?
+  not_checked:
+    - Numbers are a first cut, tuned in play
+    - Natural weapons (claws, bites) count as blunt
+- id: wounds-on-the-body
+  date: 2026-10-31
+  commit: wounds-on-the-body
+  title: With the wounds rule on, a hit lands somewhere and leaves a wound that can cripple a limb
+  plain: "Off by default. Turn on 'Wounds on the body' (fantasy) for a session and, with bodies tracked, every hit that hurts lands on a place: where you aimed it ('a wide cut at his forearm'), or by the dice when nobody aimed. A small target is only hit as aimed when the blow beat the defence well; otherwise it lands on a neighbour (a throat cut can land on the jaw). The place and what it did are in the fight log and in what the narrator hears. Blows pile up on a limb: a fifth of someone's health is a wound, a third a bad one, half cripples an arm or a leg. A crippled arm drops what it held and can't hold or strike until the party rests; a crippled leg can't bear weight. A hurt arm also costs the attacker a little on their rolls. Head and body can be badly hurt but don't cripple, and nothing is ever severed. Humanoid bodies only for now."
+  where: fight
+  tests:
+    - try: "With bodies tracked and wounds on, fight with a sword and aim a cut at the foe's forearm until it lands hard."
+      ask: Does the log name the forearm, and does the foe drop the weapon once the arm is crippled?
+    - try: "After the fight, look at the Bodies block, then rest."
+      ask: Does it say who is hurt where, and are the wounds gone after a full rest?
+    - try: "Swing without aiming a few times."
+      ask: Do hits land in different places, mostly on the body?
+  not_checked:
+    - Small targets don't make the hit harder to land (they only spill on a thin margin)
+    - Severing, bleeding and scars (not built)
+    - A rest button in the screen
+- id: table-rules
+  date: 2026-10-31
+  commit: table-rules
+  title: Each session has table rules a mod declares and a preset can set together
+  plain: "Mods now list their own switches for a session: 'Health carries from one fight to the next' (on by default) and 'Wounds on the body' (off by default; fantasy is coming). A preset sets several at once, and the engine remembers where each value came from (default, a preset, or your own pick). Applying a preset tells you what it replaced instead of doing it silently. There is no screen for this yet; it runs through the rules commands."
+  where: fight
+  tests:
+    - try: "Turn 'Health carries from one fight to the next' off for a session, then run two fights."
+      ask: Does the second fight start the party at full health?
+  not_checked:
+    - A screen for the list (commands only)
+    - Presets from packs (the app offers two)
+- id: hp-carry-over
+  date: 2026-10-31
+  commit: hp-carry-over
+  title: Health carries from one fight to the next, until the party rests
+  plain: "A fight now starts everyone on the party's side from where the last fight left them, not at full health. New monsters start full. Someone left at 0 starts the next fight on 1. Rest, first aid, a potion or magic between fights heals them, by an amount or fully (there is no button yet; it runs through the rest command)."
+  where: fight
+  tests:
+    - try: "Fight, lose some HP, end the fight, then start another."
+      ask: Does the party start the second fight with the HP it ended the first on, and the new monster at full?
+  not_checked:
+    - A rest control in the screen (the command exists; nothing calls it yet)
+    - Carrying health across sessions (this carries within a session)
+- id: body-spots
+  date: 2026-10-30
+  commit: body-spots
+  title: Finer places on a body (collarbone, throat, palm, and more) can be touched, held and struck
+  plain: "A touch or a hold can now name a finer place than a limb: the collarbone, throat, ribs, eyes, jaw, palm, knuckles, thumb, nape, armpit, back of the knee, sole, heel, toes, and the groin, buttocks and breasts every body has. The limb that does the touching is the same; the place is kept in the record, so the story reads 'Mara touches Bram's left collarbone'. A word with no place of its own but a limb in it ('upper chest', 'outer thigh') lands on that limb and keeps what you said. Anything Kyma isn't tracking in the game is refused in the same plain words and nothing is recorded, whatever the reason."
+  where: play
+  tests:
+    - try: "With two people in a scene, have one touch the other's collarbone."
+      ask: Does the body block name the collarbone (and which side) rather than just the chest?
+    - try: "Have one hold the other's throat."
+      ask: Is it a hold on the neck, recorded as the throat?
+    - try: "Have one touch the other's upper chest."
+      ask: Does it land on the chest and still say 'upper chest'?
+    - try: "Name a part that does not exist, such as a made-up word."
+      ask: Does Kyma say it isn't tracking that in this game, without saying the body lacks it?
+- id: thin-world-slots
+  date: 2026-10-29
+  commit: thin-world-slots
+  title: A world shows open slots you fill, and Kyma asks before it suggests
+  plain: "Create › World now has Open slots under the axis: where it starts, who lives here, what rules over it, what's buried, an opposing force and a rule. Each is a shelf that holds as many things as you like and never turns into done. Put something in from your library (a plain list of what fits) or write a line, rename a slot, dismiss it, or add your own. Slots are scaffolding: they don't make a new version of the world and never reach play. Kyma no longer adds suggestions to a thin world by itself, and it doesn't propose centers: with material and no center it names the threads it notices and asks which one is at the center. It proposes things only when you ask, or say you don't know."
+  where: create
+  tests:
+    - try: "Open a new world and look under the axis."
+      ask: Are six Open slots listed, with a library picker and a write option on each?
+    - try: "Put two things into Who lives here, one from the library and one written."
+      ask: Do both stay on that slot's shelf, and does the slot still offer more?
+    - try: "Pull a character into a world with no center, then press Show me the threads you notice."
+      ask: Does Kyma name threads and ask which is the center, without writing a center for you?
+    - try: "Then press I don't know. What do you think?"
+      ask: Does Kyma now offer candidate centers that wait for your yes?
+  not_checked:
+    - Checked with unit tests, the fixtures and the typechecker; the new screen has not been seen in the real app
+    - Kyma's questions and threads are only as good as the model behind them; the reader and prompts were not run against a live model
+    - Slots that come from your own material (a party or guild a card names but doesn't connect) are not built yet
+    - Kyma is not yet shown the slot you are discussing, and Make canon does not yet offer things from play for a slot
+- id: npc-roster
+  date: 2026-10-30
+  commit: npc-roster
+  title: People a story brings in join your roster, and any character's age can be set from it
+  plain: "When a story names someone new and Kyma records them in canon, they are saved to your roster on their own, as a thin character with 'Met in <the session>' on them. Nothing is called an NPC: they are characters, and you can pick them to play, cast them, or fill them in. Once someone has been met, a row of All, Mine and Met in play appears above the roster. In a character's Reader the Age line says the age or 'No age stated', and Edit sets it: that makes a new version and keeps the old one. A session you already started keeps the version it was cast with, so raising someone from under 18 to 18 or over takes effect from your next session, and the Reader says so."
+  where: play
+  tests:
+    - try: "With canon recording on, play a scene where the other character mentions a barista named Maud who runs the harbour counter, and let canon record. Open the roster."
+      ask: Is there a Maud with 'Met in' and the session on her, and do All, Mine and Met in play show?
+    - try: "Choose Met in play, then Mine."
+      ask: Does Met in play show only Maud, and Mine everyone else?
+    - try: "Open Maud, press Set beside 'No age stated', enter 16, save, then Edit and enter 24."
+      ask: Does the second save say it takes effect from your next session, and is there still one Maud in the roster, at 24?
+  not_checked:
+    - Checked with unit tests and the type check, not in the running app or against a live model, so whether canon names a person worth keeping is untested
+    - Only people canon records as a person are kept, so with canon off nobody is; unnamed extras (a guard) and the player are never kept
+    - A person is kept once by name; a second Maud in another story is the first Maud, not a new one
+    - An age told in play reaches the roster only if the person had a body in that session; a person who never had one is kept with no age
+    - An edit by someone who did not make the character is a new version recorded as not the author's, not a separate branch (D-295 says branch; awaiting Erah)
+- id: age-from-play
+  date: 2026-10-29
+  commit: age-from-play
+  title: A character's age is logged when the story first tells it
+  plain: "When someone invented in play is given an age, even a range like mid-20s, Kyma logs it as theirs. After that a reply can't change it. You can move an adult's age to another adult age, out of character. A character told to be under 18 stays that age for the session, and one whose age comes from their card keeps the card's. A character with no age told is not treated as an adult."
+  where: play
+  tests:
+    - try: "Start a scene, let a barista appear, and write that she is in her mid-20s. Open Bodies."
+      ask: Does her age show as 25?
+    - try: "Say, out of character, that she is actually 50, then that she is actually 16."
+      ask: Does 50 stick, and is 16 refused with a reason?
+  not_checked:
+    - Only checked with unit tests and fixtures; the reader has not been run against a live model, so whether it picks up a stated age is untested
+    - Spoken numbers ("twenty-five") are not read
+    - Changing an under-18 invented character needs an NPC roster, which does not exist yet
+- id: waves-ab-fixes
+  date: 2026-10-29
+  commit: waves-ab-fixes
+  title: Characters arrive dressed, tails and horns are tracked, and the person you name answers
+  plain: "A character whose card says what she wears (a long coat, tall boots) now enters the scene wearing it. Tails, horns and wings are tracked on any character whose card has them, and everyone has hair and hips. Touching a part Kyma doesn't track now says so in plain words instead of waiting. Asking someone to put on or take off a coat of another person's works the same as for yourself. When you write a line to one character and name another in passing (\"Lira, read Gorran's debt out\"), the one you spoke to answers."
+  where: play
+  tests:
+    - try: "Import a card whose description says she wears a grey wool coat and tall black boots, start a session and open Bodies."
+      ask: Is she already wearing the coat and the boots?
+    - try: "With two characters present, write: Lira, read Gorran's debt out."
+      ask: Does Lira answer, not Gorran?
+  not_checked:
+    - Checked with unit tests and the fixtures, not against a live model or in the real app
+    - A line addressed to nobody by name ("Read what is in her hand") still goes to whoever spoke last
+    - Body parts finer than the rig (a wrist, a collarbone) are still not tracked; they refuse in words
+- id: books-b2
+  date: 2026-10-29
+  commit: books-b2
+  title: Grow characters, places, items and monsters from a lorebook, and a world from anything
+  plain: "A world's page in Create now has This could be… under its Lore: the people, places, items and creatures its book names, each with the entries it came from. For each you can Link it to one you already have (when your library has that name, Kyma says Looks like … and Link comes first), Grow it (Create opens with the book's words as its description and the world pulled in), or Leave it as lore. Ask Kyma reads the book for what the quick read missed. A character's open lore in the Reader shows the same for that character's book. If you later import a card with the same name as a character you grew, the card becomes that character's first version and the one you grew stays in your roster on its line; the import note says so and has Undo, which keeps them apart. Grow a world, in the Reader and under Materials on any item, setting, scene or monster, makes a new world with that thing pulled in and opens it for Kyma to read; when there's little to go on, Kyma suggests one piece per empty layer, from your library first."
+  where: create
+  tests:
+    - try: "Import a lorebook that names people and places as a draft world, open it in Create › World and look under Lore for This could be…"
+      ask: Does it list the people and places the book names, with how many entries each came from?
+    - try: "Press Grow on a place in that list."
+      ask: Does Create open on a new setting named for it, with the book's words in What you see and the world under Materials?
+    - try: "Grow a character from the list, give them an age and save. Then import a SillyTavern card with exactly the same name."
+      ask: Does the import note say the character now follows the card, with Undo, and is there still only one of them in your roster?
+    - try: "In the Reader, press Grow a world on a character with little written about them, then ask Kyma for a center and accept one."
+      ask: Does Kyma then suggest one piece at a time for an empty layer, naming something from your library first?
+  not_checked:
+    - Checked with unit tests, svelte-check and a Chromium look at This could be… with a mocked backend; not opened in the real app
+    - Ask Kyma and the thin-world suggestions were not run against a model
+    - Not them, grow makes a second one with the same name; the twin's epithet (Maud of the Ferry) is not added yet
+    - Use the card (retire the grown one) is not offered; Undo keeps both
+- id: books-b1
+  date: 2026-10-29
+  commit: books-b1
+  title: Lorebooks for characters and worlds, imported, linked and kept across versions
+  plain: "A lorebook now belongs to a world, a character, or a story. Every character in the Reader has a Lore line: Open it to add, change or remove that character's entries; Kyma quietly keeps the version before in History and asks nothing. A world's entries show in Create › World under Lore, and in play they follow the same rules as a card's: a secret reaches only who could know it, and every entry that came in shows in Lore this turn. Your sorts (kind, who knows it, held back) stay when a character gets a new version. Import › Lorebook… on Play home reads a SillyTavern lorebook and makes it a draft world, adds it to one character's lore, or updates the world it made before, showing what's new, changed and removed. A session's ⋯ can export its accepted canon as a lorebook. An entry can be about things in your library (+ link to… on an open entry): it comes into play when they're present, and Lore about this lists it on their page, with Link lore… to pick entries from any book."
+  where: play
+  tests:
+    - try: "In Library, open a character with no lorebook in the Reader, press Open on the Lore line and add an entry with a key, then press Open again."
+      ask: Is the entry there, is the character still in the roster once (not twice), and does History show the version before?
+    - try: "In Play home, Import › Lorebook…, pick a SillyTavern world info file (a setting book), and choose a new draft world. Open it in Create › World."
+      ask: Are the book's entries in the world's Lore section, with their keys?
+    - try: "Bind a session to that world, set one entry's Who knows it to a group the speaking character doesn't belong to, and write a line naming its key."
+      ask: Does Lore this turn leave that entry out for that reply, while an entry everyone knows is listed?
+    - try: "Open an entry in a character's lore, use + link to… to link it to another character, then start a session with both and write a line that doesn't name the entry's keys."
+      ask: Does Lore this turn list the entry as present, with the other character's name?
+    - try: "In Create, open a saved item and look under Materials for Lore about this; press Link lore…, pick a book and an entry, and Link."
+      ask: Does the entry show under Lore about this, with the book it lives in?
+  not_checked:
+    - Checked with unit tests and svelte-check in the VM; no screen has been opened, so the Lore panel, the import dialog and Lore about this are unseen
+    - Lore budget is now 4000 characters per reply (it was 3000) and world entries share it; whether that starves world lore in a big world is untested with a real model
+    - Changing an entry on an older version of a character (not the one in the roster) could leave two versions in the roster
+    - There is no Undo for a lore edit yet; the version before is in History
+- id: species
+  date: 2026-10-30
+  commit: species
+  title: A monster kind is also a species you can design
+  plain: "In Create > Monster, a kind now has a Species block. It is mindless unless you untick that (a sentient species can think and talk, and any one of them can still be made a character that breaks from it). You can set the age one of them counts as an adult from, which can only be higher than 18, never lower. A life cycle takes a lifespan and stages in years with how the creature is at each, and phases only for species that change form (larva, pupa, winged adult), as notes. Cultures are pointers: a name, and where it is written in a world, or not written yet. When Psychology is loaded, its rows (body channels, cue routing, label priors, attachment) show right in the form, and any rows you write need the range characters vary over and a counter-type. A character made from a species (a named one of a sentient kind, or one that has spoken) records which kind it came from, and its prompt says what it is and what stage that age is for it."
+  where: create
+  tests:
+    - try: "In Create > Monster, make a kind, add stages Youth 0 to 100 and Prime 100 to 600 with notes, then save a character of that kind with age 300 and start a session with them."
+      ask: Does the character's prompt (Backstage) say what kind it is and the Prime stage's note?
+    - try: "Set Counts as an adult from to 100 on a kind, start a session with a character of that kind aged 30, and try anything gated with them."
+      ask: Is it refused as not adult, and does typing 16 in that box get refused with a message?
+    - try: "Under Psychology write a row under Body channels without Varies over or Counter-type."
+      ask: Does the save say the rows need a range and a counter-type?
+  not_checked:
+    - Checked with unit tests and svelte-check in the VM; the Species block has not been opened on a screen
+    - Nothing makes a speaking creature a character by itself yet; naming a placed monster and the kind_become_character command do
+    - A culture can point to a world; lorebook entries can be pointed to by the engine but the form has no picker for them yet
+    - Ask Kyma does not draft the species fields or the psychology rows yet
+- id: st-chat-import
+  date: 2026-10-28
+  commit: st-chat-import
+  title: Bring a SillyTavern chat into Kyma, and read it for canon
+  plain: "Play home's Import menu has SillyTavern chat…. Pick a chat you exported from SillyTavern (.jsonl) and Kyma shows what is in it: who speaks, how many lines, the dates, and what has no home in Kyma yet (an Author's Note, the chat's own lorebook). You say who each speaker is (a character in your roster, you, or narration) and Kyma makes a session from it, in order, with the times SillyTavern stamped. The swipe you were looking at goes in; the other swipes, hidden lines and comments are kept with the import, not in the log. With Read it for canon on, Kyma then reads the chat a stretch at a time and puts the facts it established in the Canon drawer as suggestions for you to accept or deny."
+  where: play
+  tests:
+    - try: "Import a SillyTavern chat with its character already in your roster, leave Read it for canon on, and open the Canon drawer after a minute."
+      ask: Are the lines in the right order with the right speakers, and do the suggested facts point back to the lines that established them?
+  not_checked:
+    - Checked with unit tests on chats written to SillyTavern's format in the VM; not yet run on a real exported chat or in the app
+    - The canon read uses the background model; it was not run against a model in the VM
+# What changed in Kyma, newest first, in words for the person testing it.
+# Each build adds an entry here in the same commit (ARCHITECTURE.md §8).
+# where: table (can be tried at the test table) | create | backstage | fight | settings | play
+# A test has `try` (what to do) and either `expect` (what the engine trace
+# should show, which the guide checks) or `ask` (a question only the
+# person's eyes can answer). A test's id is "<entry id>#<n>", from 1.
+- id: session-branch
+  date: 2026-10-29
+  commit: session-branch
+  title: "Branch a session: try it another way"
+  plain: "Select a line and choose ⑂ Branch here, beside Rewind: a new session opens, a copy of this one up to that line, with what was true then (canon facts, bodies, the fight, chapters, journal marks). The session you left stays exactly as it was; Rewind is still the way to go back in the same session. A session's ⋯ menu and each Play row's ⋯ menu have Branch too, from the last line. A branch says above its first line where it came from and at which line, and keeps everything even if that session is deleted for good. On Play, a branch shows ⑂ from its parent, and a session with branches shows how many."
+  where: table
+  tests:
+    - try: "In a session with a few lines, select an earlier line and choose ⑂ Branch here."
+      expect: "A new session opens titled with ' · branch', holding the lines up to the one you picked, and the old session still has all its lines."
+    - try: "In the branch, say something different from what came next in the original."
+      ask: Did the cast answer from the branch's own story, without anything from the lines that weren't copied?
+    - try: "With Bodies on, branch from a line before someone sat down or picked something up, and open the Bodies tab in the branch."
+      ask: Does each body stand as it did at that line?
+    - try: "On Play, look at the branch and the session it came from."
+      ask: Does the branch say ⑂ from its parent, and the parent show ⑂ 1?
+  not_checked:
+    - Checked with unit tests and on screen in a browser with a stand-in for the app's back end; not yet run inside the desktop app
+    - A branch copies what's tied to its lines; a mod or table added later must copy its own rows too, or a branch starts without them
+- id: session-keep
+  date: 2026-10-29
+  commit: session-keep
+  title: "Keep your sessions tidy: Trash, stars, your own order"
+  plain: "Each session on Play has a ⋯ menu (right-click works too): Open, Star, Rename, Move to Trash. Move to Trash asks nothing and offers Undo; Trash, at the foot of the list, keeps a session 30 days, then deletes it for good, unless it is starred. Delete for good, in the Trash, says what goes (its lines, session canon and journal marks) and what stays (facts already sent to a world). A star marks one you like and keep, and it doesn't move it. My order, beside Recent and By character, is yours: drag a row by its grip, or press the arrow keys on the grip. Inside a session, a sit-down is now a chapter: End chapter, Start chapter 2."
+  where: play
+  tests:
+    - try: "On Play, open a session's ⋯ menu and choose Move to Trash, then press Undo in the note at the bottom."
+      ask: Did the session leave the list and come back where it was?
+    - try: "Move a session to Trash, open Trash at the foot of the list and choose Delete for good."
+      ask: Does the confirm say how many lines and canon facts go, and is the session gone after you confirm?
+    - try: "Star a session from its ⋯ menu, then switch to My order and drag another session above it by its grip."
+      ask: Does the star show without moving the session in Recent, and does My order keep your order after you leave Play and come back?
+    - try: "In a session, open ⋯ and End chapter 1."
+      ask: Do the wrap card and the Journal say chapter, not session?
+  not_checked:
+    - Checked with unit tests and on screen in a browser with a stand-in for the app's back end (row menu, Undo, drag in My order, the Trash confirm); not yet run inside the desktop app
+    - The 30-day auto-empty runs when the app starts; it was tested by back-dating a session, not by waiting
+- id: lore-slice
+  date: 2026-10-28
+  commit: lore-slice
+  title: Lorebooks reach play, sorted by who could know them
+  plain: "A card's own lorebook, and the world's entries, now reach the story. An entry comes in when a recent line names one of its keys, when it's always on, or when it's about someone present, and only for characters who could know it. In the Reader, Open on a card's lorebook shows each entry's kind and who knows it; entries that read as instructions to the model are held back until you let them through, and Ask Kyma to sort proposes the rest, changing nothing until you accept. The Scene tab shows the lore the last reply was given. In the log, words your character knows about get a faint dotted underline: hover one to see what they know and how."
+  where: play
+  tests:
+    - try: "Import a card that carries a lorebook, open it in the Reader and press Open on the lorebook line."
+      ask: Does each entry show a kind and who knows it, and are any instruction-like entries marked Held back?
+    - try: "Start a session with that card and write a line that names one of its lorebook keys. After the reply, open the Scene tab."
+      ask: Does Lore this turn list that entry, with why it came in?
+    - try: "Set an entry's Who knows it to a group the speaking character doesn't belong to (say, druids for a knight), then name its key again."
+      ask: Is the entry missing from Lore this turn for that reply?
+    - try: "In a session where your character's card belongs to a group an entry is known to, find that entry's name in the log and hover it."
+      ask: Does a card show what your character knows about it, and do words for things they don't know stay unmarked?
+  not_checked:
+    - Checked with unit tests (an end-to-end test drives a real session through the lore lane), svelte-check and a node check of the hover marking in the VM; no screen has been opened, so the Reader panel, the Scene tab section and the hover card are unseen
+    - Ask Kyma to sort has not been run against a real model; its reply parser is unit tested
+    - Group matching reads the card's own words (occupation, origin, faction), so a card that never says what it is gets only everyone and its own entries
+- id: monster-rigs-many-swarm
+  date: 2026-10-28
+  commit: monster-rigs-many-swarm
+  title: Many-limbed and swarm monsters
+  plain: "Two more rigs for a monster's Body. Many-limbed (giant spiders, centipedes) walks on its legs (6 by default, 4 to 40; a number outside that is refused), seizes with its two forelegs and then its fangs, holds nothing in hand, climbs, and hangs from its own thread. Swarm (rats, bats, wasps) is one monster made of many: set how many members it has, what each one is, and whether they fly. It moves as one body, massed together or spread out, engulfs what it takes hold of, and nothing can grab, pin or tie it, though a hand can brush through it and a blow still lands. A swarm flies only if its members do; a construct now flies too, but only with rotors on."
+  where: create
+  tests:
+    - try: "In Create > Monster, make a kind with Body > Rig set to swarm, Members 200, Each one is bat, Flies true; save it and start a fight with it and with bodies tracked"
+      ask: Does the Bodies tab call it a swarm of 200 bats, massed together, and can it fly?
+    - try: "In that fight, have your character grab the swarm"
+      ask: Is the grab refused, saying there's nothing to get hold of?
+    - try: "Make a kind with Body > Rig set to many_limbed and Gear set to sword, and fight it with bodies tracked"
+      ask: Does it enter standing on six legs with no sword in hand, and can it seize you with its forelegs?
+  not_checked:
+    - Checked with unit tests in the VM; not yet played on your seats
+    - A swarm thinning as it is hurt is not built; its member count changes only when the table edits it
+- id: monster-rigs
+  date: 2026-10-28
+  commit: monster-rigs
+  title: Monster bodies beyond the humanoid
+  plain: "A monster's kind now has a Body section in Create > Monster. Pick its rig: humanoid as before, Quadruped (stands on four paws, bites and kicks, holds nothing in its paws), Serpent (rests coiled, constricts with its coils), Winged (stands on its talons, seizes with them, and flies while both wings are free), Tentacled (how many tentacles, how long, how far they reach), Construct (a chassis with mount points: a claw on an arm, treads or legs on the base, a sensor on the head, each only where it fits and within what the chassis carries), Many-limbed (walks on its legs, seizes with its forelegs), or Swarm (one monster made of many). Add what it holds under Gear. When the monster joins a fight with bodies tracked, it enters on that body: a tentacle grips and coils like a hand, a long one reaches farther than an arm, a construct grips with its claws and moves on its treads, and one that loses its treads stays where it is. The words are this build's (there was no list to take them from) and can be renamed in one file."
+  where: create
+  tests:
+    - try: "In Create > Monster, make a kind, set Body > Rig to tentacled with 6 limbs and Gear to knife, save it, then start a fight with it and with bodies tracked"
+      ask: Does the Bodies tab show it as a tentacled body with six tentacles, the knife held in one of them?
+    - try: "Make a kind with Body > Rig set to winged, fight it with bodies tracked, and grab one of its wings before it tries to fly"
+      ask: Is its flight refused while you hold the wing, and does the Bodies tab say it is flying once you let go?
+    - try: "Set Body > Rig to construct and put legs on the right arm mount"
+      ask: Does saving refuse it and say the mount takes a medium module?
+  not_checked:
+    - Checked with unit tests in the VM; not yet played on your seats
+    - Kyma's draft of the Rig section has not been tried on a live model
+- id: guide-hardening
+  date: 2026-10-27
+  commit: guide-hardening
+  title: When the engine overrules Kyma's "passed", Kyma's message says so
+  plain: "At the test table, if Kyma records a test as passed but one of the test's engine checks failed on what actually happened, the test is recorded as failed (the engine wins), and now Kyma's message itself ends with a line starting \"Engine:\" that says which test was recorded as failed and which check failed. Before, the change was only in the saved result, where you couldn't see it. Checks that could never settle anything (an empty list, a misspelt key, two checks in one) are now caught when the build is tested instead of quietly reading less than they say."
+  where: table
+  tests:
+    - try: "At the test table, track bodies, then say something that doesn't pick anything up (*I look out of the window.*), and tell Kyma the pick-up test passed."
+      ask: Does Kyma's reply end with an Engine line saying the test was recorded as failed, and naming the check that failed?
+  not_checked:
+    - Checked with unit tests in the VM; not yet seen at a real test table on your seats
+    - The guide's own words before the Engine line may still say passed; the Engine line is the engine's word
+- id: lane-b-prep
+  date: 2026-10-27
+  commit: lane-b-prep
+  title: Every button and box has a name a testing agent can find
+  plain: "Nothing changes on screen. Every button, box, menu and list row on Kyma's screens now carries a name for screen readers and for the agent that tests the app by looking at the screen, and rows in a list say which row they are (\"Remove Kit\", not just \"Remove\"). Kyma can also be started straight onto one screen for those runs (KYMA_GUI_SCENARIO), with an empty set of unsent boxes, and it says on its console when that screen is ready."
+  where: play
+  tests: []
+  not_checked:
+    - Checked with a scan of every screen's markup, unit tests and a build in the VM; no screen reader or computer-use run has used the names yet
+# A test may also carry `checks`, in the test scenarios' grammar
+# (src-tauri/src/app/verdicts.rs: block_has, log_has, fight_has, ...,
+# with id, why, needs and severity): the engine reads them against the
+# test table's own record, and a pass they contradict is recorded failed.
+# `checks: []` is the same as no checks. Each check holds exactly one test
+# key; a check that could never settle anything keeps its entry out of the
+# guide's list and fails the build's tests (verdicts::problems).
+- id: guide-verdicts
+  date: 2026-10-27
+  commit: guide-verdicts
+  title: The test table checks the record itself
+  plain: "A test on Kyma's list can now carry checks the engine reads from the test table's own record: what the Bodies tab holds, the body log, the fight's lines. Kyma tells you each one as the engine's verdict, not as its own reading of the trace, and a test the engine's check contradicts is recorded as failed even if Kyma said it passed. These are the same checks the test scenarios use, so a test here and a scenario run settle the same way."
+  where: table
+  tests:
+    - try: "At the test table, track bodies, then say: *I pick up the cup on the table with my right hand.*"
+      expect: The trace shows your line read as picking up the cup, and the Bodies tab shows you holding it
+      checks:
+        - id: picked-up
+          why: the body log never recorded the player taking anything in hand
+          log_has: {any: [pick_up, take, wield, draw, ready], source: pc, refused: false}
+        - id: holds-it
+          why: the BODIES block shows nothing held after the pick-up
+          needs: picked-up
+          block_has: "Holds "
+  not_checked:
+    - Checked with unit tests in the VM; not yet played at a real test table on your seats
+    - Kyma's opinion of an Expect is still a model's reading; only the checks are the engine's
+- id: harness-gaps
+  date: 2026-10-26
+  commit: harness-gaps
+  title: A disarmed fighter no longer even declares the weapon they lost
+  plain: "With bodies tracked, once a fighter's weapon has left their hand, the round's plan no longer shows them going for it: the move list Kyma's models see marks it as not usable now, and if a model picks it anyway the plan swaps in another move or bare hands, and says why. Before, only the roll itself was swapped, so the plan could still show a knife attack the fighter couldn't make. The rest is for the test scenarios: checks can name a monster, read the body record after a disarm, and read a monster kind's record, and the judge is asked again when it says nothing."
+  where: fight
+  tests:
+    - try: "Track bodies, fight a knifeman (a move called Knife), and disarm him (or drop his knife in the Bodies tab)"
+      ask: In the next round's plan, does he go for you with something other than the knife?
+  not_checked:
+    - Checked with unit tests and hand-written replays in the VM; not yet played on your seats
+- id: weaponless-moves
+  date: 2026-10-26
+  commit: weaponless-moves
+  title: A fighter who lost their weapon can't keep attacking with it
+  plain: "With bodies tracked, a move named for a weapon (Knife, Longsword) can't be used once that weapon has left the fighter's hand: knocked away, thrown, dropped or sheathed. They use another move on their sheet, or fight with bare hands. A weapon the body record never saw in their hand changes nothing, so characters whose gear isn't on their body fight as before."
+  where: fight
+  tests:
+    - try: "Track bodies, fight a knifeman (a move called Knife), and disarm him"
+      ask: On his next turn, did he attack with something other than the knife (bare hands if Knife was his only move)?
+  not_checked:
+    - Checked with unit tests and replay in the VM; not yet played on your seats
+    - Picking the weapon back up isn't a move yet; things on the ground aren't tracked
+- id: testing-surface
+  date: 2026-10-26
+  commit: testing-surface
+  title: Test scenarios can now make characters and items
+  plain: "Nothing changes on screen. The test scenarios (the ones an agent or a script plays without the app) can now go through Create: start a character with Kyma, accept what Kyma suggests and save it, make an item the same way, import a card with its lorebook, and read the characters in the background as the app does. Checks can read the draft, the item and the roster. Scenarios can also live in a folder outside the app, so new ones need no rebuild."
+  where: create
+  tests: []
+  not_checked:
+    - Checked with unit tests and a saved scripted run in the VM; no live model has played a Create scenario yet
+- id: fight-body-link
+  date: 2026-10-26
+  commit: fight-body-link
+  title: What a fight settles now shows on the bodies
+  plain: "With bodies tracked, a fight now moves bodies the way it played out. A melee blow, hit or miss, brings the two within arm's reach; being in the fight alone doesn't (closeness is one measure, in or out of a fight). A won grab, grapple or pin is a real hold: the holder's hand is busy and the held one can't step away until they break free. A won disarm takes the weapon out of the hand: at their feet, knocked well away on a strong success, or into the disarmer's hand on a strong success when they said they meant to take it. A knee drop or a dive puts the mover on the ground. Monsters whose moves name a weapon (Knife, Rusty sword) now hold it. A move the reader can't name is shown in its own few words instead of \"press the advantage\"."
+  where: fight
+  tests:
+    - try: "Track bodies, start a fight with a knifeman (a move called Knife), and look at the Bodies tab"
+      ask: Does the knifeman hold a knife?
+    - try: "In the fight, say: I grab his wrist and hold on. If it works, have him try to back away on his turn"
+      ask: Did the hold show in Bodies, and was he kept from stepping away until he broke free?
+    - try: "Say: I twist the knife out of his hand and take it"
+      ask: When it worked, did the knife leave his hand (and land in yours only on a strong success)?
+  not_checked:
+    - Checked with unit tests and the replay fixtures in the VM; not yet played on your seats
+    - A disarmed fighter still uses their sheet's attack in the fight; only the body record loses the weapon so far
+- id: draft-autosave
+  date: 2026-10-25
+  commit: draft-autosave
+  title: What you type survives a crash
+  plain: "Unsent text is now kept on disk as you type, not only while the screen is open: the chat line, Ask Kyma on every Create page, a profile field you are in the middle of writing, Backstage's Tell Kyma, journal notes, a canon fact, a Report note, a line you are editing, the Create front page box and Paste JSON. If Kyma crashes or quits, the text is there when you come back, and a profile field you were writing opens again with it. Sending, saving or filing clears it; Cancel or Escape drops it."
+  where: create
+  tests:
+    - try: On the Create front page type a few words, then quit Kyma without pressing Start (force quit if you can) and open it again
+      ask: Are your words back in the box?
+    - try: In a character draft, click a field such as Scenario, type a sentence and force quit without clicking away; reopen the draft
+      ask: Does Scenario open again with your sentence in it?
+    - try: In a session, type a line, force quit, reopen the session, then send it
+      ask: Was the line back, and is the box empty after a reopen once it was sent?
+  not_checked:
+    - Force quit on the Mac (checked in the VM with kill -9 on the Linux build)
+- id: agent-player
+  date: 2026-10-25
+  commit: agent-player
+  title: An agent plays test scenarios and logs what goes wrong
+  plain: "Nothing changes on screen. Kyma can now be playtested by an agent: it plays the player from a short brief, Kyma's models play everyone else, and checks read what the engine recorded (bodies, the body log, the fight). Anything that fails becomes a row for the play ledger in Lapis. Three scenarios come with it, built from the seed problems: letting go, fight moves, and refused actions."
+  where: play
+  tests: []
+  not_checked:
+    - Run with Claude standing in for your models in the VM; the scenarios have not been played on your seats
+- id: test-baseline
+  date: 2026-10-25
+  commit: test-baseline
+  title: Replay fixtures, and the combat import fix from the Mac
+  plain: "Nothing changes on screen. Kyma now carries recorded test sessions (replay fixtures) that play back with the same model replies, so a change to the engine shows up as a difference before you ever play it. The combat import fix you made on the Mac (7b44dff) is in this line too."
+  where: play
+  tests: []
+  not_checked:
+    - The fixtures were recorded with Claude standing in for your models in the VM; they check the engine, not your models
+- id: worlds-conversation
+  date: 2026-10-25
+  commit: worlds-w2-w5
+  title: Build a world with Kyma, seal it, and play stories in it
+  plain: "In Create › World, Kyma now talks the world through with you, from the center out: it suggests centers when you have none, places entries on Above, Here and Below, and proposes spokes on the Wheel, all waiting for you to accept. Pull in a character with a lorebook, or a lorebook file, and Kyma places each piece, marks what diverges from the center (kept, never dropped) and turns contradictions into tensions. Derive asks Kyma for the world's primitives; you review them and seal the version. A new session can be played in a world, and its wrap card can send canon back to the world or continue the story as a new world."
+  where: create
+  tests:
+    - try: "In Create › World, start a world with no center, pull in a character that has a lorebook, and say: Suggest a center."
+      ask: Did Kyma offer two or three centers, and did accepting one set the others aside?
+    - try: With a center accepted, ask Kyma to place the waiting pieces
+      ask: Did each piece land on a layer, with anything that doesn't fit the center marked as diverging rather than left out?
+    - try: Press Derive, accept most primitives, set one aside, then Seal this version
+      ask: Does the version list show a sealed version with the primitives you kept?
+    - try: Start a new session played in that world and send one line
+      ask: Did the reply keep to the world (its center and the entries the line touches)?
+  not_checked:
+    - Your local models running the world conversation (checked live with Claude standing in)
+    - The quick Start button on the Play roster (it offers no world yet; only New session does)
+- id: worlds
+  date: 2026-10-25
+  commit: worlds-w0-w1
+  title: Worlds in the library, and Re-root in materials
+  plain: "Your library has worlds now. A world is a named center with entries on Above, Here and Below, each with its spoke, where it came from, and whether it's waiting or diverges; the Wheel's spokes say what feeds and checks what. Each saved change is a version, and changing the center keeps the old one in the world's history. In any Create materials column, Re-root turns a pulled-in character, item, setting or lore entry into a waiting entry of the world, and leaves the original untouched."
+  where: create
+  tests:
+    - try: In Create › World, name a center, add an entry on Here by hand, then change the center
+      ask: Does the world's history show the old center as an earlier version?
+    - try: Pull a character into a world's materials and choose Re-root
+      ask: Did a waiting entry appear on the world, and is the character itself unchanged in the library?
+  not_checked:
+    - An older library.db opening this build (the new tables are covered by tests)
+- id: split-finish
+  date: 2026-10-24
+  commit: split-finish
+  title: One dice service, packs on or off, and forced claims listed
+  plain: "Most of this is underneath (the codebase split, S4 to S8), but three things show. Every die now comes from one seeded service, so old sessions replay the same rolls and a roll is a claim like any other. Settings › Packs lists every pack with a switch, per app; packs live in your app data's packs folder. When you force a claim the gate refused, the Bodies tab lists it under Forced with what the gate had said. The psychology layer (speaker weights, scene situations) now plugs in through its mod, and each part of Kyma keeps its own database steps."
+  where: table
+  tests:
+    - try: "With bodies on, write a line that makes Gorran do something the gate refuses (for example, grab with both hands full), then force it in the Bodies tab"
+      expect: The trace shows the claim committed as forced, and the Bodies tab lists it under Forced with the gate's reason
+    - try: In Settings › Packs, switch off a pack that isn't required, then open a session with bodies on
+      ask: Are that pack's words gone from the Bodies tab, and is a required pack's switch locked on?
+    - try: Rewind a reply that rolled a check, then send it again
+      expect: The trace shows the same roll as before
+  not_checked:
+    - An older library.db opening this build (checked by capping the old migration at each version 0 to 32 in the VM)
+- id: create-inplace
+  date: 2026-10-23
+  commit: create-inplace
+  title: Edit any Create profile in place
+  plain: "Click a field on the left of any Create screen to edit it, and click away to keep it. A character's details, limits and card fields open in place too. The By hand tab is gone: the center is always Kyma."
+  where: create
+  tests:
+    - try: Open a character in Create, click its description, change a word and click away
+      ask: Did the change stay, with no separate editor or save button?
+  not_checked:
+    - The real app on the Mac (tried in the VM app)
+- id: create-layout
+  date: 2026-10-22
+  commit: create-layout
+  title: Every Create screen has the same three columns
+  plain: "Every Create screen is now the profile on the left, Kyma in the center and materials on the right. Items, settings, scenes and monsters open from their lists into it, monsters can be made With Kyma, and anything in your library can be pulled in as Inspire or Link for anything else."
+  where: create
+  tests:
+    - try: Open an item from Create's list, then pull a character into its materials as Inspire
+      ask: Is the item's profile on the left, Kyma in the center, and the character in the right column?
+  not_checked:
+    - The real app on the Mac (tried in the VM app)
+- id: fight-strip
+  date: 2026-10-23
+  commit: fight-strip
+  title: The fight strip shows everyone's health and condition
+  plain: In a fight, each face in the strip above the input now has a small health bar under its name, and a tag when they're distracted, guarding, provoked or have yielded, as in the Claude Design encounter frames. You can see who's hurt without opening the columns.
+  where: fight
+  tests:
+    - try: In a fight, land a hit on a foe and look at the strip above the input
+      ask: Did that foe's bar under their name shrink to match the card?
+    - try: Distract or Taunt a foe that acts after you
+      ask: Did a tag (distracted or provoked) show under their face until their move?
+  not_checked:
+    - The tag under a face (conditions wore off before the screenshot in the VM)
+- id: body-contests-and-anatomy
+  date: 2026-10-23
+  commit: engine-chain-r2
+  title: Someone who could resist gets a contest, and bodies only carry what fits them
+  plain: "Outside a fight, moving someone with your own words now takes a contest when they could resist: your roll against theirs, and the winner's way stands. It isn't a fight, and nobody has to start one. Someone asleep, not resisting, tied or pinned can't resist, so it just happens. Touching your own body raises Sensing like anyone else's touch. Packs can now say a part is on every body, that a part comes only with another part, that a part is carried but not listed, and which furniture exists; a card's fields can follow the anatomy it has."
+  where: table
+  tests:
+    - try: "With bodies on and Gorran standing awake, write: *I grab Gorran's wrist and pin him to the wall.*"
+      expect: "The trace shows a contest check (Contest · Kit against Gorran); if Gorran wins, the grab is refused with contested and no fight starts"
+    - try: "In the Bodies tab, claim Gorran: sleep(), then write the same grab again"
+      expect: "No contest is rolled and the grab commits; Gorran's line in the block says asleep"
+    - try: Touch your own shoulder twice in the Bodies tab, with a pack that declares a ladder
+      ask: Does your own card's Sensing show a word for the shoulder and the hand?
+  not_checked:
+    - Your local models writing sleep, yield and resist claims
+    - Lab's real packs using default families, with, hidden or furniture (checked on a scratch copy only)
+- id: body-ties-and-table-reach
+  date: 2026-10-23
+  commit: engine-chain
+  title: Tie people to things, move bodies from your own words, and ask Kyma to move them
+  plain: "Bodies can be tied now. Tie someone's wrists to a post, tie their wrists together, tie two people to each other, or keep someone on a lead. Someone tied to a post can't step away; tied wrists can't grab; Untie frees them and the rope comes back to a free hand. Outside a fight, what your own words say you do to someone (\"I sit him down against the post and tie his wrists to it\") now happens, through the same checks; in a fight it stays an attempt. At a test table you can ask Kyma in an aside to move bodies (\"Kyma, untie Gorran and stand him up\"). Clothing words (strip, unbutton, slip on) mean what they say, a worn piece can be pulled down and back up, and you can sit on someone's lap."
+  where: table
+  tests:
+    - try: "With bodies on, take a rope in the Bodies tab, stand next to Gorran and write: *I sit him down against the post and tie his wrists to it with my rope.*"
+      expect: "The trace shows Kit's tie(Gorran.wrists -> post) committed with Gorran sitting, and the block lists the tie under Ties"
+    - try: "Then write: Kyma, untie Gorran and stand him up, please."
+      expect: "The trace shows an untie claim committed by Kyma (source guide), Gorran standing, and the rope back in a hand"
+    - try: Ask Gorran to step away while he's tied
+      expect: Gorran's step is refused with tied or tethered
+  not_checked:
+    - Your local models writing tie and untie claims (checked live with Haiku through the stand-in lane)
+    - The real app (checked with svelte-check and Rust tests)
+- id: body-sensing
+  date: 2026-10-23
+  commit: engine-chain
+  title: Bodies can feel touch, on the ladders your packs declare
+  plain: "When a loaded pack declares a sensing ladder, a touch between two bodies raises what the touched part and the touching hand feel, a word at a time; a hand that stays holds it, and it fades as the story moves on. The cast reads it as Sensing under each body, never as a number. The GM can set a word by hand or put a body back to rest in the Bodies tab. No ladder loaded: nothing changes."
+  where: play
+  tests:
+    - try: With a pack that declares a ladder, touch someone's shoulder three times in the Bodies tab
+      ask: Does the card's feels line show a word from the ladder, and does it fade after a few more lines without touching?
+  not_checked:
+    - Any pack with real ladders (the shipped packs declare none yet; only the template's placeholders were used)
+    - Your local models reacting to Sensing words
+- id: create-monsters
+  date: 2026-10-22
+  commit: create-monsters
+  title: Make monsters in Create, and bring several of one into a fight
+  plain: "Create has a Monster chip, and Monsters in its footer. A monster is a kind: what it is, how it looks, how it behaves and where it's found, in your words, plus a stat block for fights. Ask Kyma drafts the stat block from your words, and you accept or set it aside. Make a variant to change only what differs: a variant's empty boxes show its parent's answers greyed. In a fight's setup, My monsters lists your kinds, and each Add places one more (Goblin, Goblin 2, Goblin 3). A kind with no stat block yet gets one drafted by Kyma when you add it, waiting for you to accept."
+  where: create
+  tests:
+    - try: In Create, pick Monster, type "bog troll", Start, write what it is, then press Ask Kyma to draft it under Combat
+      ask: Did a stat block wait for you to accept, with numbers that fit a troll?
+    - try: Make a variant of the troll, change only its HP, then open a fight and add the troll twice and the variant once
+      ask: Does the lineup read Bog troll, Bog troll 2 and the variant's name, with the variant's HP and the troll's attacks?
+  not_checked:
+    - The real app (checked with svelte-check and Rust tests; the draft was checked live with Haiku)
+    - Your local models drafting stat blocks
+- id: monster-kinds
+  date: 2026-10-22
+  commit: monster-kinds
+  title: Monsters have kinds
+  plain: "Underneath, every monster is now one of a kind. A kind is what the monster is, in words (what it is, how it looks, how it behaves, where it's found), and the mods add what it does: combat keeps its stat block there, and later the body mod its body and packs their own numbers. A kind can have variants (a dire wolf varies a wolf) that change only what differs. Monsters you made before keep working, and each becomes a kind of its own. Nothing new shows on screen yet; making monsters in Create and placing several of one kind in a fight come next."
+  where: fight
+  tests:
+    - try: Open a fight in a session where you saved monsters before this build
+      ask: Are your saved monsters still on the roster with the same numbers?
+  not_checked:
+    - The real app with an older library.db (the migration is covered by tests)
+- id: ask-kyma-details
+  date: 2026-10-22
+  commit: ask-kyma-details
+  title: Ask Kyma fills in a card's details
+  plain: "In Create, the Details group has \"Ask Kyma to fill these in from the card\". Kyma suggests height, build, species and the rest from what the card already says, plus the fields your loaded packs add and fields of your own if you ask. Each one waits for you to accept, edit or set aside, and accepted ones are marked as Kyma's. Kyma suggests an Age only when the card's own words state it, and quotes them; it never guesses an age from looks or words like young or student, and never replaces an Age you wrote. It never suggests a gated pack's fields."
+  where: create
+  tests:
+    - try: "Make a character whose description says 'Age: 25. Tall and broad from hauling oil.', then press Ask Kyma to fill these in from the card"
+      ask: Did Kyma suggest Age 25, quoting the card, and a build, each waiting for you to accept?
+    - try: Make a character described as "a young woman who keeps the light", with no age, then ask Kyma for the details
+      ask: Did Kyma ask you for the age instead of suggesting one?
+  not_checked:
+    - Your local models following the age rule (any guessed age is dropped by the engine either way)
+    - The real app with a loaded pack's fields
+- id: body-clothing-layers
+  date: 2026-10-21
+  commit: body-clothing-layers
+  title: Clothes in layers, and pairs on both sides
+  plain: "Clothes and armour now know what they cover and what goes over what. Boots cover both feet, ankles, shins and calves; a shirt covers chest, back and arms. You can't put a shirt on over mail, and the gambeson only comes off once the mail and cloak are off. The cast reads it as stacks (cloak over mail shirt over gambeson over shirt), and the Bodies tab lists each piece with what it covers and what it's over. Armour doesn't change fights yet."
+  where: play
+  tests:
+    - try: With bodies on, put on a shirt, a gambeson, a mail shirt and a cloak in the Bodies tab, then try to take the gambeson off
+      expect: The take-off is refused with layer-order, naming the mail shirt
+    - try: Put on boots
+      ask: Does the silhouette ring both feet and both lower legs?
+  not_checked:
+    - Your local models reading the stacks and keeping clothes straight in their replies
+- id: body-fight-link
+  date: 2026-10-21
+  commit: body-fight-link
+  title: Bodies and fights talk, parkour, and a glass of water
+  plain: "Your line is now read once for both the story and your body, so the two agree, and the reader sees the last reply. Fights use bodies: hitting someone pinned or down is easier (+2), held +1, and fighting while pinned or from the floor is harder. A fighter knocked down ends up prone, a sweep floors its target, a shove drives them back, and throwing something empties your hand. Monsters get bodies when the fight starts. New moves: climb, hang, vault, mantle, roll, land, each needing a free hand where it uses one; hanging from a ledge you can only climb up or drop. New things to hold: a glass of water, a bottle, a tray, a chair. Fixes from the long playtest: notes a model writes after a claim are no longer read as claims, a reply can't claim more than eight moves, and \"the thug\" finds the Red Sash Thug."
+  where: fight
+  tests:
+    - try: With bodies on, hold a glass, then write that you climb a drainpipe one-handed
+      expect: The Record shows climb from your line and the glass still in your other hand
+    - try: In a fight, sweep a monster's legs, then attack it next round
+      ask: Did its body go prone after the sweep, and did the next attack roll with an edge?
+    - try: Throw the glass at someone in a fight
+      ask: Is the glass gone from your hand in the Bodies tab?
+  not_checked:
+    - Qwen3.8 and Gemma-4 reading lines and fights (Haiku stood in)
+- id: body-hardening
+  date: 2026-10-21
+  commit: body-hardening
+  title: Bodies hold up with smaller models, and guards in plain words
+  plain: The body record now copes with how smaller local models write. It finds their claims however they format them, and when a reply has no claims at all, Kyma reads the reply itself for that character's body. Guards are plain words now (high, face, middle, low, side, long point, on guard) and need a weapon in hand; a guard taken on one knee keeps you on one knee. Parry, block and dodge are new. Fixes from the first playtest. Stepping in while you hold someone keeps the grip. A model repeating the same claim counts once. "low_wall" and "low wall" are one wall. Standing up gets you off the seat.
+  where: play
+  tests:
+    - try: With bodies on, play a short sword bout using your local model on both lanes
+      ask: After each reply, did the Bodies tab's Record show that character's moves (from "a reply")?
+    - try: Write "I raise my sword into a high guard"
+      expect: The Record shows guard(high) from your line and your card says "in a high guard"
+    - try: Grab their wrist, then let them step in toward you
+      ask: Does the grip still show on your card?
+  not_checked:
+    - Qwen3.8 flash-next, Qwen3.8 27B and Gemma-4-31B writing or skipping the claim block (tested with Haiku standing in for a small model)
+- id: body-mod
+  date: 2026-10-21
+  commit: body-mod
+  title: "Bodies, the entity tracker: posture, grips, gear and reach, kept and checked"
+  plain: Each session can now keep track of bodies. Turn it on in the stage panel's Bodies tab. From then on Kyma keeps everyone's posture, what they hold and wear (with weights), who has hold of whom, which way they face and how far apart they are, and every reply is told this as settled fact. When a character moves, grabs or draws, their reply claims it and Kyma checks it first; an impossible move (pinning someone still standing, swinging a greatsword chest to chest) goes back to them to fix. Your own lines are read the same way. If you try something that only works if it goes your way ("as he goes down I plant my boot on him"), it waits in the tab and lands by itself if the reply puts him down; otherwise your next line lets it go. Weapons have weight, length, hands and reach, and carrying too much makes you burdened or overloaded. Each body opens into a silhouette showing what bears weight, what's worn, held and gripped. Rewinding a line rewinds its body changes.
+  where: play
+  tests:
+    - try: In a session with one character, open the stage panel's Bodies tab and turn tracking on
+      expect: Both bodies appear standing, and "What the cast reads" shows a BODIES block
+    - try: 'In the Claim box, do "<you>: draw(rapier)" then "<you>: step(toward=<them>)"'
+      ask: Does your card say you hold the rapier, and does Distances say arm's reach?
+    - try: Write a line where you grab their wrist and step in close
+      ask: Did the Record show your grab and step from "your line", and did the reply treat your hand as on their wrist?
+    - try: Write "I sweep their leg and, as they go down, put my knee on their chest"
+      ask: Did the pin wait in the tab, and either land after a reply that put them down or go away when you sent your next line?
+    - try: Rewind to before your grab
+      ask: Is the grip gone from the tab?
+  not_checked:
+    - Your local models reading lines into claims and writing claims at the end of replies (tested with Claude standing in)
+    - The silhouette on your Mac's screen
+- id: fight-rounds
+  date: 2026-10-19
+  commit: fight-rounds
+  title: Fights run in rounds, with a combat log and wider columns
+  plain: A fight now goes round by round. First everyone else decides what they mean to do, and you see it on their cards and at the top of the combat log ("Hobgoblin Brute means to lunge at Scarlett"). Then you choose your own move. Then the engine resolves everyone in initiative order, and one reply narrates the whole round. If your target falls before your turn comes round, the round pauses and you choose again. Allies and foes decide for themselves; if you give an ally an order, they think again and may follow, adapt or refuse. Everyone also has Distract, Taunt, Trick and Demand surrender, which do no damage (a bark is a Distract, never a Bite), and you can try anything else physical as an Attempt (2d6 against a difficulty). A line in double parentheses, or one starting "Kyma,", goes to Kyma as the referee, not to the cast. As DM, each monster card has a "Kyma plays it" switch, and "((Kyma, run the two wolves))" flips it for you. The left column now holds the combat log under the party, one line per action, newest round first; click a line to find its roll card. Click a column's header to widen it and see every fighter's moves at once; both columns can be wide together. A fight left mid-round carries on when you open the session again.
+  where: fight
+  tests:
+    - try: Start a fight and wait before typing anything
+      ask: Did every ally and foe show what they mean to do, on their card and at the top of the combat log, before you chose?
+    - try: Choose your move, then read the roll cards and the reply
+      ask: Did everyone act once, in initiative order, with one reply narrating the round and ending on what they mean to do next?
+    - try: Make a foe bark, jeer or feint (as DM), or Taunt a foe yourself
+      ask: Was it a no-damage move (Distract or Taunt), never an attack?
+    - try: Write "((Kyma, how does Taunt work?))" during a fight
+      ask: Did Kyma answer in a box outside the story, with no character replying?
+    - try: As DM, write "((Kyma, run the wolf))"
+      ask: Did the wolf's "Kyma plays it" switch turn on, and did the wolf then declare by itself?
+    - try: Look at the combat log line that says how long the round's declarations took
+      ask: How many seconds did your 27B take to declare for everyone, and were any marked "engine pick"?
+    - try: Click a column header in a fight, then the other one
+      ask: Are both columns wide with every fighter's moves showing, and does the chat still fit between them?
+  not_checked:
+    - Your Qwen 27B declaring for every fighter in one call (the round's log line shows the seconds and calls)
+    - The two columns wide together on your Mac's screen
+- id: fight-sizes
+  date: 2026-10-19
+  commit: fight-sizes
+  title: Hits are told by how much they hurt that fighter, and no side rolls in a fight
+  plain: The narration now hears how big a hit is for whoever took it, in words. 3 damage on a 16 HP adventurer is "a scratch, nothing more", and they're "barely hurt". Half their health in one blow is "a terrible wound". The same 3 on a rat is terrible. While a fight is on, characters can't ask for the everyday dice roll, and the dice toggle doesn't roll, so nobody gets a turn outside the engine's order.
+  where: fight
+  tests:
+    - try: In a fight, let a foe land a small hit on your character (a few points of a large HP pool)
+      ask: Did the reply describe a small wound, not a gash and heavy bleeding?
+    - try: In a fight, write an out-of-character line or something that isn't a move, and watch the log
+      ask: Did any roll appear outside the fight's turns, or did anyone get an extra turn?
+  not_checked:
+    - Your Qwen 27B keeping to the wound sizes
+- id: fight-frame
+  date: 2026-10-19
+  commit: fight-frame
+  title: Characters stop narrating turns the engine hasn't rolled
+  plain: In a fight, a character's reply now hears what the engine settled since anyone last spoke, in order, and whose turn is next, which hasn't happened yet. It voices those results and stops there, so nobody attacks or gets hurt in prose (the hobgoblins taking free turns on Scarlett's line). When the fight ends, the reply tells the aftermath with no new blows.
+  where: fight
+  tests:
+    - try: In DM mode, start a fight where a monster wins initiative, and read the cast's first reply
+      ask: Did the reply stop before the monster's turn, without the monster attacking or anyone getting hurt?
+    - try: Play the monster's turn, then read the cast's reply after the roll card
+      ask: Did the reply describe exactly what the roll card says (hit or miss, and the hurt), and nothing after it?
+    - try: Finish the fight
+      ask: Did the closing reply tell the aftermath without new blows?
+  not_checked:
+    - Your Qwen 27B following the frame (only the stand-in model was tried)
+- id: compaction-meter
+  date: 2026-10-19
+  commit: compaction-meter
+  title: The meter says whether summaries are working, and thinking models answer background work
+  plain: Once a story is longer than your prompt budget the meter sits near full; that is how it is meant to look, because the oldest lines move out of view. After the numbers it now says how many earlier lines are summarized, "summarizing…" while that runs, or "summary failed" in red, and hovering says why. When a thinking model spends its whole budget thinking on background work (the Recorder, summaries, reading your turns), Kyma asks it once more with thinking off instead of giving up. Background work also runs side by side and no longer skips a turn when the model is slow. The default prompt budget is now about 24k tokens (was 6k) and up to 60 lines in view (was 20), so characters remember much more before anything is summarized.
+  where: play
+  tests:
+    - try: Play until the dotted line appears in the log (lines have fallen out of view), then a few turns more, and hover the meter
+      ask: Does the meter say "N summarized" after its numbers, and does the hover text say how many lines are summarized and how many are waiting?
+    - try: Open Settings › Context with the boxes blank and hover the meter in a session
+      ask: Do the placeholders read 60 lines and 24000 tokens, and does the meter's line say 24k?
+    - try: With your thinking model on Utility, play a few turns past the dotted line
+      ask: Does the meter ever show "summary failed"? If it does, what does the hover text say?
+  not_checked:
+    - Your model server honouring enable_thinking false (the VM used a stand-in that only answers with thinking off)
+    - The meter's red "summary failed" in your Mac's WebView
+- id: guide-tests
+  date: 2026-10-19
+  commit: guide-tests
+  title: The test table and bug notes
+  plain: Kyma can walk you through what's new at a test table with Odile, check what the engine did after each of your turns, and write bug notes you approve. Report on any line files a note in one click. Open it from Test what's new beside Ask Kyma on Play, or from the Open the test table button in a chat with Kyma; both always show while Kyma runs from the repo.
+  where: table
+  tests:
+    - try: Ask me "what's new?"
+      ask: Did I answer from this list, newest first, without making anything up?
+    - try: Say something to Odile, then say something to me (target me on the strip, or start with "Kyma,")
+      expect: The line to Odile is a story line she answers; the line to Kyma is an aside, answered by Kyma, and Odile's next reply doesn't mention it.
+    - try: Select one of Odile's lines and press ⚑ Report, write a sentence, and file it
+      ask: Did the note appear as a file in your bug notes folder, with the line and what the engine did?
+  not_checked:
+    - The bug notes folder on your Mac (only the app's own folder was tried)
+- id: reasoning-r1
+  date: 2026-10-18
+  commit: a7c4a80
+  title: Every reply says which model voiced it
+  plain: Select a character's line and the row under it says "Voiced by" with the model, the setup and the seconds it took, plus "asked for" when the server answered with a different model. A saved setup is never swapped behind your back, and a pinned model the server doesn't serve is refused with an error naming both. Reasoning a model writes is split off the reply and dropped (keeping it is a setting for later).
+  where: table
+  tests:
+    - try: Select Odile's last line
+      ask: Do you see "Voiced by" with the model, the setup and the seconds under it?
+    - try: Keep playing a few turns and look for any reply that starts with planning or <think> text
+      expect: No reply in the log contains <think> tags or planning prose.
+  not_checked:
+    - The "Voiced by" line on screen (the VM's stand-in server echoes the model it was asked for)
+    - Your local models' reasoning fields
+- id: turn-beats
+  date: 2026-10-18
+  commit: 9fb4571
+  title: Your turn is read into said, done and thought
+  plain: Before anyone answers, your line is read into what you said, did and thought, in order. Markup first ("speech", *action*, {thought}, ((ooc))), and the Utility model only for writing you didn't mark. Thoughts show washed in the log, and the characters may use them as subtext but never answer them. Select your line and ◌ Read as shows the reading; tap a label to fix it.
+  where: table
+  tests:
+    - try: 'Write a fully marked turn, e.g. *I sit on the jetty.* "Cold tonight." {I hope she doesn''t ask about the letter.}'
+      expect: Beats read do, say, think from markup; no Utility call; Odile reacts to the sitting and the words but never mentions the letter.
+    - try: Write a turn the way you usually do, in plain prose with *emphasis* on a word, and include something your character only thinks
+      expect: The reading comes from the Utility model; the single *word* is not an action; the thought is labelled think.
+    - try: Select that line and open ◌ Read as
+      ask: Are the parts listed in order with the right labels, and does a fix show at once when you tap one?
+    - try: Write ((let's skip ahead to when the ferry lands))
+      expect: Odile's next reply moves the story to the landing, in character, without answering out of character.
+  not_checked:
+    - Thought rendering on your Mac's WebView
+    - The Utility reading on your local models
+- id: backstage
+  date: 2026-10-18
+  commit: d11a73f
+  title: Backstage, the room behind the stage
+  plain: Go backstage → at the foot of the Scene panel opens a room where you plan with Kyma. Facts can be set "not in play yet" with who knows them, and a character can wait on deck to come in on a cue in plain words.
+  where: backstage
+  tests:
+    - try: From the test table, open the Scene panel and Go backstage →, then ask Kyma to set up that Odile secretly knows who sank the last ferry, and to bring someone in when the ferry bell is mentioned
+      ask: Did the proposal list the fact with Who knows, and the entrance with its cue? Did Accept all set them?
+    - try: Back on stage, mention the ferry bell
+      expect: The staged character joins the cast and answers next; the secret is not stated outright.
+  not_checked:
+    - The curtain animation on your Mac
+- id: canon-stage
+  date: 2026-10-16
+  commit: d5dca7f
+  title: Canon, the Journal and the wrap on stage
+  plain: One panel on the right with Scene, Canon and Beats. Click a line to select it (no hover reveals), Write that down as canon or in your Journal, and End session shows Kyma's wrap card.
+  where: table
+  tests:
+    - try: After a few turns with Odile, open the Canon tab
+      expect: Facts from the story lines are recorded; nothing from my lines or your asides to me is recorded.
+    - try: Select words in one of Odile's lines
+      ask: Does the small bar appear above them with clue, liked, note and as canon?
+  not_checked: []
+- id: compaction
+  date: 2026-10-16
+  commit: 30495b6
+  title: The context meter and summaries
+  plain: A small meter beside the model's name shows how much of the prompt the next reply uses. In long sessions, lines that fall out of view are summarized in the background, and a dotted line shows where the characters' view begins.
+  where: table
+  tests:
+    - try: Look beside the model's name at the top of the session
+      ask: Is the meter there, and does it grow as the session gets longer?
+  not_checked:
+    - The probe-set soft line for each model (not built)
+- id: fights
+  date: 2026-10-15
+  commit: 49b66fd
+  title: Fights in the session
+  plain: ⚔ Fight turns the session into an encounter with Party and Opposition columns; you describe moves in your own words, Kyma scores how, and the engine rolls.
+  where: fight
+  tests:
+    - try: In any session, open ⚔ Fight, accept Kyma's suggested foe, roll initiative and describe a move
+      ask: Did the roll card show the die, the bonus for how and the reason, and did the log stay put?
+  not_checked:
+    - Scoring "how" on your local chat model

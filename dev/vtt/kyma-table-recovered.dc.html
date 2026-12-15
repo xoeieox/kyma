@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Kyma Table (recovered 2026-10-07)</title>
+<style>body{margin:0}</style>
+</head>
+<body>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; }
+    body { font-family: 'IBM Plex Sans', 'Helvetica Neue', sans-serif; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent); text-decoration: underline; }
+    .kyma-root {
+      --bg: #f2f0ec; --panel: #fbfaf7; --panel2: #f6f4ef; --ink: #22211e;
+      --muted: #75716a; --faint: #a8a49c; --line: #e3dfd7; --line2: #d8d3c9;
+      --accent: #4a6b7c; --accent-ink: #ffffff; --wash: #eef0ef; --scrim: rgba(34,33,30,0.45);
+      --serif: 'IBM Plex Serif', Georgia, serif; --mono: 'IBM Plex Mono', monospace;
+    }
+    .kyma-root[data-skin="nocturne"] {
+      --bg: #17181a; --panel: #1f2124; --panel2: #24262a; --ink: #e7e5e0;
+      --muted: #94918a; --faint: #605e58; --line: #2f3136; --line2: #3a3c42;
+      --accent: #8fb0bf; --accent-ink: #17181a; --wash: #22282b; --scrim: rgba(0,0,0,0.55);
+    }
+    @keyframes kyma-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    ::selection { background: var(--accent); color: var(--accent-ink); }
+    select, input, textarea, button { font-family: inherit; }
+  </style>
+</helmet>
+
+<div class="kyma-root" data-skin="{{ skin }}" style="min-height: 100vh; background: var(--bg); color: var(--ink); font-size: 14px; line-height: 1.5;">
+
+  <!-- ═══════════ CAMPAIGN PICKER ═══════════ -->
+  <sc-if value="{{ onCampaigns }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width: 680px; margin: 0 auto; padding: 96px 32px 64px 32px; display: flex; flex-direction: column; gap: 40px;">
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="display: flex; align-items: center;">
+          <div style="font-size: 13px; letter-spacing: 0.35em; font-weight: 600; color: var(--ink);">KYMA</div>
+          <button onClick="{{ onToggleSkin }}" style="margin-left: auto; border: 1px solid var(--line2); background: none; color: var(--muted); border-radius: 5px; font-size: 11px; padding: 5px 10px; cursor: pointer;" style-hover="color: var(--ink);">{{ skinLabel }}</button>
+        </div>
+        <div style="font-size: 15px; color: var(--muted);">Campaign catalog. Each campaign is bound to a game system pack; the table reshapes to the pack.</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <sc-for list="{{ campaignItems }}" as="c" hint-placeholder-count="2">
+          <div onClick="{{ c.onOpen }}" style="background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 8px; cursor: pointer;" style-hover="border-color: var(--accent);">
+            <div style="display: flex; align-items: baseline; gap: 12px;">
+              <div style="font-size: 18px; font-weight: 600;">{{ c.name }}</div>
+              <div style="font-family: var(--mono); font-size: 11px; color: var(--accent); border: 1px solid var(--line2); border-radius: 3px; padding: 1px 7px;">{{ c.packName }}</div>
+              <div style="margin-left: auto; font-size: 12px; color: var(--faint);">{{ c.session }}</div>
+            </div>
+            <div style="font-size: 13px; color: var(--muted);">{{ c.blurb }}</div>
+            <div style="font-family: var(--mono); font-size: 11px; color: var(--faint);">{{ c.packSource }}</div>
+          </div>
+        </sc-for>
+      </div>
+      <div style="display: flex; gap: 20px; font-family: var(--mono); font-size: 11px; color: var(--faint); border-top: 1px solid var(--line); padding-top: 20px;">
+        <a href="COMPANION-CONTRACT.md" style="color: var(--muted);">COMPANION-CONTRACT.md</a>
+        <a href="PACK-SCHEMA.md" style="color: var(--muted);">PACK-SCHEMA.md</a>
+        <span style="margin-left: auto;">local-first · no backend</span>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ═══════════ TABLE VIEW ═══════════ -->
+  <sc-if value="{{ onTable }}" hint-placeholder-val="{{ false }}">
+    <div style="display: grid; grid-template-rows: 52px 1fr; height: 100vh;" data-screen-label="Table">
+
+      <!-- Top bar -->
+      <div style="display: flex; align-items: center; gap: 16px; padding: 0 16px; border-bottom: 1px solid var(--line); background: var(--panel);">
+        <button onClick="{{ onBackToCampaigns }}" style="background: none; border: none; color: var(--muted); font-size: 13px; cursor: pointer; padding: 4px 4px;" style-hover="color: var(--ink);">← Campaigns</button>
+        <div style="display: flex; align-items: baseline; gap: 10px;">
+          <div style="font-weight: 600; font-size: 14px;">{{ campaignName }}</div>
+          <div style="font-size: 12px; color: var(--faint);">{{ sessionLabel }}</div>
+          <div style="font-family: var(--mono); font-size: 10px; color: var(--accent); border: 1px solid var(--line2); border-radius: 3px; padding: 1px 6px;">{{ packName }}</div>
+        </div>
+        <div style="margin-left: auto; display: flex; align-items: center; gap: 12px;">
+          <div style="display: flex; align-items: center; border: 1px solid var(--line2); border-radius: 5px; overflow: hidden;">
+            <sc-for list="{{ viewAsOptions }}" as="o" hint-placeholder-count="2">
+              <button onClick="{{ o.onPick }}" style="border: none; cursor: pointer; font-size: 11px; padding: 5px 10px; background: {{ o.bg }}; color: {{ o.fg }}; font-weight: 500;">{{ o.label }}</button>
+            </sc-for>
+          </div>
+          <div style="display: flex; align-items: center; border: 1px solid var(--line2); border-radius: 5px; overflow: hidden;">
+            <sc-for list="{{ treatmentOptions }}" as="o" hint-placeholder-count="4">
+              <button onClick="{{ o.onPick }}" title="{{ o.hint }}" style="border: none; cursor: pointer; font-size: 11px; padding: 5px 10px; background: {{ o.bg }}; color: {{ o.fg }}; font-weight: 500;">{{ o.label }}</button>
+            </sc-for>
+          </div>
+          <button onClick="{{ onToggleMap }}" style="border: 1px solid var(--line2); background: var(--panel2); color: var(--ink); border-radius: 5px; font-size: 11px; padding: 5px 12px; cursor: pointer; font-weight: 500;" style-hover="border-color: var(--accent);">Map</button>
+          <button onClick="{{ onToggleSkin }}" title="Swap skin — chrome reads from a token layer" style="border: 1px solid var(--line2); background: none; color: var(--muted); border-radius: 5px; font-size: 11px; padding: 5px 10px; cursor: pointer;" style-hover="color: var(--ink);">{{ skinLabel }}</button>
+        </div>
+      </div>
+
+      <!-- Main columns -->
+      <div style="display: grid; grid-template-columns: 252px 1fr 384px; min-height: 0;">
+
+        <!-- Sidebar: world cards + trackers -->
+        <div style="border-right: 1px solid var(--line); overflow-y: auto; padding: 16px 14px; display: flex; flex-direction: column; gap: 22px;" data-screen-label="Sidebar">
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <div style="font-size: 11px; letter-spacing: 0.12em; font-weight: 600; color: var(--faint);">WORLD</div>
+            <sc-for list="{{ worldCards }}" as="w" hint-placeholder-count="4">
+              <div onClick="{{ w.onOpen }}" style="background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; cursor: pointer; display: flex; flex-direction: column; gap: 3px; box-shadow: {{ w.glow }};" style-hover="border-color: var(--accent);">
+                <div style="display: flex; align-items: baseline; gap: 8px;">
+                  <div style="font-weight: 600; font-size: 13px;">{{ w.name }}</div>
+                  <div style="margin-left: auto; font-family: var(--mono); font-size: 10px; color: var(--faint);">{{ w.type }}</div>
+                </div>
+                <div style="font-size: 12px; color: var(--muted); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">{{ w.summary }}</div>
+                <sc-if value="{{ w.isGmTier }}" hint-placeholder-val="{{ false }}">
+                  <div style="font-family: var(--mono); font-size: 10px; color: var(--accent);">GM tier</div>
+                </sc-if>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <div style="font-size: 11px; letter-spacing: 0.12em; font-weight: 600; color: var(--faint);">{{ trackerHeading }}</div>
+            <sc-for list="{{ trackerItems }}" as="t" hint-placeholder-count="2">
+              <div style="background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; display: flex; flex-direction: column; gap: 7px;">
+                <div style="display: flex; align-items: baseline; gap: 8px;">
+                  <div style="font-size: 12px; font-weight: 500;">{{ t.label }}</div>
+                  <div style="margin-left: auto; font-family: var(--mono); font-size: 10px; color: var(--faint);">{{ t.meta }}</div>
+                </div>
+                <sc-if value="{{ t.hasOrder }}" hint-placeholder-val="{{ false }}">
+                  <div style="display: flex; flex-direction: column; gap: 2px;">
+                    <sc-for list="{{ t.orderItems }}" as="oi" hint-placeholder-count="3">
+                      <div style="font-size: 12px; color: {{ oi.fg }}; font-weight: {{ oi.weight }};">{{ oi.label }}</div>
+                    </sc-for>
+                  </div>
+                </sc-if>
+                <div style="display: flex; align-items: center; gap: 6px;">
+                  <div style="display: flex; gap: 3px; flex-wrap: wrap; flex: 1;">
+                    <sc-for list="{{ t.cells }}" as="cell" hint-placeholder-count="6">
+                      <div style="width: 13px; height: 13px; border-radius: 2px; border: 1px solid var(--line2); background: {{ cell.bg }};"></div>
+                    </sc-for>
+                  </div>
+                  <button onClick="{{ t.onAdvance }}" style="border: 1px solid var(--line2); background: none; color: var(--muted); border-radius: 4px; font-size: 11px; padding: 2px 8px; cursor: pointer;" style-hover="color: var(--ink); border-color: var(--accent);">+1</button>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <!-- Journal -->
+        <div style="display: grid; grid-template-rows: auto 1fr auto; min-height: 0; background: var(--bg);" data-screen-label="Live table">
+          <div style="display: flex; align-items: baseline; gap: 18px; padding: 14px 32px 0 32px; border-bottom: 1px solid var(--line);">
+            <sc-for list="{{ centerTabs }}" as="ct" hint-placeholder-count="2">
+              <button onClick="{{ ct.onPick }}" style="border: none; background: none; cursor: pointer; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; padding: 4px 2px 10px 2px; color: {{ ct.fg }}; box-shadow: {{ ct.line }};">{{ ct.label }}</button>
+            </sc-for>
+            <div style="margin-left: auto; font-family: var(--mono); font-size: 10px; color: var(--faint); padding-bottom: 10px;">{{ centerHint }}</div>
+          </div>
+
+          <!-- LIVE pane: what the table hears, as decaying pinnable cards -->
+          <sc-if value="{{ onLive }}" hint-placeholder-val="{{ true }}">
+            <div style="overflow-y: auto; min-height: 0; padding: 16px 32px; display: flex; flex-direction: column; gap: 16px;">
+              <div style="position: relative;">
+                <input value="{{ searchDraft }}" onChange="{{ onSearchDraft }}" placeholder="{{ searchPlaceholder }}" style="width: 100%; box-sizing: border-box; background: var(--panel); border: 1px solid var(--line2); border-radius: 6px; padding: 9px 14px; font-size: 13px; color: var(--ink); outline: none;" style-focus="border-color: var(--accent);">
+                <sc-if value="{{ hasResults }}" hint-placeholder-val="{{ false }}">
+                  <div style="position: absolute; top: 40px; left: 0; right: 0; background: var(--panel); border: 1px solid var(--line2); border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); z-index: 30; overflow: hidden;">
+                    <sc-for list="{{ searchResults }}" as="sr" hint-placeholder-count="0">
+                      <div onClick="{{ sr.onPick }}" style="display: flex; gap: 10px; align-items: baseline; padding: 8px 14px; cursor: pointer; border-bottom: 1px solid var(--line);" style-hover="background: var(--panel2);">
+                        <div style="font-family: var(--mono); font-size: 10px; color: var(--accent); width: 60px; flex-shrink: 0;">{{ sr.kind }}</div>
+                        <div style="font-size: 13px; font-weight: 500; flex-shrink: 0;">{{ sr.title }}</div>
+                        <div style="font-size: 12px; color: var(--muted); overflow: hidden; white-space: nowrap; text-overflow: ellipsis;">{{ sr.body }}</div>
+                      </div>
+                    </sc-for>
+                  </div>
+                </sc-if>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 12px; align-content: flex-start;">
+                <sc-for list="{{ liveItems }}" as="lc" hint-placeholder-count="0">
+                  <div style="width: 232px; background: var(--panel); border: 1px solid {{ lc.border }}; border-radius: 8px; padding: 12px 14px; opacity: {{ lc.opacity }}; transition: opacity 2s linear; display: flex; flex-direction: column; gap: 5px; animation: kyma-rise 0.35s ease both;">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                      <div style="font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; color: var(--accent);">{{ lc.kicker }}</div>
+                      <button onClick="{{ lc.onPin }}" title="{{ lc.pinHint }}" style="margin-left: auto; border: none; background: none; cursor: pointer; font-size: 13px; color: {{ lc.pinColor }}; padding: 0; line-height: 1;">{{ lc.pinGlyph }}</button>
+                    </div>
+                    <div onClick="{{ lc.onOpen }}" style="font-size: 14px; font-weight: 600; cursor: pointer;" style-hover="color: var(--accent);">{{ lc.title }}</div>
+                    <div style="font-size: 12px; color: var(--muted); line-height: 1.5; text-wrap: pretty;">{{ lc.body }}</div>
+                  </div>
+                </sc-for>
+              </div>
+              <sc-if value="{{ liveEmpty }}" hint-placeholder-val="{{ false }}">
+                <div style="max-width: 420px; margin: 48px auto 0 auto; text-align: center; display: flex; flex-direction: column; gap: 8px;">
+                  <div style="font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--muted);">The table is listening.</div>
+                  <div style="font-size: 12px; color: var(--faint); text-wrap: pretty;">Speak below, roll dice, or search. What the table hears surfaces here as cards, then fades. Pin a card to keep it in play.</div>
+                </div>
+              </sc-if>
+            </div>
+          </sc-if>
+
+          <!-- JOURNAL pane -->
+          <sc-if value="{{ onJournalTab }}" hint-placeholder-val="{{ false }}">
+          <div ref="{{ journalRef }}" onScroll="{{ onJournalScroll }}" style="overflow-y: auto; min-height: 0; padding: 20px 32px 16px 32px; display: flex; flex-direction: column; gap: 4px;">
+            <div style="font-size: 11px; letter-spacing: 0.12em; font-weight: 600; color: var(--faint); padding-bottom: 12px;">{{ journalHeading }}</div>
+            <sc-for list="{{ journalView }}" as="j" hint-placeholder-count="5">
+              <div style="display: grid; grid-template-columns: {{ journalCols }}; gap: 0 20px; animation: kyma-rise 0.35s ease both;">
+                <div style="min-width: 0;">
+                  <!-- plain entry -->
+                  <sc-if value="{{ j.isEntry }}" hint-placeholder-val="{{ true }}">
+                    <div style="display: flex; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line);">
+                      <div style="font-family: var(--mono); font-size: 10px; color: var(--faint); padding-top: 3px; width: 34px; flex-shrink: 0;">{{ j.time }}</div>
+                      <div style="min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 2px;">
+                        <div style="display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap;">
+                          <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.08em; color: {{ j.tagColor }};">{{ j.tag }}</div>
+                          <div style="font-size: 13px; font-weight: 500;">{{ j.title }}</div>
+                        </div>
+                        <sc-if value="{{ j.body }}" hint-placeholder-val="{{ false }}">
+                          <div style="font-size: 13px; color: var(--muted); text-wrap: pretty;">{{ j.body }}</div>
+                        </sc-if>
+                        <sc-if value="{{ j.detail }}" hint-placeholder-val="{{ false }}">
+                          <div style="font-family: var(--mono); font-size: 11px; color: var(--faint);">{{ j.detail }}</div>
+                        </sc-if>
+                      </div>
+                    </div>
+                  </sc-if>
+                  <!-- beat card treatment -->
+                  <sc-if value="{{ j.isBeat }}" hint-placeholder-val="{{ false }}">
+                    <div style="margin: 14px 0; background: var(--wash); border: 1px solid var(--line2); border-radius: 8px; padding: {{ j.beatPad }}; display: flex; flex-direction: column; gap: 6px;">
+                      <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; color: var(--accent);">{{ j.beatKicker }}</div>
+                      <div style="font-family: var(--serif); font-size: {{ j.beatSize }}; line-height: 1.45; text-wrap: pretty;">{{ j.text }}</div>
+                      <sc-if value="{{ j.refName }}" hint-placeholder-val="{{ false }}">
+                        <div onClick="{{ j.onRef }}" style="font-size: 12px; color: var(--accent); cursor: pointer; align-self: flex-start;" style-hover="text-decoration: underline;">→ {{ j.refName }}</div>
+                      </sc-if>
+                    </div>
+                  </sc-if>
+                  <!-- whisper treatment -->
+                  <sc-if value="{{ j.isWhisper }}" hint-placeholder-val="{{ false }}">
+                    <div style="display: flex; gap: 12px; padding: 7px 0 7px 46px; align-items: baseline;">
+                      <div style="color: var(--accent); font-size: 11px; flex-shrink: 0;">◆</div>
+                      <div style="font-family: var(--serif); font-style: italic; font-size: 13px; color: var(--muted); text-wrap: pretty;">{{ j.text }}<sc-if value="{{ j.refName }}" hint-placeholder-val="{{ false }}"><span onClick="{{ j.onRef }}" style="font-style: normal; color: var(--accent); cursor: pointer; margin-left: 8px; font-family: var(--mono); font-size: 11px;">{{ j.refName }} ↗</span></sc-if></div>
+                    </div>
+                  </sc-if>
+                </div>
+                <!-- marginalia gutter -->
+                <sc-if value="{{ marginOn }}" hint-placeholder-val="{{ false }}">
+                  <div style="padding: 8px 0;">
+                    <sc-for list="{{ j.marginItems }}" as="m" hint-placeholder-count="0">
+                      <div style="border-left: none; border-top: 2px solid var(--accent); padding: 6px 0 10px 0; margin-bottom: 6px;">
+                        <div style="font-family: var(--serif); font-style: italic; font-size: 12px; line-height: 1.5; color: var(--muted); text-wrap: pretty;">{{ m.text }}</div>
+                        <sc-if value="{{ m.refName }}" hint-placeholder-val="{{ false }}">
+                          <div onClick="{{ m.onRef }}" style="font-family: var(--mono); font-size: 10px; color: var(--accent); cursor: pointer; margin-top: 4px;">{{ m.refName }} ↗</div>
+                        </sc-if>
+                      </div>
+                    </sc-for>
+                  </div>
+                </sc-if>
+              </div>
+            </sc-for>
+          </div>
+          </sc-if>
+          <div style="display: flex; gap: 10px; padding: 14px 32px 18px 32px; border-top: 1px solid var(--line);">
+            <input value="{{ composerDraft }}" onChange="{{ onComposerDraft }}" onKeyDown="{{ onComposerKey }}" placeholder="{{ composerPlaceholder }}" style="flex: 1; background: var(--panel); border: 1px solid var(--line2); border-radius: 6px; padding: 9px 14px; font-size: 13px; color: var(--ink); outline: none;" style-focus="border-color: var(--accent);">
+            <button onClick="{{ onComposerSubmit }}" style="border: none; background: var(--accent); color: var(--accent-ink); border-radius: 6px; font-size: 13px; font-weight: 500; padding: 0 18px; cursor: pointer;">{{ composerButton }}</button>
+          </div>
+        </div>
+
+        <!-- Right rail: character sheet + roller -->
+        <div style="border-left: 1px solid var(--line); overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; background: var(--panel2);" data-screen-label="Character + Roller">
+          <div style="background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px;">
+            <div style="display: flex; align-items: baseline; gap: 10px; padding-bottom: 12px;">
+              <div style="font-size: 11px; letter-spacing: 0.12em; font-weight: 600; color: var(--faint);">{{ characterHeading }}</div>
+              <div style="margin-left: auto; font-size: 15px; font-weight: 600;">{{ characterName }}</div>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 14px;">
+              <sc-for list="{{ sheetSections }}" as="sec" hint-placeholder-count="3">
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                  <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; color: var(--faint);">{{ sec.label }}</div>
+                  <sc-if value="{{ sec.hasStats }}" hint-placeholder-val="{{ true }}">
+                    <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                      <sc-for list="{{ sec.stats }}" as="st" hint-placeholder-count="5">
+                        <div style="border: 1px solid var(--line2); border-radius: 6px; padding: 6px 0; width: 56px; text-align: center; background: var(--panel2);">
+                          <div style="font-size: 16px; font-weight: 600;">{{ st.value }}</div>
+                          <div style="font-size: 10px; color: var(--muted);">{{ st.label }}</div>
+                        </div>
+                      </sc-for>
+                    </div>
+                  </sc-if>
+                  <sc-for list="{{ sec.tracks }}" as="tr" hint-placeholder-count="0">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                      <div style="font-size: 12px; width: 76px; color: var(--muted);">{{ tr.label }}</div>
+                      <div style="display: flex; gap: 2px; flex: 1; flex-wrap: wrap;">
+                        <sc-for list="{{ tr.cells }}" as="cell" hint-placeholder-count="5">
+                          <div style="width: 12px; height: 12px; border-radius: 2px; border: 1px solid var(--line2); background: {{ cell.bg }};"></div>
+                        </sc-for>
+                      </div>
+                      <div style="font-family: var(--mono); font-size: 11px; color: var(--faint); width: 24px; text-align: right;">{{ tr.value }}</div>
+                      <div style="display: flex; gap: 4px;">
+                        <button onClick="{{ tr.onDec }}" style="width: 22px; height: 22px; border: 1px solid var(--line2); background: none; color: var(--muted); border-radius: 4px; cursor: pointer; font-size: 12px; line-height: 1;">−</button>
+                        <button onClick="{{ tr.onInc }}" style="width: 22px; height: 22px; border: 1px solid var(--line2); background: none; color: var(--muted); border-radius: 4px; cursor: pointer; font-size: 12px; line-height: 1;">+</button>
+                      </div>
+                    </div>
+                  </sc-for>
+                  <sc-for list="{{ sec.listItems }}" as="li" hint-placeholder-count="0">
+                    <div style="font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line); padding: 4px 0;">{{ li.text }}</div>
+                  </sc-for>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+
+          <div style="background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 12px;">
+            <div style="display: flex; align-items: baseline;">
+              <div style="font-size: 11px; letter-spacing: 0.12em; font-weight: 600; color: var(--faint);">DICE</div>
+              <div style="margin-left: auto; font-family: var(--mono); font-size: 10px; color: var(--faint);">{{ diceLabel }}</div>
+            </div>
+            <div style="display: flex; gap: 8px;">
+              <select value="{{ moveId }}" onChange="{{ onMoveChange }}" style="flex: 1; background: var(--panel2); border: 1px solid var(--line2); border-radius: 6px; padding: 7px 8px; font-size: 12px; color: var(--ink); min-width: 0;">
+                <sc-for list="{{ moveOptions }}" as="m" hint-placeholder-count="3">
+                  <option value="{{ m.id }}">{{ m.name }}</option>
+                </sc-for>
+              </select>
+              <select value="{{ statId }}" onChange="{{ onStatChange }}" style="width: 88px; background: var(--panel2); border: 1px solid var(--line2); border-radius: 6px; padding: 7px 8px; font-size: 12px; color: var(--ink);">
+                <sc-for list="{{ statOptions }}" as="s" hint-placeholder-count="3">
+                  <option value="{{ s.id }}">{{ s.label }}</option>
+                </sc-for>
+              </select>
+            </div>
+            <div style="font-size: 11px; color: var(--faint); text-wrap: pretty;">{{ moveSummary }}</div>
+            <button onClick="{{ onRollMove }}" style="border: none; background: var(--accent); color: var(--accent-ink); border-radius: 6px; font-size: 13px; font-weight: 500; padding: 9px 0; cursor: pointer;">{{ rollLabel }}</button>
+            <div style="border-top: 1px solid var(--line); padding-top: 12px; display: flex; gap: 8px;">
+              <select value="{{ oracleId }}" onChange="{{ onOracleChange }}" style="flex: 1; background: var(--panel2); border: 1px solid var(--line2); border-radius: 6px; padding: 7px 8px; font-size: 12px; color: var(--ink); min-width: 0;">
+                <sc-for list="{{ oracleOptions }}" as="o" hint-placeholder-count="3">
+                  <option value="{{ o.id }}">{{ o.name }}</option>
+                </sc-for>
+              </select>
+              <button onClick="{{ onRollOracle }}" style="border: 1px solid var(--accent); background: none; color: var(--accent); border-radius: 6px; font-size: 12px; font-weight: 500; padding: 0 14px; cursor: pointer;" style-hover="background: var(--wash);">{{ oracleButton }}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Live stream feed (treatment: stream) ── -->
+    <sc-if value="{{ streamOn }}" hint-placeholder-val="{{ false }}">
+      <div style="position: fixed; top: 64px; right: 396px; width: {{ streamWidth }}; opacity: {{ streamOpacity }}; display: flex; flex-direction: column; gap: 8px; z-index: 40; transition: all 0.3s ease; pointer-events: auto;" data-screen-label="Live stream">
+        <div style="display: flex; align-items: center; gap: 6px;">
+          <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; color: var(--accent);">● LIVE</div>
+          <div style="margin-left: auto; display: flex; gap: 4px;">
+            <sc-for list="{{ streamModes }}" as="sm" hint-placeholder-count="3">
+              <button onClick="{{ sm.onPick }}" style="border: 1px solid var(--line2); background: {{ sm.bg }}; color: {{ sm.fg }}; border-radius: 4px; font-size: 10px; padding: 2px 8px; cursor: pointer;">{{ sm.label }}</button>
+            </sc-for>
+          </div>
+        </div>
+        <sc-for list="{{ streamItems }}" as="si" hint-placeholder-count="0">
+          <div style="background: var(--panel); border: 1px solid var(--line); border-radius: 7px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; animation: kyma-rise 0.35s ease both; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
+            <div style="font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; color: var(--accent);">{{ si.kicker }}</div>
+            <div style="font-size: 12px; line-height: 1.5; color: var(--ink); text-wrap: pretty;">{{ si.text }}</div>
+            <sc-if value="{{ si.refName }}" hint-placeholder-val="{{ false }}">
+              <div onClick="{{ si.onRef }}" style="font-family: var(--mono); font-size: 10px; color: var(--accent); cursor: pointer;">{{ si.refName }} ↗</div>
+            </sc-if>
+          </div>
+        </sc-for>
+        <sc-if value="{{ streamEmpty }}" hint-placeholder-val="{{ false }}">
+          <div style="font-size: 11px; color: var(--faint); font-style: italic; padding: 4px 2px;">Context streams in as the table changes.</div>
+        </sc-if>
+      </div>
+    </sc-if>
+
+    <!-- ── Map overlay ── -->
+    <sc-if value="{{ mapOpen }}" hint-placeholder-val="{{ false }}">
+      <div onClick="{{ onCloseMap }}" style="position: fixed; inset: 0; background: var(--scrim); z-index: 60; display: flex; align-items: center; justify-content: center;">
+        <div onClick="{{ stopClick }}" style="background: var(--panel); border: 1px solid var(--line2); border-radius: 10px; padding: 20px 24px 24px 24px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.25);" data-screen-label="Map">
+          <div style="display: flex; align-items: baseline; gap: 12px;">
+            <div style="font-size: 14px; font-weight: 600;">{{ mapLabel }}</div>
+            <div style="font-family: var(--mono); font-size: 10px; color: var(--faint);">click a hex to move the party — the table will notice</div>
+            <button onClick="{{ onCloseMap }}" style="margin-left: auto; border: none; background: none; color: var(--muted); font-size: 16px; cursor: pointer; padding: 0 2px;" style-hover="color: var(--ink);">✕</button>
+          </div>
+          <div style="display: flex; align-items: center; gap: 4px;">
+            <sc-for list="{{ mapModes }}" as="mm" hint-placeholder-count="2">
+              <button onClick="{{ mm.onPick }}" style="border: 1px solid var(--line2); background: {{ mm.bg }}; color: {{ mm.fg }}; border-radius: 4px; font-size: 11px; padding: 3px 10px; cursor: pointer;">{{ mm.label }}</button>
+            </sc-for>
+          </div>
+          <sc-if value="{{ mapHexOn }}" hint-placeholder-val="{{ true }}">{{ mapSvg }}</sc-if>
+          <sc-if value="{{ mapImageOn }}" hint-placeholder-val="{{ false }}">
+            <div style="position: relative; width: 880px; height: 460px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line);">
+              <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="{{ mapSlotId }}" shape="rect" placeholder="drop your map image here" style="position: absolute; inset: 0; width: 100%; height: 100%;" hint-size="880px,460px"></x-import>
+              <sc-for list="{{ imagePins }}" as="pin" hint-placeholder-count="3">
+                <div onClick="{{ pin.onPick }}" style="position: absolute; left: {{ pin.x }}; top: {{ pin.y }}; transform: translate(-50%, -100%); cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px;">
+                  <div style="background: var(--panel); border: 1px solid var(--line2); border-radius: 4px; padding: 2px 8px; font-size: 11px; font-weight: 500; color: var(--ink); box-shadow: 0 2px 8px rgba(0,0,0,0.18); white-space: nowrap;">{{ pin.label }}</div>
+                  <div style="width: 12px; height: 12px; border-radius: 50%; background: {{ pin.dot }}; border: 2px solid #ffffff; box-shadow: 0 1px 4px rgba(0,0,0,0.3);"></div>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+          <div style="font-family: var(--mono); font-size: 10px; color: var(--faint);">{{ mapFootnote }}</div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- ── Card detail overlay ── -->
+    <sc-if value="{{ cardOpen }}" hint-placeholder-val="{{ false }}">
+      <div onClick="{{ onCloseCard }}" style="position: fixed; inset: 0; background: var(--scrim); z-index: 70; display: flex; align-items: center; justify-content: center;">
+        <div onClick="{{ stopClick }}" style="background: var(--panel); border: 1px solid var(--line2); border-radius: 10px; padding: 24px 28px; width: 480px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 24px 60px rgba(0,0,0,0.25);" data-screen-label="World card">
+          <div style="display: flex; align-items: baseline; gap: 10px;">
+            <div style="font-size: 18px; font-weight: 600;">{{ cardName }}</div>
+            <div style="font-family: var(--mono); font-size: 10px; color: var(--faint);">{{ cardType }}</div>
+            <div style="margin-left: auto; font-family: var(--mono); font-size: 10px; color: var(--accent);">{{ cardTier }}</div>
+          </div>
+          <div style="font-size: 13px; color: var(--ink); line-height: 1.6; text-wrap: pretty;">{{ cardSummary }}</div>
+          <sc-if value="{{ cardGmNote }}" hint-placeholder-val="{{ false }}">
+            <div style="border-top: 1px dashed var(--line2); padding-top: 10px;">
+              <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; color: var(--faint); padding-bottom: 4px;">GM ONLY</div>
+              <div style="font-size: 13px; color: var(--muted); line-height: 1.6;">{{ cardGmNote }}</div>
+            </div>
+          </sc-if>
+          <button onClick="{{ onCloseCard }}" style="align-self: flex-end; border: 1px solid var(--line2); background: none; color: var(--muted); border-radius: 5px; font-size: 12px; padding: 5px 14px; cursor: pointer;">Close</button>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- ── Seam inspector (prop-gated) ── -->
+    <sc-if value="{{ seamOn }}" hint-placeholder-val="{{ false }}">
+      <div style="position: fixed; left: 12px; bottom: 12px; width: 420px; background: var(--panel); border: 1px solid var(--line2); border-radius: 8px; padding: 10px 12px; z-index: 80; box-shadow: 0 8px 30px rgba(0,0,0,0.15);">
+        <div style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; color: var(--accent); padding-bottom: 6px;">SEAM — TableEvent → CompanionSurface</div>
+        <sc-for list="{{ seamLines }}" as="ln" hint-placeholder-count="0">
+          <div style="font-family: var(--mono); font-size: 10px; color: {{ ln.fg }}; padding: 1px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">{{ ln.text }}</div>
+        </sc-for>
+      </div>
+    </sc-if>
+  </sc-if>
+</div>
+<script type="module">
+const __PROPS__={
+  "seamInspector": { "editor": "boolean", "default": false, "tsType": "boolean", "section": "Companion seam" },
+  "companionDelay": { "editor": "range", "default": 700, "min": 0, "max": 3000, "step": 100, "unit": "ms", "tsType": "number", "section": "Companion seam" }
+};
+class Component extends DCLogic {
+  state = {
+    ready: false,
+    screen: 'campaigns',
+    campaignId: null,
+    skin: 'kyma',
+    treatment: 'whispers',
+    viewAs: 'player',
+    mapOpen: false,
+    cardOpenId: null,
+    streamMode: 'normal',
+    centerTab: 'live',
+    searchDraft: '',
+    liveItems: [],
+    stick: true,
+    mapMode: 'hex',
+    noteDraft: '',
+    moveId: null,
+    statId: null,
+    oracleId: null,
+    sheetValues: {},
+    trackers: [],
+    journal: [],
+    surfaces: [],
+    partyAt: null,
+    highlights: {},
+    eventLog: [],
+  };
+
+  componentDidMount() {
+    this.journalEl = null;
+    Promise.all([import('./packs.js'), import('./companion.js')]).then(([p, c]) => {
+      this.packs = p.packs;
+      this.campaigns = p.campaigns;
+      this.createCompanion = c.createCompanion;
+      let saved = null;
+      try { saved = JSON.parse(localStorage.getItem('kyma.v1')); } catch (e) {}
+      const next = { ready: true };
+      if (saved && saved.skin) next.skin = saved.skin;
+      if (saved && saved.treatment) next.treatment = saved.treatment;
+      this.saved = saved || {};
+      this.setState(next);
+    });
+    this.tick = setInterval(() => {
+      const now = Date.now();
+      const items = this.state.liveItems;
+      if (items.length) {
+        const kept = items.filter((it) => it.pinned || now - it.ts < 180000);
+        this.setState({ liveItems: kept.length === items.length ? items.slice() : kept });
+      }
+    }, 5000);
+  }
+
+  componentWillUnmount() { clearInterval(this.tick); }
+
+  componentDidUpdate(pp, ps) {
+    if (this.journalEl && ps.journal !== this.state.journal && this.state.stick) {
+      this.journalEl.scrollTop = this.journalEl.scrollHeight;
+    }
+  }
+
+  persist() {
+    const s = this.state;
+    const per = (this.saved && this.saved.perCampaign) || {};
+    if (s.campaignId) {
+      per[s.campaignId] = {
+        sheetValues: s.sheetValues, trackers: s.trackers, journal: s.journal,
+        surfaces: s.surfaces, partyAt: s.partyAt, liveItems: s.liveItems,
+      };
+    }
+    this.saved = { skin: s.skin, treatment: s.treatment, perCampaign: per };
+    try { localStorage.setItem('kyma.v1', JSON.stringify(this.saved)); } catch (e) {}
+  }
+
+  set(patch) { this.setState(patch, () => this.persist()); }
+
+  // ── Campaign / pack ──────────────────────────────────────────────
+  campaign() { return this.campaigns && this.campaigns.find((c) => c.id === this.state.campaignId); }
+  pack() { const c = this.campaign(); return c && this.packs[c.packId]; }
+
+  openCampaign(c) {
+    const pack = this.packs[c.packId];
+    const saved = (this.saved.perCampaign || {})[c.id];
+    const stats = pack.sheet.sections.flatMap((s) => s.fields).filter((f) => f.type === 'stat');
+    this.companion = this.createCompanion({
+      pack,
+      cards: c.cards.filter((x) => x.tier !== 'gm'),
+    });
+    this.set({
+      screen: 'table', campaignId: c.id,
+      moveId: pack.moves[0].id, statId: stats[0] && stats[0].id, oracleId: pack.oracles[0].id,
+      sheetValues: saved ? saved.sheetValues : Object.assign({}, c.character.values),
+      trackers: saved ? saved.trackers : pack.trackers.map((t) => Object.assign({}, t)),
+      journal: saved ? saved.journal : this.seedJournal(c, pack),
+      surfaces: saved ? saved.surfaces : [],
+      partyAt: saved ? saved.partyAt : c.map.partyAt,
+      liveItems: (saved && saved.liveItems) || [],
+      highlights: {}, cardOpenId: null, mapOpen: false,
+    });
+  }
+
+  seedJournal(c, pack) {
+    const t = Date.now() - 3600000;
+    return [
+      { id: 'seed1', ts: t, kind: 'note', eventId: null, title: c.session + ' begins.', body: c.blurb },
+      { id: 'seed2', ts: t + 60000, kind: 'note', eventId: null, title: 'Recap', body: 'Previously: ' + (c.cards[0] ? 'events centered on ' + c.cards[0].name + '. ' + c.cards[0].summary : '') },
+    ];
+  }
+
+  // ── Event bus (single publish point; companion behind the seam) ──
+  emit(type, payload, entry) {
+    const s = this.state;
+    const ev = {
+      id: 'ev-' + Date.now().toString(36) + Math.floor(Math.random() * 999),
+      ts: Date.now(), campaignId: s.campaignId, packId: this.pack().id,
+      actor: this.campaign().character.name, type, payload,
+    };
+    const patch = { eventLog: s.eventLog.concat([{ dir: 'in', text: ev.type + '  ' + JSON.stringify(payload).slice(0, 90) }]).slice(-7) };
+    if (entry) {
+      entry.id = ev.id + '-j'; entry.ts = ev.ts; entry.eventId = ev.id;
+      patch.journal = s.journal.concat([entry]);
+    }
+    this.set(patch);
+    const surfaces = this.companion ? this.companion.handle(ev) : [];
+    if (surfaces.length) {
+      const delay = this.props.companionDelay ?? 700;
+      setTimeout(() => {
+        const hl = Object.assign({}, this.state.highlights);
+        surfaces.forEach((sf) => sf.refs.forEach((r) => { hl[r] = Date.now(); }));
+        this.set({
+          surfaces: this.state.surfaces.concat(surfaces).slice(-40),
+          highlights: hl,
+          liveItems: this.mergeLive(surfaces),
+          eventLog: this.state.eventLog.concat(surfaces.map((sf) => ({ dir: 'out', text: sf.mode + '/' + sf.weight + '  ' + sf.text.slice(0, 80) }))).slice(-7),
+        });
+        setTimeout(() => {
+          const hl2 = Object.assign({}, this.state.highlights);
+          surfaces.forEach((sf) => sf.refs.forEach((r) => { if (hl2[r] === hl[r]) delete hl2[r]; }));
+          this.setState({ highlights: hl2 });
+        }, 6000);
+      }, delay);
+    }
+  }
+
+  // ── Live context field ───────────────────────────────────────────
+  mergeLive(surfaces) {
+    const camp = this.campaign();
+    let items = this.state.liveItems.slice();
+    const upsert = (key, make) => {
+      const i = items.findIndex((x) => x.key === key);
+      if (i >= 0) items[i] = Object.assign({}, items[i], { ts: Date.now() });
+      else items.unshift(Object.assign({ key, ts: Date.now(), pinned: false }, make()));
+    };
+    surfaces.forEach((sf) => {
+      sf.refs.forEach((r) => {
+        const card = camp.cards.find((c) => c.id === r);
+        if (card) upsert('card-' + r, () => ({ kind: 'card', cardId: r, title: card.name, body: card.summary, via: sf.mode.toUpperCase() }));
+      });
+      if (sf.topic) upsert('topic-' + sf.topic.title, () => ({ kind: 'topic', title: sf.topic.title, body: sf.topic.body, via: 'RULE' }));
+    });
+    const unpinned = items.filter((x) => !x.pinned);
+    if (unpinned.length > 8) {
+      const drop = unpinned.slice(8).map((x) => x.key);
+      items = items.filter((x) => x.pinned || !drop.includes(x.key));
+    }
+    return items;
+  }
+
+  speak() {
+    const text = this.state.noteDraft.trim();
+    if (!text) return;
+    this.setState({ noteDraft: '' });
+    this.emit('action.declared', { text }, { kind: 'note', tag: 'TABLE', title: '\u201C' + text + '\u201D', detail: null });
+  }
+
+  // ── Rolls ─────────────────────────────────────────────────────────
+  rollMove() {
+    const pack = this.pack(); const s = this.state;
+    const move = pack.moves.find((m) => m.id === s.moveId) || pack.moves[0];
+    const statVal = s.sheetValues[s.statId] || 0;
+    const statLabel = (pack.sheet.sections.flatMap((x) => x.fields).find((f) => f.id === s.statId) || {}).label || s.statId;
+    const d = (n) => 1 + Math.floor(Math.random() * n);
+    if (pack.dice.kind === 'ironsworn') {
+      const a = d(6), c1 = d(10), c2 = d(10);
+      const total = a + statVal;
+      const beats = (total > c1 ? 1 : 0) + (total > c2 ? 1 : 0);
+      const band = beats === 2 ? 'strong' : beats === 1 ? 'weak' : 'miss';
+      const bandLabel = band === 'strong' ? 'strong hit' : band === 'weak' ? 'weak hit' : 'miss';
+      const detail = 'd6 ' + a + ' + ' + statLabel.toLowerCase() + ' ' + statVal + ' = ' + total + '  vs  ' + c1 + ' | ' + c2;
+      this.emit('dice.rolled', { moveId: move.id, band, total, margin: beats, detail },
+        { kind: 'roll', tag: 'MOVE', title: move.name + ' — ' + bandLabel, detail });
+    } else {
+      const r = d(20), dc = 12;
+      const total = r + statVal;
+      const band = total >= dc ? 'success' : 'failure';
+      const detail = 'd20 ' + r + ' + ' + statLabel + ' ' + statVal + ' = ' + total + '  vs  DC ' + dc;
+      this.emit('dice.rolled', { moveId: move.id, band, total, dc, margin: total - dc, detail },
+        { kind: 'roll', tag: 'CHECK', title: move.name + ' — ' + band, detail });
+    }
+  }
+
+  rollOracle() {
+    const pack = this.pack();
+    const o = pack.oracles.find((x) => x.id === this.state.oracleId) || pack.oracles[0];
+    const n = 1 + Math.floor(Math.random() * o.die);
+    const row = o.rows.find((r) => n >= r.floor && n <= r.ceiling);
+    this.emit('oracle.rolled', { oracleId: o.id, roll: n, result: row.result },
+      { kind: 'oracle', tag: 'ORACLE', title: o.name + ': ' + row.result, detail: 'd' + o.die + ' → ' + n });
+  }
+
+  // ── Sheet / trackers / notes / map ────────────────────────────────
+  bumpTrack(field, delta) {
+    const s = this.state;
+    const v = Math.max(field.min ?? 0, Math.min(field.max, (s.sheetValues[field.id] || 0) + delta));
+    if (v === s.sheetValues[field.id]) return;
+    this.set({ sheetValues: Object.assign({}, s.sheetValues, { [field.id]: v }) });
+    this.emit('sheet.changed', { fieldId: field.id, label: field.label, value: v, delta, min: field.min, max: field.max },
+      { kind: 'sheet', tag: 'SHEET', title: field.label + ' → ' + v, detail: null });
+  }
+
+  advanceTracker(t) {
+    const trackers = this.state.trackers.map((x) => x.id === t.id ? Object.assign({}, x, { value: Math.min(x.max, x.value + 1) }) : x);
+    const nv = Math.min(t.max, t.value + 1);
+    if (nv === t.value) return;
+    this.setState({ trackers });
+    this.emit('track.changed', { trackId: t.id, label: t.label, value: nv, max: t.max },
+      { kind: 'track', tag: 'TRACK', title: t.label + '  ' + nv + '/' + t.max, detail: null });
+  }
+
+  addNote() {
+    const text = this.state.noteDraft.trim();
+    if (!text) return;
+    this.setState({ noteDraft: '' });
+    this.emit('note.added', { text }, { kind: 'note', tag: 'NOTE', title: text, detail: null });
+  }
+
+  moveParty(hexId, label) {
+    if (hexId === this.state.partyAt) return;
+    this.set({ partyAt: hexId });
+    this.emit('token.moved', { tokenId: 'party', hexId, label },
+      { kind: 'move', tag: 'MAP', title: 'Party moves' + (label ? ' to ' + label : '') + '.', detail: hexId });
+  }
+
+  // ── Map SVG (procedural geometry — built here so it stays generic) ──
+  buildMap() {
+    const c = this.campaign(); const s = this.state;
+    const R = 44, W = Math.sqrt(3) * R;
+    const cols = 7, rows = 4;
+    const labels = {};
+    const locs = c.cards.filter((x) => x.type === 'Location' && (s.viewAs === 'gm' || x.tier !== 'gm'));
+    const slots = ['h-1-1', 'h-3-0', 'h-5-2', 'h-2-3', 'h-4-1'];
+    locs.forEach((l, i) => { if (slots[i]) labels[slots[i]] = l; });
+    const fills = ['#e7e3da', '#ded9cd', '#e2dfd6'];
+    const fillsN = ['#26282c', '#2b2e33', '#232529'];
+    const dark = s.skin === 'nocturne';
+    const els = [];
+    let party = null;
+    const hlCards = Object.keys(s.highlights);
+    for (let r = 0; r < rows; r++) {
+      for (let q = 0; q < cols; q++) {
+        const id = 'h-' + q + '-' + r;
+        const cx = 40 + q * W + (r % 2 ? W / 2 : 0);
+        const cy = 50 + r * R * 1.5;
+        const pts = [];
+        for (let i = 0; i < 6; i++) {
+          const a = Math.PI / 180 * (60 * i + 30);
+          pts.push((cx + R * 0.94 * Math.cos(a)).toFixed(1) + ',' + (cy + R * 0.94 * Math.sin(a)).toFixed(1));
+        }
+        const lab = labels[id];
+        const isHl = lab && hlCards.includes(lab.id);
+        const base = (dark ? fillsN : fills)[(q * 7 + r * 3) % 3];
+        els.push(React.createElement('polygon', {
+          key: id, points: pts.join(' '),
+          fill: lab ? (dark ? '#2f3438' : '#ddd8c9') : base,
+          stroke: isHl ? 'var(--accent)' : (dark ? '#3a3d43' : '#cfc9bd'),
+          strokeWidth: isHl ? 2.5 : 1,
+          style: { cursor: 'pointer' },
+          onClick: () => this.moveParty(id, lab && lab.name),
+        }));
+        if (lab) {
+          els.push(React.createElement('text', {
+            key: id + '-t', x: cx, y: cy + (id === s.partyAt ? 24 : 4), textAnchor: 'middle',
+            style: { font: '500 11px IBM Plex Sans, sans-serif', fill: dark ? '#b9b6af' : '#5d594f', pointerEvents: 'none' },
+          }, lab.name));
+        }
+        if (id === s.partyAt) party = { cx, cy };
+      }
+    }
+    if (party) {
+      els.push(React.createElement('circle', { key: 'pt-ring', cx: party.cx, cy: party.cy, r: 15, fill: 'none', stroke: 'var(--accent)', strokeWidth: 1.5, opacity: 0.5 }));
+      els.push(React.createElement('circle', { key: 'pt', cx: party.cx, cy: party.cy, r: 9, fill: 'var(--accent)', stroke: dark ? '#17181a' : '#ffffff', strokeWidth: 2, style: { pointerEvents: 'none' } }));
+    }
+    const w = 40 + cols * W + W / 2, h = 60 + rows * R * 1.5;
+    return React.createElement('svg', { width: Math.min(880, w), height: h, viewBox: '0 0 ' + w + ' ' + h, style: { display: 'block', borderRadius: 8, background: dark ? '#1b1d20' : '#efece5', border: '1px solid var(--line)' } }, els);
+  }
+
+  // ── Render values ────────────────────────────────────────────────
+  renderVals() {
+    const s = this.state;
+    const ready = s.ready;
+    const pack = ready && s.campaignId ? this.pack() : null;
+    const camp = ready && s.campaignId ? this.campaign() : null;
+    const onTable = ready && s.screen === 'table' && !!pack;
+    const timeOf = (ts) => { const d = new Date(ts); return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); };
+    const seg = (active) => ({ bg: active ? 'var(--accent)' : 'transparent', fg: active ? 'var(--accent-ink)' : 'var(--muted)' });
+
+    const vals = {
+      skin: s.skin,
+      onCampaigns: ready && s.screen === 'campaigns',
+      onTable,
+      campaignItems: ready ? this.campaigns.map((c) => ({
+        name: c.name, session: c.session, blurb: c.blurb,
+        packName: this.packs[c.packId].name, packSource: this.packs[c.packId].source,
+        onOpen: () => this.openCampaign(c),
+      })) : [],
+      onToggleSkin: () => this.set({ skin: s.skin === 'kyma' ? 'nocturne' : 'kyma' }),
+      skinLabel: s.skin === 'kyma' ? 'Skin: Neutral' : 'Skin: Nocturne',
+      stopClick: (e) => e.stopPropagation(),
+      seamOn: onTable && (this.props.seamInspector ?? false),
+      seamLines: s.eventLog.map((l) => ({ text: (l.dir === 'in' ? '→ ' : '← ') + l.text, fg: l.dir === 'in' ? 'var(--muted)' : 'var(--accent)' })),
+    };
+    if (!onTable) return vals;
+
+    const findCard = (id) => camp.cards.find((c) => c.id === id);
+    const cardRef = (sf) => {
+      const card = sf.refs.length ? findCard(sf.refs[0]) : null;
+      return card ? { refName: card.name, onRef: () => { this.setState({ cardOpenId: card.id }); this.emit('card.viewed', { cardId: card.id }); } } : { refName: null, onRef: null };
+    };
+
+    // journal + surfaces per treatment
+    const t = s.treatment;
+    const entries = s.journal.map((j) => ({
+      key: j.id, isEntry: true, isBeat: false, isWhisper: false,
+      time: timeOf(j.ts), tag: j.tag || 'NOTE',
+      tagColor: j.kind === 'roll' || j.kind === 'oracle' ? 'var(--accent)' : 'var(--faint)',
+      title: j.title, body: j.body || null, detail: j.detail || null,
+      ts: j.ts, eventId: j.eventId, marginItems: [],
+    }));
+    const surfaceItems = s.surfaces.map((sf) => {
+      const ref = cardRef(sf);
+      return {
+        key: sf.id, ts: sf.ts, isEntry: false,
+        isBeat: t === 'beats', isWhisper: t === 'whispers',
+        text: sf.text, mode: sf.mode, weight: sf.weight,
+        beatKicker: sf.mode === 'beat' ? 'THE WORLD ANSWERS' : sf.mode === 'link' ? 'CROSS-REFERENCE' : sf.mode === 'ripple' ? 'THE TABLE SHIFTS' : 'NOTED',
+        beatPad: sf.weight === 'pivotal' ? '20px 24px' : '14px 18px',
+        beatSize: sf.weight === 'pivotal' ? '17px' : '14px',
+        refName: ref.refName, onRef: ref.onRef, marginItems: [],
+        inResponseTo: sf.inResponseTo,
+      };
+    });
+    let journalView;
+    if (t === 'margins') {
+      const byEvent = {};
+      surfaceItems.forEach((si) => { (byEvent[si.inResponseTo] = byEvent[si.inResponseTo] || []).push(si); });
+      journalView = entries.map((e) => Object.assign({}, e, { marginItems: e.eventId ? (byEvent[e.eventId] || []) : [] }));
+    } else if (t === 'stream') {
+      journalView = entries;
+    } else {
+      journalView = entries.concat(surfaceItems).sort((a, b) => a.ts - b.ts);
+    }
+
+    // character sheet from schema
+    const sheetSections = pack.sheet.sections.map((sec) => {
+      const stats = sec.fields.filter((f) => f.type === 'stat').map((f) => ({ label: f.label, value: s.sheetValues[f.id] ?? 0 }));
+      const tracks = sec.fields.filter((f) => f.type === 'track').map((f) => {
+        const v = s.sheetValues[f.id] ?? 0;
+        const cells = [];
+        const lo = f.min ?? 0;
+        for (let i = lo; i < f.max; i++) cells.push({ bg: i < v ? 'var(--accent)' : 'transparent' });
+        return { label: f.label, value: v, cells, onInc: () => this.bumpTrack(f, 1), onDec: () => this.bumpTrack(f, -1) };
+      });
+      const listItems = sec.fields.some((f) => f.type === 'list') ? camp.character.assets.map((a) => ({ text: a })) : [];
+      return { label: sec.label.toUpperCase(), hasStats: stats.length > 0, stats, tracks, listItems };
+    });
+
+    const statFields = pack.sheet.sections.flatMap((x) => x.fields).filter((f) => f.type === 'stat');
+    const move = pack.moves.find((m) => m.id === s.moveId) || pack.moves[0];
+    const cardOpen = s.cardOpenId ? findCard(s.cardOpenId) : null;
+    const oracle = pack.oracles.find((o) => o.id === s.oracleId) || pack.oracles[0];
+    const streamOn = t === 'stream';
+
+    // live-context search + card field
+    const q = s.searchDraft.trim().toLowerCase();
+    let searchResults = [];
+    if (q.length >= 2) {
+      const pool = [];
+      camp.cards.filter((c) => s.viewAs === 'gm' || c.tier !== 'gm').forEach((c) => pool.push({ kind: c.type.toUpperCase(), title: c.name, body: c.summary, key: 'card-' + c.id, item: { kind: 'card', cardId: c.id, title: c.name, body: c.summary, via: 'SEARCH' } }));
+      pack.moves.forEach((m) => pool.push({ kind: 'MOVE', title: m.name, body: m.summary, key: 'topic-' + m.name, item: { kind: 'topic', title: m.name, body: m.summary, via: 'SEARCH' } }));
+      camp.character.assets.forEach((a) => { const nm = a.split(' \u2014 ')[0]; pool.push({ kind: 'ASSET', title: nm, body: a, key: 'topic-' + nm, item: { kind: 'topic', title: nm, body: a, via: 'SEARCH' } }); });
+      searchResults = pool.filter((p) => (p.title + ' ' + p.body).toLowerCase().includes(q)).slice(0, 5).map((p) => ({
+        kind: p.kind, title: p.title, body: p.body,
+        onPick: () => {
+          const items = this.state.liveItems.filter((x) => x.key !== p.key);
+          items.unshift(Object.assign({ key: p.key, ts: Date.now(), pinned: true }, p.item));
+          this.set({ liveItems: items, searchDraft: '' });
+        },
+      }));
+    }
+    const now = Date.now();
+    const liveItems = s.liveItems.map((it) => ({
+      key: it.key, kicker: it.via || 'NOTED', title: it.title, body: it.body,
+      opacity: it.pinned ? 1 : Math.max(0.25, 1 - (now - it.ts) / 180000),
+      border: it.pinned ? 'var(--accent)' : 'var(--line)',
+      pinGlyph: it.pinned ? '\u25C9' : '\u25CB',
+      pinColor: it.pinned ? 'var(--accent)' : 'var(--faint)',
+      pinHint: it.pinned ? 'Unpin \u2014 card will fade' : 'Pin \u2014 keep in play',
+      onPin: () => this.set({ liveItems: this.state.liveItems.map((x) => x.key === it.key ? Object.assign({}, x, { pinned: !x.pinned, ts: Date.now() }) : x) }),
+      onOpen: () => { if (it.cardId) { this.setState({ cardOpenId: it.cardId }); this.emit('card.viewed', { cardId: it.cardId }); } },
+    }));
+
+    return Object.assign(vals, {
+      campaignName: camp.name, sessionLabel: camp.session, packName: pack.name,
+      onBackToCampaigns: () => this.set({ screen: 'campaigns' }),
+      viewAsOptions: ['player', 'gm'].map((v) => Object.assign({ label: v === 'gm' ? 'GM' : 'Player', onPick: () => this.set({ viewAs: v }) }, seg(s.viewAs === v))),
+      treatmentOptions: [
+        { id: 'beats', label: 'Beats', hint: 'World-event cards enter the journal' },
+        { id: 'whispers', label: 'Whispers', hint: 'Ambient lines woven into the journal' },
+        { id: 'margins', label: 'Margins', hint: 'Surfacing lives in the journal gutter' },
+        { id: 'stream', label: 'Stream', hint: 'Live context feed, dim or focus at will' },
+      ].map((o) => Object.assign({ label: o.label, hint: o.hint, onPick: () => this.set({ treatment: o.id }) }, seg(t === o.id))),
+      onToggleMap: () => this.setState({ mapOpen: !s.mapOpen }),
+      onCloseMap: () => this.setState({ mapOpen: false }),
+
+      worldCards: camp.cards.filter((c) => s.viewAs === 'gm' || c.tier !== 'gm').map((c) => ({
+        name: c.name, type: c.type, summary: c.summary, isGmTier: c.tier === 'gm',
+        glow: s.highlights[c.id] ? '0 0 0 2px var(--accent)' : 'none',
+        onOpen: () => { this.setState({ cardOpenId: c.id }); this.emit('card.viewed', { cardId: c.id }); },
+      })),
+      trackerHeading: (pack.terms.tracker || 'Trackers').toUpperCase(),
+      trackerItems: s.trackers.map((tr) => {
+        const cells = [];
+        for (let i = 0; i < tr.max; i++) cells.push({ bg: i < tr.value ? 'var(--accent)' : 'transparent' });
+        return {
+          label: tr.label, meta: tr.meta || '', cells,
+          hasOrder: tr.kind === 'order',
+          orderItems: (tr.order || []).map((n, i) => ({ label: (i === tr.value % (tr.order || [1]).length ? '▸ ' : '   ') + n, fg: i === tr.value % (tr.order || [1]).length ? 'var(--ink)' : 'var(--muted)', weight: i === tr.value % (tr.order || [1]).length ? 600 : 400 })),
+          onAdvance: () => this.advanceTracker(tr),
+        };
+      }),
+
+      journalHeading: (pack.terms.journal || 'Journal').toUpperCase() + ' — ' + camp.session.toUpperCase(),
+      journalView,
+      journalCols: t === 'margins' ? '1fr 200px' : '1fr',
+      marginOn: t === 'margins',
+      journalRef: (el) => { this.journalEl = el; },
+      composerDraft: s.noteDraft,
+      composerPlaceholder: s.centerTab === 'live' ? 'Speak at the table \u2014 known names surface as cards (stand-in for live voice transcription)' : 'Add to the ' + (pack.terms.journal || 'journal').toLowerCase() + ' \u2014 mention a name and the world takes note',
+      composerButton: s.centerTab === 'live' ? 'Say' : 'Add',
+      onComposerDraft: (e) => this.setState({ noteDraft: e.target.value }),
+      onComposerKey: (e) => { if (e.key === 'Enter') (s.centerTab === 'live' ? this.speak() : this.addNote()); },
+      onComposerSubmit: () => (s.centerTab === 'live' ? this.speak() : this.addNote()),
+      centerTabs: [
+        { id: 'live', label: 'LIVE TABLE' },
+        { id: 'journal', label: (pack.terms.journal || 'Journal').toUpperCase() },
+      ].map((tb) => ({
+        label: tb.label,
+        onPick: () => this.setState({ centerTab: tb.id }),
+        fg: s.centerTab === tb.id ? 'var(--ink)' : 'var(--faint)',
+        line: s.centerTab === tb.id ? 'inset 0 -2px 0 0 var(--accent)' : 'none',
+      })),
+      centerHint: s.centerTab === 'live' ? 'what the table hears \u00b7 pinned cards stay' : camp.session.toUpperCase(),
+      onLive: s.centerTab === 'live',
+      onJournalTab: s.centerTab === 'journal',
+      searchDraft: s.searchDraft,
+      searchPlaceholder: 'Search what ' + camp.character.name.split(' ')[0] + ' knows\u2026',
+      onSearchDraft: (e) => this.setState({ searchDraft: e.target.value }),
+      hasResults: searchResults.length > 0,
+      searchResults,
+      liveItems,
+      liveEmpty: liveItems.length === 0,
+      onJournalScroll: (e) => {
+        const el = e.target;
+        const atBottom = el.scrollHeight - el.scrollTop - el.clientHeight < 48;
+        if (atBottom !== s.stick) this.setState({ stick: atBottom });
+      },
+
+      characterHeading: (pack.terms.character || 'Character').toUpperCase(),
+      characterName: camp.character.name,
+      sheetSections,
+      diceLabel: pack.dice.label,
+      moveId: s.moveId, statId: s.statId, oracleId: s.oracleId,
+      moveOptions: pack.moves.map((m) => ({ id: m.id, name: m.name })),
+      statOptions: statFields.map((f) => ({ id: f.id, label: f.label })),
+      oracleOptions: pack.oracles.map((o) => ({ id: o.id, name: o.name })),
+      moveSummary: move.summary,
+      onMoveChange: (e) => this.setState({ moveId: e.target.value }),
+      onStatChange: (e) => this.setState({ statId: e.target.value }),
+      onOracleChange: (e) => this.setState({ oracleId: e.target.value }),
+      onRollMove: () => this.rollMove(),
+      onRollOracle: () => this.rollOracle(),
+      rollLabel: 'Roll ' + (pack.terms.roll || 'dice').toLowerCase(),
+      oracleButton: 'Roll d' + oracle.die,
+
+      streamOn,
+      streamWidth: s.streamMode === 'focus' ? '360px' : '280px',
+      streamOpacity: s.streamMode === 'dim' ? 0.3 : 1,
+      streamModes: ['dim', 'normal', 'focus'].map((m) => Object.assign({ label: m, onPick: () => this.setState({ streamMode: m }) }, seg(s.streamMode === m))),
+      streamItems: streamOn ? s.surfaces.slice(-5).reverse().map((sf) => {
+        const ref = cardRef(sf);
+        return { kicker: sf.mode.toUpperCase() + ' · ' + sf.weight.toUpperCase(), text: sf.text, refName: ref.refName, onRef: ref.onRef };
+      }) : [],
+      streamEmpty: streamOn && s.surfaces.length === 0,
+
+      mapOpen: s.mapOpen,
+      mapLabel: camp.map.label,
+      mapModes: [{ id: 'hex', label: 'Hex grid' }, { id: 'image', label: 'Image map' }].map((m) => Object.assign({ label: m.label, onPick: () => this.setState({ mapMode: m.id }) }, seg((s.mapMode || 'hex') === m.id))),
+      mapHexOn: (s.mapMode || 'hex') === 'hex',
+      mapImageOn: (s.mapMode || 'hex') === 'image',
+      mapSlotId: 'kyma-map-' + camp.id,
+      imagePins: camp.cards.filter((c) => c.type === 'Location' && (s.viewAs === 'gm' || c.tier !== 'gm')).map((c, i) => {
+        const slots = [[24, 62], [55, 30], [76, 66], [40, 82], [64, 48]];
+        const p = slots[i % slots.length];
+        return {
+          label: c.name, x: p[0] + '%', y: p[1] + '%',
+          dot: s.highlights[c.id] ? 'var(--accent)' : '#8a867d',
+          onPick: () => { this.setState({ cardOpenId: c.id }); this.emit('card.viewed', { cardId: c.id }); },
+        };
+      }),
+      mapSvg: s.mapOpen && (s.mapMode || 'hex') === 'hex' ? this.buildMap() : null,
+      mapFootnote: 'Map prominence is a pack setting — ' + pack.name + ' runs map-' + pack.mapProminence + '. token.moved events cross the seam like any other.',
+
+      cardOpen: !!cardOpen,
+      cardName: cardOpen ? cardOpen.name : '',
+      cardType: cardOpen ? cardOpen.type : '',
+      cardTier: cardOpen ? (cardOpen.tier === 'gm' ? 'GM TIER' : 'PLAYER TIER') : '',
+      cardSummary: cardOpen ? cardOpen.summary : '',
+      cardGmNote: cardOpen && s.viewAs === 'gm' ? cardOpen.gm : null,
+      onCloseCard: () => this.setState({ cardOpenId: null }),
+    });
+  }
+}
+</script>
+</body>
+</html>

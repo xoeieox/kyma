@@ -1,0 +1,84 @@
+{
+  "name": "ambrel-trackers",
+  "version": "1",
+  "extends": "trackers-base",
+  "provenance": "Ambrel test world, Final VM Run slice 3: a kingdom's numbers, pushed and pulled by choices.",
+  "types": [
+    {
+      "id": "treasury", "label": "Treasury", "shape": "stock", "unit": "crowns", "start": 400,
+      "owner": "world", "shown": "player",
+      "meaning": "The crown's coin on hand, in crowns. A levy brings in a few dozen; recasting the Wyrmwall's bells costs about 300; at 0 the court cannot pay the Sable Tithe or the garrison.",
+      "thresholds": [
+        { "at": 100, "dir": "down", "label": "nearly empty", "line": "The Treasurer has begun paying the Wyrmwall garrison in promises." },
+        { "at": 0, "dir": "down", "label": "empty", "line": "The treasury is empty; the Sable Tithe goes unpaid and the whole court knows it." }
+      ]
+    },
+    {
+      "id": "grain", "label": "Grain", "shape": "stock", "unit": "cartloads", "start": 60,
+      "owner": "world", "shown": "player",
+      "meaning": "Cartloads of grain in Brasswane's granaries. The city eats about 5 a day; barges up the Salt Road bring more. Under 20 the bakers ration; at 0 people go hungry.",
+      "thresholds": [
+        { "at": 20, "dir": "down", "label": "scarce", "line": "Bakers in the lower terraces are rationing loaves." },
+        { "at": 0, "dir": "down", "label": "bare", "line": "The granaries are bare, and crowds meet the barges at the Salt Gate." }
+      ]
+    },
+    {
+      "id": "popularity", "label": "Popularity", "shape": "number", "min": 0, "max": 100, "start": 55,
+      "owner": "world", "shown": "player",
+      "meaning": "How well the commons of Brasswane like the Regency. 50 is a shrug; under 20 they mutter and refuse the levy; over 80 they cheer the boy king in the street.",
+      "thresholds": [
+        { "at": 20, "dir": "down", "label": "resented", "line": "People no longer hide their contempt when the Regent's coach passes." },
+        { "at": 80, "dir": "up", "label": "adored", "line": "Crowds gather wherever the boy king is seen." }
+      ]
+    },
+    {
+      "id": "unrest", "label": "Unrest", "shape": "number", "min": 0, "max": 100, "start": 25,
+      "owner": "world", "shown": "player",
+      "meaning": "How close the lower city is to rising. 25 is the usual grumbling; 60 means crowds at the foundry gates; 85 means riots; 100 means the Regency's writ no longer runs.",
+      "thresholds": [
+        { "at": 60, "dir": "up", "label": "restless", "line": "Crowds linger at the foundry gates after the shift bell." },
+        { "at": 85, "dir": "up", "label": "rioting", "line": "Unrest boils over in the lower city: the foundry gates are barred and a Sable Tithe cart burns." },
+        { "at": 100, "dir": "up", "label": "the realm comes apart", "line": "Brasswane is in open revolt: the Regency's writ no longer runs past the Brazen Hall." }
+      ]
+    },
+    {
+      "id": "faith", "label": "Faith", "shape": "number", "min": 0, "max": 100, "start": 70,
+      "owner": "world", "shown": "player",
+      "meaning": "How far the commons trust the Nine Hours and the cathedral. 70 is ordinary devotion; under 30 the small bells go unrung in the lower chapels.",
+      "thresholds": [{ "at": 30, "dir": "down", "label": "wavering", "line": "Fewer bells answer the Hours in the lower chapels." }]
+    },
+    {
+      "id": "taxes", "label": "Taxes", "shape": "number", "min": 0, "max": 100, "start": 30,
+      "owner": "world", "shown": "player",
+      "meaning": "How heavy the crown's levy lies on the commons. 30 is the usual tithe; over 60 is a hardship the Sable Tithe collects with hooks."
+    },
+    {
+      "id": "exposure", "label": "Exposure of the crown's secret", "shape": "number", "min": 0, "max": 100, "start": 5,
+      "owner": "world", "shown": "gm",
+      "meaning": "How close the realm is to learning what the Hollow Bell eats. 0 is sealed; 40 means a rumour has the right shape; 75 means someone is saying it aloud; 100 means the realm knows. Only the Regent, the High Cantor and the Chancellor know the truth.",
+      "thresholds": [
+        { "at": 40, "dir": "up", "label": "rumour", "line": "A rumour is going round the foundry quarter that the Forgetting is no mercy." },
+        { "at": 75, "dir": "up", "label": "leaking", "line": "A cantor in the lower chapels has stopped ringing the small bell, and says why." },
+        { "at": 100, "dir": "up", "label": "out", "line": "The secret is out in Brasswane: the Hollow Bell is spoken of in the streets." }
+      ]
+    }
+  ],
+  "links": [
+    { "from": "taxes", "to": "treasury", "factor": 2.0, "note": "the levy fills the treasury" },
+    { "from": "taxes", "to": "popularity", "factor": -0.5, "note": "the levy is resented" },
+    { "from": "grain", "to": "unrest", "factor": -1.0, "when": "down", "note": "hungry people riot" },
+    { "from": "unrest", "to": "popularity", "factor": -0.5, "when": "up", "note": "disorder sours the commons" },
+    { "from": "popularity", "to": "unrest", "factor": -0.5, "when": "down", "note": "the unloved are shouted at" },
+    { "from": "faith", "to": "unrest", "factor": -0.4, "when": "down", "note": "without the Hours there is nothing to hold people" },
+    { "from": "unrest", "to": "exposure", "factor": 0.3, "when": "up", "note": "riots make people ask questions" },
+    { "from": "faith", "to": "exposure", "factor": -0.3, "when": "down", "note": "a doubting flock asks what the Forgetting is" }
+  ],
+  "starts": [
+    { "tracker": "relationship", "owner": "Iselin+Ruven Teague", "value": "wary" },
+    { "tracker": "relationship", "owner": "Iselin+Odalys Marrek", "value": "neutral" },
+    { "tracker": "relationship", "owner": "Tamsa+Marshal Corvane Ide", "value": "warm" },
+    { "tracker": "relationship", "owner": "Oswin+High Cantor Ysolde Verrin", "value": "warm" },
+    { "tracker": "relationship", "owner": "Wick+Pell Ashgrove", "value": "wary" },
+    { "tracker": "relationship", "owner": "Mara+Dessa Rook", "value": "neutral" }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "bodies": {
+    "adult_ok": false,
+    "anchors": [
+      "crate",
+      "post",
+      "rail"
+    ],
+    "block": "<BODIES>\nKit: leaning. Holds coil of rope (2 kg, 1500 cm) in the right hand. Load 2 kg: light.\nGorran: standing, asleep.\nContacts: Kit rests against the post (back); Gorran rests against the post (back).\nDistances: Kit–Gorran within arm's reach.\nIn the room: crate, post, rail.\n</BODIES>",
+    "bodies": [
+      {
+        "adult": false,
+        "age": null,
+        "age_note": "no card",
+        "back_to": null,
+        "base": "standing",
+        "capacity_kg": 30.0,
+        "custom": null,
+        "face": null,
+        "held": [
+          {
+            "hands": [
+              "hand_r"
+            ],
+            "item": "rope",
+            "label": "coil of rope",
+            "profile": "coil of rope (2 kg, 1500 cm)"
+          }
+        ],
+        "lifted": [],
+        "load_kg": 2.0,
+        "name": "Kit",
+        "out": false,
+        "parts": [],
+        "pinned_by": null,
+        "posture": "leaning",
+        "posture_label": "leaning",
+        "sensing": "",
+        "support": [
+          "foot_l",
+          "foot_r"
+        ],
+        "tier": "light",
+        "worn": []
+      },
+      {
+        "adult": false,
+        "age": null,
+        "age_note": "not stated",
+        "back_to": null,
+        "base": "standing",
+        "capacity_kg": 30.0,
+        "custom": null,
+        "face": null,
+        "held": [],
+        "lifted": [],
+        "load_kg": -0.0,
+        "name": "Gorran",
+        "out": false,
+        "parts": [],
+        "pinned_by": null,
+        "posture": "standing",
+        "posture_label": "standing",
+        "sensing": "",
+        "support": [
+          "foot_l",
+          "foot_r"
+        ],
+        "tier": "light",
+        "worn": []
+      }
+    ],
+    "contacts": [
+      {
+        "from": "pc",
+        "kind": "rests_on",
+        "limb": "back",
+        "pin": false,
+        "region": null,
+        "to": "anchor:post",
+        "words": "Kit rests against the post (back)"
+      },
+      {
+        "from": "<id>",
+        "kind": "rests_on",
+        "limb": "back",
+        "pin": false,
+        "region": null,
+        "to": "anchor:post",
+        "words": "Gorran rests against the post (back)"
+      }
+    ],
+    "distances": [
+      {
+        "a": "pc",
+        "b": "<id>",
+        "range": "adjacent"
+      }
+    ],
+    "item_notes": [],
+    "log": [
+      {
+        "claim": "Gorran: assume(standing)",
+        "n": 22,
+        "refused": false,
+        "source": "guide",
+        "words": "Gorran is now standing"
+      },
+      {
+        "claim": "Kit: untie(Gorran.wrists)",
+        "n": 21,
+        "refused": false,
+        "source": "guide",
+        "words": "Kit holds the coil of rope in the right hand"
+      },
+      {
+        "claim": "Kit: untie(Gorran.wrists)",
+        "n": 20,
+        "refused": false,
+        "source": "guide",
+        "words": "Gorran's right wrist is untied"
+      },
+      {
+        "claim": "Kit: untie(Gorran.wrists)",
+        "n": 19,
+        "refused": false,
+        "source": "guide",
+        "words": "Gorran's left wrist is untied"
+      },
+      {
+        "claim": "Gorran: lean(back -> post)",
+        "n": 18,
+        "refused": false,
+        "source": "npc",
+        "words": "Gorran rests against the post (back)"
+      },
+      {
+        "claim": "Kit: tie(Gorran.wrists -> post)",
+        "n": 17,
+        "refused": false,
+        "source": "pc",
+        "words": "now: Gorran's right wrist tied to the post with the coil of rope"
+      },
+      {
+        "claim": "Kit: tie(Gorran.wrists -> post)",
+        "n": 16,
+        "refused": false,
+        "source": "pc",
+        "words": "now: Gorran's left wrist tied to the post with the coil of rope"
+      },
+      {
+        "claim": "Kit: tie(Gorran.wrists -> post)",
+        "n": 15,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit no longer has the coil of rope"
+      },
+      {
+        "claim": "Kit: lean(back -> post)",
+        "n": 14,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit rests against the post (back)"
+      },
+      {
+        "claim": "Kit: lean(back -> post)",
+        "n": 13,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit is now leaning"
+      },
+      {
+        "claim": "Gorran: assume(sitting)",
+        "n": 12,
+        "refused": false,
+        "source": "pc",
+        "words": "Gorran is now sitting"
+      },
+      {
+        "claim": "Kit: move(to=post, range=adjacent)",
+        "n": 11,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit goes to the post"
+      },
+      {
+        "claim": "Gorran: move(to=post, range=adjacent)",
+        "n": 10,
+        "refused": false,
+        "source": "pc",
+        "words": "Gorran goes to the post"
+      },
+      {
+        "claim": "Kit: step(toward=Gorran)",
+        "n": 9,
+        "refused": false,
+        "source": "pc",
+        "words": "Kit and Gorran are within arm's reach"
+      },
+      {
+        "claim": "Gorran: sleep()",
+        "n": 8,
+        "refused": false,
+        "source": "gm",
+        "words": "Gorran is asleep"
+      },
+      {
+        "claim": "Kit: take(rope)",
+        "n": 7,
+        "refused": false,
+        "source": "gm",
+        "words": "Kit holds the coil of rope in the right hand"
+      },
+      {
+        "claim": "room(rail)",
+        "n": 6,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a rail here"
+      },
+      {
+        "claim": "room(post)",
+        "n": 5,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a post here"
+      },
+      {
+        "claim": "room(crate)",
+        "n": 4,
+        "refused": false,
+        "source": "gm",
+        "words": "there is a crate here"
+      },
+      {
+        "claim": "",
+        "n": 3,
+        "refused": false,
+        "source": "engine",
+        "words": "Gorran is in the scene"
+      },
+      {
+        "claim": "",
+        "n": 2,
+        "refused": false,
+        "source": "engine",
+        "words": "Kit is in the scene"
+      }
+    ],
+    "new_items": [],
+    "on": true,
+    "overrides": [],
+    "scene": {
+      "families": [],
+      "out": []
+    },
+    "ties": [],
+    "waiting": []
+  },
+  "fight": {
+    "acting": false,
+    "candidates": [
+      {
+        "has_sheet": false,
+        "name": "Kit",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      },
+      {
+        "has_sheet": false,
+        "name": "Gorran",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      },
+      {
+        "has_sheet": false,
+        "name": "Kyma",
+        "sheet": {
+          "ac": 10,
+          "actions": [
+            {
+              "amount": 3,
+              "bonus": 2,
+              "effect": null,
+              "name": "Strike",
+              "reach": "engaged"
+            }
+          ],
+          "hp": 10,
+          "init": 0
+        },
+        "source": null
+      }
+    ],
+    "choosing": null,
+    "initiative": "",
+    "intents": [],
+    "limits": [
+      {
+        "declared": false,
+        "name": "Gorran",
+        "never_goes": [],
+        "wont_do": []
+      },
+      {
+        "declared": false,
+        "name": "Kyma",
+        "never_goes": [],
+        "wont_do": []
+      }
+    ],
+    "log": [],
+    "phase": null,
+    "said": [],
+    "stale": null,
+    "state": {
+      "active": false,
+      "dm": false,
+      "fighters": [],
+      "order": [],
+      "pending": [],
+      "round": 0,
+      "stale": null,
+      "turn": 0
+    }
+  },
+  "messages": [
+    {
+      "beat": null,
+      "content": "Welcome to the test table.",
+      "kind": "guide",
+      "speaker": "Kyma"
+    },
+    {
+      "beat": null,
+      "content": "*I walk Gorran to the post, sit him down against it and tie his wrists to it with my rope.* \"You'll wait for the magistrate.\"",
+      "kind": "pc",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "The rope bites at Gorran's wrists as they settle against the post, but he doesn't stir. His head sags forward and his breathing slows and deepens, the slow breath of a man who has drunk himself under the table. Somewhere past the stacked crates, water slaps against the pilings. Gorran's jaw works once, and he mutters something that might be a curse or might be nothing at all, then goes still again.",
+      "kind": "npc",
+      "speaker": "Gorran"
+    },
+    {
+      "beat": null,
+      "content": "Kyma, untie Gorran and stand him up by the rail, please.",
+      "kind": "aside",
+      "speaker": null
+    },
+    {
+      "beat": null,
+      "content": "((Kyma: I've asked the table to untie Gorran and stand him up by the rail. Gorran is still asleep, so he'll stand slack and may sway. Check the Bodies tab to see the rope back in a hand and Gorran on his feet.))",
+      "kind": "guide",
+      "speaker": "Kyma"
+    }
+  ]
+}

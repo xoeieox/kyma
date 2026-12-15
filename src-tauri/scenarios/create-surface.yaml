@@ -1,0 +1,52 @@
+about: "Create played headless (Lab's testing surface): a character drafted With Kyma and saved, an item made With Kyma and saved, a card with a lorebook imported, and the readings they queued read"
+session: sc-create-surface
+opening:
+  - draft: "A 52-year-old lighthouse keeper who talks to the fog as if it were an old friend."
+  - draft_say: "Give her a name and a personality."
+  - draft_accept
+  - draft_age: "52"
+  - draft_save
+  - item: {name: Salt Lantern}
+  - item_say: "What does it do?"
+  - item_accept
+  - item_save: {tags: [light, sea]}
+  - import:
+      name: Brick
+      description: "The teahouse's bouncer: broad, patient, unhurried, proud of never losing a runner. Talks little, dry when he does."
+      book:
+        name: The Teahouse
+        entries:
+          - {keys: [back door], content: "The back door opens on the harbour steps; Brick keeps its key."}
+          - {keys: [tea, cups], content: "Three cups of tea cost a copper each; nobody pays on the night."}
+  - read_queue
+checks:
+  - id: draft-named
+    why: Kyma's suggestion never reached the draft
+    draft_lacks: "\"name\":\"\""
+  - id: draft-kept-prose
+    why: The line the author wrote did not reach the draft
+    draft_has: ["talks to the fog"]
+  - id: draft-saved
+    why: The draft was not saved to the roster
+    draft_has: ["\"status\":\"saved\""]
+  - id: draft-no-waiting
+    why: A suggestion still waits after it was accepted
+    draft_lacks: "\"state\":\"waiting\""
+  - id: item-does
+    why: Kyma's suggestion never reached the item
+    item_has: ["Salt Lantern"]
+  - id: item-saved
+    why: The desk fields or the version cut on leaving were lost
+    item_has: ["\"tags\":[\"light\",\"sea\"]", "\"seq\":1"]
+  - id: item-no-waiting
+    why: A suggestion still waits after it was accepted
+    item_lacks: "\"state\":\"waiting\""
+  - id: lore-imported
+    why: The imported card's lorebook did not reach the roster
+    roster_has: ["\"name\":\"Brick\"", "\"entries\":2", "The Teahouse"]
+  - id: both-read
+    why: The readings the save and the import queued were not read
+    roster_has: ["\"reading\":\"unreviewed\""]
+  - id: queue-empty
+    why: A reading is still queued or failed after the queue was read
+    roster_lacks: "\"attempts\""

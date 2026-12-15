@@ -1,0 +1,17 @@
+# The table's reach (engine chain C and B, D-194 to D-198): the player's
+# prose ties someone to a post outside a fight, then Kyma, asked aside at a
+# test table, unties him and stands him up.
+session: fx-table-reach
+cards:
+  - name: Gorran
+    description: "A big, sullen smuggler, caught at last."
+    scenario: "A harbour warehouse at night. A crate, a post, a rail. {{user}} is the harbour watch."
+guide: true
+bodies: true
+anchors: [crate, post, rail]
+claims:
+  - "Kit: take(rope)"
+  - "Gorran: sleep()"
+steps:
+  - send: "*I walk Gorran to the post, sit him down against it and tie his wrists to it with my rope.* \"You'll wait for the magistrate.\""
+  - send: "Kyma, untie Gorran and stand him up by the rail, please."

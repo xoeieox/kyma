@@ -1,0 +1,26 @@
+# The Jackie Chan scene from the 10-21 playtests, shortened: a chase and a
+# balcony grapple with bodies tracked, then a two-round knife fight.
+# Covers: the turn pipeline, the body mod's readers and gate, parkour verbs,
+# the fight link, rounds, the dice service (seeded by the session id).
+session: fx-jackie
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried, proud of never losing a runner. Talks little, dry when he does."
+    scenario: "A harbour teahouse at night, with a back door to an alley of crates, a drainpipe up to a balcony and a clothesline. {{user}} is skipping the tab with a glass of water in hand; {{char}} gives chase."
+bodies: true
+anchors: [table, back door, crates, drainpipe, balcony, clothesline]
+claims:
+  - "Kit: take(glass, hand_r)"
+  - "Kit: face(Brick)"
+  - "Brick: face(Kit)"
+  - "Brick: move(to=Kit, range=near)"
+steps:
+  - send: "I keep the glass of water in my right hand, vault the nearest table with my left as Brick lunges for me, and land in a crouch on the far side. \"Evening!\""
+  - send: "I sprint out the back door into the alley, jump onto the stack of crates and climb the drainpipe one-handed, holding the glass out to the side."
+  - send: "As he reaches for my collar I duck under his arm and hook his ankle with my foot."
+  - send: "*Two men in red sashes vault onto the balcony with knives.* \"Friends of yours?\" *I let go of Brick and step back to his side.*"
+  - fight:
+      - {name: Red Sash Thug, hp: 7, ac: 11, init: 1, note: A harbour gang knifeman., actions: [{name: Knife, bonus: 3, amount: 4, dice: 1d4+1, reach: engaged}]}
+      - {name: Red Sash Lookout, hp: 5, ac: 12, init: 2, note: "Wiry, quick, cowardly.", actions: [{name: Knife, bonus: 3, amount: 4, dice: 1d4+1, reach: engaged}]}
+  - say: "I throw the glass of water in the thug's face and sweep his legs out from under him."
+  - say: "I pin the thug with my knee and twist the knife out of his hand."

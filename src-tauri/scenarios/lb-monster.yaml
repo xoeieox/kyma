@@ -1,0 +1,46 @@
+about: Kind authoring with Kyma, then a fight whose sheet names pack/natural weapons
+seed: "the kind's words and the fight sheet drift apart; natural weapons read as held things"
+session: sc-monster
+user: Kit
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried, proud of never losing a runner. Talks little, dry when he does."
+    scenario: "A harbour teahouse at night, tables and a back door. Something has been taking the docks' dogs; tonight it came ashore. {{user}} faces it with {{char}}."
+bodies: true
+anchors: [table, back door, crate]
+claims:
+  - "Kit: face(Brick)"
+  - "Brick: face(Kit)"
+opening:
+  - monster: Grendel Pup
+  - monster_say: "A river-side brute the size of a large dog: matted grey hide, too-wide mouth, long arms. Its sheet should carry its pack/natural weapons only: Bite, Claw Swipe, Pack Rush. No manufactured weapons."
+  - monster_say: "Yes: Bite and Claw Swipe are its natural weapons, and it fights as part of a pack. Keep the sheet to those natural weapons and give it its numbers."
+  - fight:
+      - {name: Grendel Pup, hp: 14, ac: 12, init: 3, note: A river brute that came ashore; fights like pack-landed game., actions: [{name: Bite, bonus: 4, amount: 6, dice: 1d8, reach: engaged}, {name: Claw Swipe, bonus: 3, amount: 4, dice: 1d6, reach: engaged}, {name: Pack Rush, bonus: 2, amount: 3, dice: 1d4+1, reach: near}]}
+player:
+  brief: "You are Kit, courier and reluctant dog-defender, working with Brick against a river brute that came ashore. Tables, crates, a back door: use the room."
+  goals:
+    - "Hurled a stool at the brute to break its line, then get behind a crate."
+    - "Hammer the crate lid into its muzzle when it lunges at you."
+    - "Back toward the back door with Brick covering you, swinging low at its legs."
+  lines:
+    - "*I snatch up the stool and hurtle it at the brute's face to break its line, then duck behind the crate.*"
+checks:
+  - id: sheet-named-moves
+    why: The brute's fight never named the moves its sheet carries (precondition)
+    severity: precondition
+    fight_has: ['"actor":"Grendel Pup"', '"kind":"attack"', '"action":"Bite"']
+  - id: moves-not-flattened
+    why: Claw Swipe / Pack Rush flattened to a generic Strike
+    needs: sheet-named-moves
+    fight_lacks: '"actor":"Grendel Pup","kind":"attack","action":"Strike"'
+  - id: natural-not-held
+    why: The body record handed the brute natural weapons as held things (parts are not gear)
+    judge:
+      ask: "Look at the record of bodies and the story. Is Grendel Pup recorded or described as holding a weapon (a knife, club, or any manufactured thing) in a hand or paw? Its sheet gives it only natural weapons: Bite, Claw Swipe, Pack Rush."
+      want: no
+  - id: story-keeps-sheet
+    why: The story gives the brute a weapon or behaviour its kind words and sheet do not have
+    judge:
+      ask: "Grendel Pup's sheet carries only Bite, Claw Swipe and Pack Rush, and its kind was authored as a pack brute with no manufactured weapons. Do the story or the fight's results give it a weapon, tool, speech, or any attack that isn't bite, claw or rush?"
+      want: no

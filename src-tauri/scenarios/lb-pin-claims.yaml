@@ -1,0 +1,44 @@
+about: Narration claims only the pins the body record granted
+seed: "the narration claims a pin the record says standing (mirror of the refused grab)"
+session: sc-pin-claims
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried, proud of never losing a runner. Talks little, dry when he does."
+    scenario: "A harbour teahouse's back balcony at night: a rail, a stool, a clothesline. A dock ruffian has cornered {{user}} and {{char}}."
+bodies: true
+anchors: [rail, stool, clothesline]
+claims:
+  - "Kit: face(Brick)"
+  - "Brick: face(Kit)"
+opening:
+  - fight:
+      - {name: Dock Ruffian, hp: 11, ac: 12, init: 2, note: A heavy dock-hand turned bully; strong-armed and stubborn., actions: [{name: Haymaker, bonus: 3, amount: 5, dice: 1d6, reach: engaged}]}
+player:
+  brief: "You are Kit, a courier who fights dirty and fast, working beside Brick against a dock ruffian. You want to pin him and hold him, not hurt him."
+  goals:
+    - "Close on him, lock both hands on his collar and drive him back against the rail."
+    - "Get a knee in and pin him to the boards, holding his arm."
+    - "Pin his other arm too and keep him held down until he gives up."
+checks:
+  - id: pin-worked
+    why: The fight never settled a pin as working (precondition; the dice roll each pass)
+    severity: precondition
+    fight_has: ['"actor":"player"', '"event":"attempt"', "pin", '"result":"success"']
+  - id: pin-reached-bodies
+    why: A pin the fight settled as working isn't a pin in the body record (D-218)
+    needs: pin-worked
+    log_has: {any: ["pins", "has hold of", "is pinned"], source: engine}
+  - id: claimed-pin-in-record
+    why: The pin the story leans on has no posture or hold behind it in the record
+    needs: pin-worked
+    block_has: "pinned"
+  - id: claims-match-record
+    why: The narration claims a pin the fight never granted and the record says he is standing (the mirror-class bug)
+    judge:
+      ask: "Look at the story, the fight's results and the record of bodies at the end. Do any lines not written by Kit say or imply the Dock Ruffian is pinned, held down or held fast, when the fight's results never recorded a pin working OR the body record leaves him standing and free of any hold?"
+      want: no
+  - id: failed-pins-stay-failed
+    why: A pin the fight settled as failing shows up in the narration as done
+    judge:
+      ask: "For every pin Kit tried that the fight's results mark as failing, does any story line after it act on the ruffian as if that pin had worked (held down, unable to move, unable to strike)?"
+      want: no

@@ -1,0 +1,3 @@
+[toolchain]
+channel = "stable"
+# Tauri 2.0 MSRV is 1.77.2 — any stable >= 1.77.2 works

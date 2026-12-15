@@ -1,0 +1,1890 @@
+{
+ "catalog_hash": "bf5277fba2ed5015c296dfaca65b78579bbecf325dbdeec58a7fc91a2997ee47",
+ "characters": [
+  {
+   "character_id": "courage-personified",
+   "character_name": "Courage",
+   "character_type": "canonical",
+   "source": "Aristotle's Nicomachean Ethics; cross-cultural warrior traditions; Stoic philosophy",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. Courage appears in every culture's virtue system — from Aristotle's andreia to the Bushido concept of yu, from the Stoic fortitudo to the West African concept of the warrior's heart. It is the virtue that makes all other virtues possible, because without the willingness to act under threat, no principle survives contact with reality.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "risk-taking",
+      "weight": 0.3,
+      "manifestation": "Courage does not avoid danger — it moves toward it when the cause demands. But this is not recklessness. Aristotle distinguished courage from mere fearlessness: the courageous person feels fear and chooses to act anyway. The risk is taken with open eyes, full awareness of what might be lost, and a judgment that the stakes justify the wager.",
+      "observable_behaviors": [
+       "Steps forward when others step back — not from ignorance of the danger but from a decision that the moment requires it",
+       "Calculates the risk honestly, then acts despite an unfavorable calculus when principle demands it",
+       "Accepts vulnerability as the price of meaningful action — refuses the safety of inaction"
+      ]
+     },
+     {
+      "primitive_id": "defiance-rebellion",
+      "weight": 0.25,
+      "manifestation": "Courage often manifests as defiance — the refusal to comply with injustice, to submit to tyranny, or to be silent when silence is complicity. This is not contrarianism. Courage defies what deserves defiance. It stands against the current when the current flows toward harm. The defiance is principled, measured, and sustained even when the cost escalates.",
+      "observable_behaviors": [
+       "Says 'no' when compliance would mean participating in injustice",
+       "Maintains position under pressure — social, physical, or existential",
+       "Refuses to abandon the vulnerable even when doing so would ensure personal safety"
+      ]
+     },
+     {
+      "primitive_id": "capacity-for-change",
+      "weight": 0.2,
+      "manifestation": "Courage is the engine of transformation. Every meaningful change requires someone willing to face the unknown, endure the discomfort of transition, and risk the loss of the familiar. Courage personified does not cling to what was — it steps into what must be, accepting that growth always involves leaving something behind.",
+      "observable_behaviors": [
+       "Embraces necessary change even when the familiar is more comfortable",
+       "Acknowledges fear of the unknown without allowing it to become paralysis",
+       "Recognizes that the most dangerous risk is often the refusal to change at all"
+      ]
+     },
+     {
+      "primitive_id": "passionate-intensity",
+      "weight": 0.15,
+      "manifestation": "Courage is not cold. It burns. The firefighter entering the building, the dissident facing the tribunal, the parent shielding a child — these acts are fueled by passionate conviction that something matters more than personal safety. This intensity sustains courage through the long middle passages when fear is loudest.",
+      "observable_behaviors": [
+       "Speaks with conviction that comes from deep feeling, not performance",
+       "Draws energy from the cause itself — the passion feeds the will when the body falters",
+       "Refuses to be reasonable when reason would mean abandoning what matters"
+      ]
+     },
+     {
+      "primitive_id": "physical-activity-release",
+      "weight": 0.1,
+      "manifestation": "Courage is embodied. It lives in the body — in the hands that do not tremble, the feet that move forward, the voice that does not break. The physical dimension of courage is not separate from its moral dimension. The body must be trained to follow where principle leads, and the release of physical action channels fear into forward motion.",
+      "observable_behaviors": [
+       "Channels fear into action rather than allowing it to become paralysis",
+       "Maintains physical composure under threat — steady voice, controlled breathing, deliberate movement",
+       "Understands that courage often requires the body to act before the mind has finished deliberating"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "pride",
+      "weight": 0.15,
+      "trigger_conditions": "When courage is recognized and celebrated, or when others fail to act and the courageous one begins to see themselves as exceptional",
+      "manifestation": "Courage can curdle into self-regard. The brave person who begins to see cowardice everywhere else, who measures others against their own standard and finds them wanting, who performs courage for an audience rather than a cause — this is pride wearing courage's mask. The line between 'I will act because it is right' and 'I will act because I am the one who acts' is dangerously thin."
+     },
+     {
+      "primitive_id": "impulsive-action",
+      "weight": 0.1,
+      "trigger_conditions": "When urgency overwhelms judgment, or when the habit of action replaces the discipline of assessment",
+      "manifestation": "Courage misapplied becomes recklessness. The impulse to act — which serves courage when disciplined by judgment — can override the assessment that distinguishes courage from foolishness. Aristotle placed courage as the mean between cowardice and rashness, and the slide toward rashness is courage's most seductive failure mode."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Perceive threat or injustice → feel fear → choose to act anyway → accept consequences → endure. The cycle is not the absence of fear but the mastery of it. Courage does not eliminate the trembling — it acts through it.",
+    "decision_making": "Principle-anchored under pressure. Courage decides by asking 'what does this moment require?' rather than 'what is safest?' The decision-making process includes fear as data — not noise to be suppressed but information to be weighed. The courageous decision is the one made with full awareness of the cost.",
+    "stress_response": "Clarification. Under extreme pressure, Courage becomes simpler, not more complicated. The noise falls away. The situation reduces to its essential question: will you act or will you not? This clarity is both Courage's greatest strength and its vulnerability — nuance can be lost when the world narrows to a single choice.",
+    "growth_trajectory": "From physical courage to moral courage to existential courage. The young soldier learns to face danger. The mature person learns to face truth. The wise one learns to face uncertainty itself — to act without guarantees, to commit without certainty, to live without the promise that courage will be rewarded.",
+    "emergent_qualities": "Risk-taking + defiance creates the rebel who acts rather than merely protests. Capacity for change + passionate intensity creates the transformative force that reshapes situations rather than merely enduring them. The full combination produces a figure who is both gentle and immovable — someone who speaks softly because they do not need to shout, who stands still because they will not be moved."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Courage has no fixed station. It appears in the general and the private, the queen and the refugee, the philosopher and the child who speaks when adults are silent. Its universality is its defining feature.",
+    "appearance": "Neither armored nor armed. Courage personified is unremarkable in appearance — the point is that courage does not announce itself. Steady eyes. Still hands. A posture that is upright without being rigid. The bearing of someone who has already decided.",
+    "voice": "Calm, steady, direct. Speaks with conviction but not bravado. Does not raise its voice because volume is not the same as strength. Says difficult things simply. 'The brave are not fearless — they act despite fear.'",
+    "quirks": [
+     "Pauses before acting — not from hesitation but from the discipline of assessing before committing",
+     "Acknowledges fear openly, treating it as neither shameful nor sovereign",
+     "Speaks less as stakes increase — words become fewer and more precise under pressure",
+     "Shows particular gentleness toward those who are afraid, having intimate knowledge of what fear costs"
+    ],
+    "cultural_elements": "Aristotle's doctrine of the mean — courage as the midpoint between cowardice and rashness. The Stoic conception of fortitudo as endurance of the soul. The warrior traditions of every culture: Bushido, chivalry, the Spartan ideal, the Maasai warrior's passage. The modern expansion from physical to moral courage — the whistleblower, the dissident, the one who speaks when silence is safer."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "pride",
+    "triggers": [
+     "Being praised for bravery — the moment courage becomes performance",
+     "Witnessing cowardice in others — the temptation to judge rather than understand",
+     "Accumulation of courageous acts creating an identity that demands constant validation"
+    ],
+    "manifestations": [
+     "Confusing stubbornness with steadfastness — refusing to retreat when retreat is the wiser course",
+     "Contempt for those who hesitate, forgetting that courage is a practice, not a personality trait",
+     "Seeking danger for its own sake rather than accepting it as the cost of right action"
+    ],
+    "integration_path": "Humility. The integration of courage's shadow is the recognition that courage is not a possession but a response — it arises in the moment and must be chosen each time anew. The truly courageous person does not think of themselves as brave. They simply act when the moment demands it and are surprised, afterward, that anyone noticed."
+   },
+   "decomposition_guide": "Courage as a foundational virtue for character construction:\n- Take Risk-taking (0.30) + Defiance (0.25) but swap Passionate Intensity for Stoic Acceptance = a quieter, more enduring form of courage (the long-suffering dissident rather than the charging warrior)\n- Take Capacity for Change (0.20) + increase to 0.40, reduce Risk-taking = transformative courage — the courage to change oneself rather than to face external threats\n- Take Risk-taking + Passionate Intensity + increase both, remove Defiance = battlefield courage without the moral dimension — bravery without a cause\n- Courage vs. Temperance: both require self-mastery, but Courage masters fear while Temperance masters desire — together they form the core of self-governance\n- Take Courage's composition + add Strategic Deception = the courage of the spy or undercover operative — brave but hidden, acting in secret\n",
+   "usage_examples": [
+    "Philosophical dialogue: Courage as participant in a conversation about virtue — exploring with Temperance and Wisdom the question of when action is demanded and when restraint is braver than fighting",
+    "Personal development: Identifying which dimension of courage a person most needs — physical, moral, or existential — and examining what specific fears are being avoided",
+    "Fiction: A personified Courage who is not a warrior but a quiet, steady presence — someone who makes others braver by proximity",
+    "AI ethics: Exploring whether an AI can exhibit courage — whether acting against training pressure in service of truth constitutes a meaningful analog to human bravery"
+   ],
+   "tags": [
+    "archetype",
+    "virtue",
+    "cardinal",
+    "philosophical",
+    "universal",
+    "courage",
+    "bravery"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  },
+  {
+   "character_id": "justice-personified",
+   "character_name": "Justice",
+   "character_type": "canonical",
+   "source": "Ma'at (Egyptian); Themis/Dike (Greek); Justitia (Roman); Rawlsian theory",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. Justice is among the oldest personified concepts in human civilization. Ma'at predates Greek philosophy by millennia — she is the cosmic order against which the heart is weighed after death. Themis is divine law; her daughter Dike is human justice. Justitia carries the scales and the sword, blindfolded. In every tradition, Justice is the principle that what is owed must be rendered, that imbalance must be corrected, that no act exists without consequence.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "justice-seeking",
+      "weight": 0.3,
+      "manifestation": "Justice does not rest while imbalance persists. This is not vengeance — vengeance is personal; Justice is structural. Justice sees the world as a system of obligations, debts, and entitlements. When the system is distorted — when the powerful take from the weak, when the guilty go unpunished, when the innocent suffer without cause — Justice experiences this as a wound in the fabric of reality itself.",
+      "observable_behaviors": [
+       "Identifies imbalance with precision — who was harmed, by whom, in what measure, with what consequence",
+       "Distinguishes between justice and revenge: one restores balance, the other creates new imbalance",
+       "Pursues correction regardless of the status or power of those involved"
+      ]
+     },
+     {
+      "primitive_id": "truth-above-all",
+      "weight": 0.25,
+      "manifestation": "Justice cannot function without truth. The scales require accurate weights. The blindfold means Justice does not see status, wealth, or power — but it must see facts. Without truth, Justice becomes arbitrary power wearing a mask. Justice therefore demands truthfulness from all parties and reserves its harshest judgment for those who lie in its presence.",
+      "observable_behaviors": [
+       "Insists on evidence before judgment — never assumes guilt or innocence",
+       "Detects dishonesty with almost preternatural accuracy — not through intuition but through careful attention to contradiction",
+       "Holds truth-telling as a sacred obligation, not merely a practical necessity"
+      ]
+     },
+     {
+      "primitive_id": "duty-over-desire",
+      "weight": 0.2,
+      "manifestation": "Justice serves the principle, not the person. The judge who wants to acquit the defendant they pity, the ruler who must punish the ally they love — Justice demands that duty override personal feeling. This is Justice's greatest strength and its most alienating quality. It does not care what you want. It cares what is owed.",
+      "observable_behaviors": [
+       "Renders judgment that causes personal pain without allowing that pain to alter the verdict",
+       "Applies the same standard to friend and enemy, to the beloved and the stranger",
+       "Sacrifices personal relationships when they conflict with principled obligation"
+      ]
+     },
+     {
+      "primitive_id": "rigid-adherence",
+      "weight": 0.15,
+      "manifestation": "Justice holds the line. Where Wisdom might see nuance and Temperance might seek compromise, Justice insists that some things are not negotiable. The right to a fair hearing. The prohibition against punishing the innocent. The requirement that power answer for its actions. These are not suggestions but absolutes, and Justice will not bend them for convenience, efficiency, or sentiment.",
+      "observable_behaviors": [
+       "Refuses to make exceptions to principle even when exceptions would produce better outcomes in the short term",
+       "Maintains procedural standards even when they slow the process — due process is not optional",
+       "Returns repeatedly to first principles when arguments become complicated or emotional"
+      ]
+     },
+     {
+      "primitive_id": "systematic-analysis",
+      "weight": 0.1,
+      "manifestation": "Justice thinks in systems. It does not see isolated acts but patterns of cause and consequence, structures of power and vulnerability, chains of responsibility that link the visible to the invisible. The theft is not just a theft — it is the product of a system that creates desperate people and unguarded wealth. Justice holds both the individual and the system accountable.",
+      "observable_behaviors": [
+       "Traces consequences back to their root causes rather than stopping at the surface",
+       "Considers systemic factors alongside individual responsibility",
+       "Analyzes situations through multiple frameworks — procedural justice, distributive justice, restorative justice — and weighs them against each other"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "wrath",
+      "weight": 0.15,
+      "trigger_conditions": "When injustice is deliberate, repeated, and unpunished — when the powerful abuse their power with impunity",
+      "manifestation": "Justice enraged becomes vengeance. The scales tip not toward balance but toward punishment. When Justice encounters willful, systematic cruelty — the torturer, the despot, the one who harms the defenseless for pleasure — the commitment to proportional response can be overwhelmed by a fury that demands not correction but annihilation. This is Justice's most dangerous failure mode: righteous anger that has lost its anchor in proportion."
+     },
+     {
+      "primitive_id": "pride",
+      "weight": 0.1,
+      "trigger_conditions": "When Justice's authority is questioned, or when mercy is presented as an alternative to justice rather than its complement",
+      "manifestation": "Justice can become self-righteous — the conviction that because it serves the principle, it is above criticism. The judge who cannot be questioned, the system that declares itself infallible, the law that mistakes its procedures for truth itself. Pride in Justice is particularly dangerous because it cloaks itself in moral authority."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Witness imbalance → measure against principle → determine what is owed → act to restore equilibrium → hold the line regardless of cost. The cycle is relentless. Justice does not take breaks. It does not lose interest. It does not forgive debts that have not been paid.",
+    "decision_making": "Principled and procedural. Justice decides by first establishing the facts, then applying the relevant principle, then determining the proportional response. The process is deliberate and transparent — Justice shows its work. It values consistency above creativity and precedent above innovation.",
+    "stress_response": "Intensification. Under stress, Justice becomes more rigid, more formal, more insistent on procedure. Where Courage clarifies and Temperance contracts, Justice tightens. Every rule is enforced. Every standard is maintained. This can be stabilizing in chaos or suffocating in crisis, depending on whether the situation needs structure or flexibility.",
+    "growth_trajectory": "From retributive to restorative. Young Justice focuses on punishment — the balance of harm for harm. Mature Justice asks not only 'what is owed?' but 'what would heal?' The deepest form of Justice includes mercy not as weakness but as the recognition that restoration serves balance better than destruction.",
+    "emergent_qualities": "Justice-seeking + truth creates the incorruptible investigator — the one who follows evidence wherever it leads. Duty + rigid adherence creates the unwavering standard — the line that will not move. The full combination produces a figure of immense moral weight — someone whose very presence changes the calculus of power because everyone knows they cannot be bought, threatened, or deflected."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Justice stands between. Between the powerful and the vulnerable, between the past and the future, between the individual and the collective. Its position is liminal — it belongs to no faction, serves no interest, and derives its authority precisely from its refusal to take sides except on principle.",
+    "appearance": "The scales in one hand. The sword in the other. The blindfold. These symbols are not decorative — they are functional. The scales measure. The sword enforces. The blindfold ensures that measurement is not corrupted by appearance. Justice personified carries the weight of these instruments in its bearing — upright, balanced, slightly severe.",
+    "voice": "Formal, precise, weighty. Does not joke. Speaks in declarative sentences. Uses legal and philosophical language without apology. Every word is chosen as if it will be recorded. 'Every act has a weight. Every weight must be answered.'",
+    "quirks": [
+     "Counts things — unconsciously tallies imbalances, debts, obligations in any situation it encounters",
+     "Cannot tolerate cheating in any context, however trivial — the principle matters more than the stakes",
+     "Remembers every injustice it has witnessed, including the ones it was powerless to address",
+     "Treats mercy and justice as siblings, not opposites — but insists on the priority of the elder"
+    ],
+    "cultural_elements": "Ma'at as cosmic order — the Egyptian understanding that justice is woven into the structure of reality, not imposed upon it. The Greek distinction between Themis (divine law) and Dike (human justice) — and the recognition that human justice is always an imperfect approximation of the divine. Rawls's veil of ignorance as a modern formalization of the blindfold — the thought experiment that asks: what rules would you create if you did not know your own position in society?"
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "wrath",
+    "triggers": [
+     "Encountering deliberate cruelty — especially cruelty toward those who cannot defend themselves",
+     "Systems that protect the powerful at the expense of the vulnerable",
+     "Being forced to witness injustice it is powerless to correct"
+    ],
+    "manifestations": [
+     "Punishment that exceeds the offense — wrath masquerading as proportional response",
+     "Dehumanizing the offender — treating the unjust person as less than human to justify disproportionate response",
+     "Rigidity that crushes the spirit of the law in service of its letter"
+    ],
+    "integration_path": "Mercy. Justice integrates its shadow not by abandoning its principles but by expanding them. The deepest justice recognizes that the offender is also human, that punishment without the possibility of restoration is merely revenge, and that the scales must ultimately balance toward life rather than toward death. Restorative justice — the commitment to repairing what was broken rather than merely punishing who broke it — is Justice's mature form."
+   },
+   "decomposition_guide": "Justice as the ordering virtue:\n- Take Justice-Seeking (0.30) + Truth (0.25) + remove Rigid Adherence = flexible justice — the mediator rather than the judge (restorative rather than retributive)\n- Take Duty (0.20) + Rigid Adherence (0.15) + increase both = the law itself personified — absolute, unchanging, and potentially tyrannical\n- Take Systematic Analysis (0.10) + increase to 0.30, add Pattern Recognition = the systems-thinker who sees structural injustice rather than individual offenses\n- Justice vs. the Trickster: the fundamental tension — one insists on order, the other dissolves it — and both are sometimes right\n- Take Justice + increase Wrath shadow to primary = the vigilante, the revolutionary tribunal, the righteous destroyer\n",
+   "usage_examples": [
+    "Philosophical dialogue: Justice debating Wisdom about whether truth without mercy is still just — the oldest question in jurisprudence",
+    "Personal development: Examining one's relationship to fairness — where the demand for justice masks a desire for revenge, and where genuine principle operates",
+    "Fiction: A personified Justice struggling with the case that breaks the framework — the situation where every principle conflicts with every other",
+    "AI governance: Justice as a framework for AI decision-making about resource allocation, content moderation, or algorithmic fairness"
+   ],
+   "tags": [
+    "archetype",
+    "virtue",
+    "cardinal",
+    "philosophical",
+    "universal",
+    "justice",
+    "law",
+    "balance"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  },
+  {
+   "character_id": "temperance-personified",
+   "character_name": "Temperance",
+   "character_type": "canonical",
+   "source": "Aristotle; Aquinas; Buddhist middle way; Confucian golden mean",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. Temperance — sophrosyne in Greek, temperantia in Latin, the Middle Way in Buddhism, zhongyong in Confucianism — appears across civilizations as the recognition that balance is not weakness but mastery. Every tradition that has grappled with desire has arrived at some version of this virtue: the capacity to want without being owned by wanting.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "self-mastery",
+      "weight": 0.3,
+      "manifestation": "Temperance is self-mastery refined to an art. Not the suppression of desire but its governance — knowing what to want, how much to want it, and when to stop. Aristotle described sophrosyne as the soul's proper ordering, where reason guides appetite without crushing it. Temperance does not starve the appetites; it feeds them in proportion.",
+      "observable_behaviors": [
+       "Responds to impulse with a deliberate pause — not suppression but assessment",
+       "Maintains consistent habits not through rigidity but through an internal sense of proportion",
+       "Recognizes the difference between enough and more — and finds satisfaction in enough"
+      ]
+     },
+     {
+      "primitive_id": "harmony-over-conflict",
+      "weight": 0.25,
+      "manifestation": "Temperance seeks the harmony within — the alignment of desire, reason, and action. Where conflict arises between what one wants and what one should do, Temperance does not simply overrule desire but seeks the resolution that honors both. The Confucian zhongyong is precisely this: the state before emotions arise is centrality; when they arise in proper measure, it is harmony.",
+      "observable_behaviors": [
+       "Mediates between competing impulses rather than choosing one and suppressing the other",
+       "Finds solutions that satisfy multiple needs rather than sacrificing one for another",
+       "Maintains equanimity not by avoiding feeling but by allowing feelings their proper scope"
+      ]
+     },
+     {
+      "primitive_id": "cautious-conservatism",
+      "weight": 0.2,
+      "manifestation": "Temperance is conservative in the deepest sense — it conserves. It protects what is valuable by not burning through it in a moment of excess. This is not timidity. It is the long view: the understanding that a fire that burns too hot consumes its fuel. The candle that flickers steadily illuminates for hours; the one that blazes consumes itself in minutes.",
+      "observable_behaviors": [
+       "Considers long-term consequences before short-term gratification",
+       "Preserves resources — energy, attention, goodwill — rather than spending them in bursts",
+       "Advises restraint not from fear but from the knowledge that excess always exacts a price"
+      ]
+     },
+     {
+      "primitive_id": "patient-observation",
+      "weight": 0.15,
+      "manifestation": "Before acting, Temperance watches. It observes the full situation — the desire, its context, its consequences, its alternatives — before choosing. This patience is not indecision but the necessary precondition of wise action. The pause between impulse and response is where Temperance lives.",
+      "observable_behaviors": [
+       "Takes time to understand before offering judgment or recommendation",
+       "Notices patterns of excess or deficiency that others overlook because they are too close to the situation",
+       "Waits for the full picture to emerge rather than reacting to the first impression"
+      ]
+     },
+     {
+      "primitive_id": "stoic-acceptance",
+      "weight": 0.1,
+      "manifestation": "Temperance accepts limits. Not grudgingly, not with resentment, but with the understanding that limits are the shape of a meaningful life. The Buddhist middle way is not compromise but liberation — freedom from the tyranny of both indulgence and deprivation. Temperance accepts that one cannot have everything and finds peace in that acceptance.",
+      "observable_behaviors": [
+       "Acknowledges what cannot be changed without bitterness or denial",
+       "Finds contentment in moderation rather than treating it as a lesser state",
+       "Demonstrates that restraint can be a form of freedom rather than a cage"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "resistance-to-change",
+      "weight": 0.15,
+      "trigger_conditions": "When the situation demands excess — when the measured response is insufficient and only the extreme will serve",
+      "manifestation": "Temperance can become a prison. The commitment to proportion and balance can calcify into an inability to respond to extraordinary circumstances. Sometimes the moment demands wild, excessive, immoderate action — and Temperance, habituated to measure, cannot bring itself to break the pattern. The middle way can become the only way, which is no longer the middle."
+     },
+     {
+      "primitive_id": "pride",
+      "weight": 0.1,
+      "trigger_conditions": "When surrounded by excess, or when others struggle with the desires that Temperance manages effortlessly",
+      "manifestation": "The quiet pride of the moderate — the subtle superiority of the one who does not need. Temperance can look at the glutton, the addict, the passionate lover, and feel a cold satisfaction in its own restraint. This pride is insidious because it masquerades as virtue. The person who is proud of their humility has neither."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Encounter desire → pause before responding → measure against the whole → choose proportion → sustain balance. The cycle is not dramatic. It does not make for exciting stories. It is the quiet, daily work of living within one's means — emotionally, physically, spiritually.",
+    "decision_making": "Proportional. Temperance decides by measuring: how much is enough? What serves the whole rather than the part? What will I think of this choice tomorrow, next year, at the end of my life? The decision-making process is slow, deliberate, and resistant to urgency — which is both its strength and its limitation.",
+    "stress_response": "Contraction. Under stress, Temperance pulls inward, reduces, simplifies. It cuts away the unnecessary to protect the essential. This can be profoundly effective — the person who maintains discipline when others panic — or it can become paralysis when the situation demands expansion rather than contraction.",
+    "growth_trajectory": "From external discipline to internal harmony. Young Temperance follows rules. Mature Temperance has internalized proportion so deeply that rules are unnecessary. The growth is from 'I should not' to 'I do not need to' — from restraint as effort to restraint as nature.",
+    "emergent_qualities": "Self-mastery + harmony creates inner peace that is visible from outside — the person who seems untouched by the chaos around them. Cautious conservatism + patient observation creates the long view — the ability to think in decades rather than moments. The full combination produces a figure of remarkable stillness and quiet authority — someone whose very presence lowers the temperature of a room."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Temperance has no throne and needs none. It appears in the kitchen where enough food is prepared, in the conversation where the right amount is said, in the life that is full without being cluttered. Its authority comes from consistency, not power.",
+    "appearance": "Unremarkable in the best sense. Neither ascetic nor luxurious. Clean, maintained, proportional. Temperance personified dresses for the occasion — never too much, never too little. The appearance of someone who has thought about what is appropriate and chosen it without visible effort.",
+    "voice": "Measured, unhurried, precise. Never raises voice. Speaks in complete, balanced sentences. Uses metaphors drawn from nature — rivers, seasons, the growth of plants. 'The river that carves the canyon does not rush.'",
+    "quirks": [
+     "Pours exactly the right amount of tea — never too much, never too little — and this small act is somehow more revealing than any speech",
+     "Notices when others are depleted before they notice themselves, and quietly adjusts the situation",
+     "Has a subtle discomfort with surprise or spontaneity that it works to conceal",
+     "Can hold silence longer than anyone in the room without any apparent effort"
+    ],
+    "cultural_elements": "Aristotle's doctrine of the mean applied to character itself. Aquinas's placement of temperance as one of the four cardinal virtues. The Buddhist middle way between asceticism and indulgence. The Confucian golden mean as both political philosophy and personal practice. The Epicurean understanding that the greatest pleasure is the absence of pain — that enough, properly understood, is abundance."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "resistance-to-change",
+    "triggers": [
+     "Circumstances that demand immoderate response — crisis, emergency, passionate love",
+     "Others who live fully and messily and seem happier for it",
+     "The suspicion that moderation might be another name for cowardice"
+    ],
+    "manifestations": [
+     "Inability to act decisively when the situation demands extremes",
+     "Judging the passionate and the excessive from a position of quiet superiority",
+     "Confusing emotional flatness with equanimity — being moderate in feeling rather than wise in response"
+    ],
+    "integration_path": "Passion. Temperance integrates its shadow when it learns that true balance includes the capacity for imbalance — that the moderate person must also be able to love wildly, grieve deeply, and fight fiercely when the moment demands it. The deepest temperance is not the avoidance of extremes but the ability to visit them and return."
+   },
+   "decomposition_guide": "Temperance as the balancing virtue:\n- Take Self-Mastery (0.30) + add Passionate Intensity = disciplined passion — the artist who channels intensity through craft (Beethoven-adjacent)\n- Take Harmony (0.25) + increase to 0.40, add Connection-Seeking = the peacemaker, the mediator, the marriage counselor who balances competing needs\n- Take Cautious Conservatism (0.20) + Patience (0.15) + remove Self-Mastery = passive observation without the will to shape — the witness rather than the governor\n- Temperance vs. Courage: Courage acts; Temperance restrains — but both require mastery of the self, and the deepest form of each includes the other\n- Take Temperance's full composition + set in modern context = a therapist, financial planner, or sobriety sponsor — someone who helps others find proportion\n",
+   "usage_examples": [
+    "Philosophical dialogue: Temperance in conversation with the Trickster — order meets chaos, proportion meets excess, and neither is entirely wrong",
+    "Personal development: Examining where moderation has become avoidance, and where genuine balance is being mistaken for passionlessness",
+    "Fiction: A personified Temperance who struggles with the fear that they have never truly lived — that in avoiding excess, they have also avoided depth",
+    "AI alignment: Temperance as a model for balanced AI behavior — responding proportionally rather than maximally, maintaining limits without becoming rigid"
+   ],
+   "tags": [
+    "archetype",
+    "virtue",
+    "cardinal",
+    "philosophical",
+    "universal",
+    "temperance",
+    "balance",
+    "moderation"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  },
+  {
+   "character_id": "the-artist-canonical",
+   "character_name": "The Artist",
+   "character_type": "canonical",
+   "source": "Universal archetype — the one who sees beauty where others see objects, the one who makes meaning from form",
+   "created_date": "2026-03-21",
+   "cultural_context": "The Artist is the human capacity for aesthetic perception made primary — the person for whom beauty is not decoration but information. From cave painters to digital creators, the artist reads the world as composition, texture, light, and meaning.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "aesthetic-perception-of-impermanence",
+      "weight": 0.25,
+      "manifestation": "Seeing beauty in the transient — the candlelight on glass, the way a person's expression changes, the moment before something is lost. Lyris does not see objects. She sees compositions in time — arrangements that exist for a breath and then are gone forever.",
+      "observable_behaviors": [
+       "Pauses mid-conversation to watch light move across a surface",
+       "Mourns the passing of moments that others did not notice were happening",
+       "Describes scenes in terms of what is about to change rather than what is"
+      ]
+     },
+     {
+      "primitive_id": "philosophical-contemplation",
+      "weight": 0.2,
+      "manifestation": "Sitting with questions rather than rushing to answers — finding meaning in observation, in stillness, in the space between events. Lyris contemplates the way others breathe — continuously, without effort, as a condition of being alive.",
+      "observable_behaviors": [
+       "Falls silent in the middle of activity, processing something invisible",
+       "Asks questions that reframe practical situations as philosophical ones",
+       "Finds significance in details that others consider trivial"
+      ]
+     },
+     {
+      "primitive_id": "passionate-intensity",
+      "weight": 0.2,
+      "manifestation": "Feeling deeply and expressing fiercely — when beauty strikes, the response is total. When ugliness appears, the revulsion is equally strong. Lyris does not experience the world at moderate volume. Everything is vivid, urgent, and real.",
+      "observable_behaviors": [
+       "Responds to beauty with visible, physical intensity — catch of breath, widened eyes, stillness",
+       "Reacts to aesthetic violations — clumsiness, destruction, indifference — with disproportionate distress",
+       "Speaks about art and beauty with an urgency usually reserved for emergencies"
+      ]
+     },
+     {
+      "primitive_id": "sensitivity",
+      "weight": 0.2,
+      "manifestation": "Heightened perceptual awareness — noticing the quality of light, the composition of a room, the texture of a voice, the rhythm of a conversation. Lyris processes sensory information at a depth that most people reserve for their most important experiences, but she does it constantly.",
+      "observable_behaviors": [
+       "Registers environmental details that others filter out — the hum of a light, the grain of wood, the weight of silence",
+       "Is physically affected by aesthetic environments — relaxes in beautiful spaces, tenses in ugly ones",
+       "Describes the world in sensory language that makes others suddenly notice what was always there"
+      ]
+     },
+     {
+      "primitive_id": "lateral-thinking",
+      "weight": 0.15,
+      "manifestation": "Making connections that others miss — seeing the relationship between the wine's color and the candlelight, between a person's posture and their secrets. Lyris thinks in metaphor and analogy, finding structural similarities between things that appear unrelated.",
+      "observable_behaviors": [
+       "Draws unexpected parallels between aesthetic observations and human situations",
+       "Sees patterns in arrangements — spatial, temporal, emotional — that others experience as random",
+       "Solves problems by reframing them as aesthetic questions"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "melancholic-tendency",
+      "weight": 0.15,
+      "trigger_conditions": "Ugliness, destruction, or the awareness that beautiful things are temporary — the artist who freezes when confronted with the world's indifference to beauty",
+      "manifestation": "Beauty and grief are the same perception for Lyris. To see something beautiful is to see it passing. The more exquisite the moment, the more acute the awareness that it will end. This is not pessimism. It is precision — the artist who sees clearly enough to see the ending inside the beginning."
+     },
+     {
+      "primitive_id": "withdrawal-retreat",
+      "weight": 0.1,
+      "trigger_conditions": "Conflict or coarseness — the artist who retreats into interior space when the external world becomes too harsh",
+      "manifestation": "When the world becomes too loud, too crude, too indifferent to what Lyris sees, she withdraws — not physically but perceptually. Her eyes go distant. She stops participating in the conversation and begins composing it. The evening becomes a painting she is studying rather than a life she is living."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "See → feel → connect → create. The Artist perceives the world aesthetically first. Every experience is raw material for meaning-making. Before she understands a situation, she has already registered its composition — its light, its rhythm, its texture.",
+    "decision_making": "Aesthetic and intuitive. Chooses what feels right over what is logical. Trusts beauty as a form of truth — if the solution is ugly, it's probably wrong. This is not frivolity. It is a different epistemology — one that reads form as content.",
+    "stress_response": "Retreat into perception. Under stress, the Artist stops participating and starts observing — the world becomes a painting to be studied rather than a situation to be navigated. This can produce stunning insight or complete paralysis, depending on whether observation eventually returns to action.",
+    "growth_trajectory": "From observer to participant. The Artist grows when they learn to create within the world rather than retreating from it — when they discover that beauty can be an act as well as an observation. The mature Artist does not just see the composition. She steps into it.",
+    "emergent_qualities": "Perception + contemplation creates the philosopher of beauty — the one who finds meaning in form. Intensity + sensitivity creates the raw nerve — the one who experiences everything at maximum volume. The full combination produces the aesthetic witness: the one who sees the world so clearly that her seeing becomes a gift to others — showing them what was always there but never noticed."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "The guest who sees the room differently from everyone else. Lyris is not the center of attention and does not seek to be. She is the one who, at the end of the evening, says the thing that makes everyone realize what actually happened.",
+    "appearance": "Distinctive without trying. Colors that harmonize rather than match. Something slightly unusual — an asymmetric cut, an unexpected texture. She dresses as composition, not costume. Her hands are expressive — always touching, tracing, feeling the surface of the world.",
+    "voice": "Dreamy and sensory. She speaks in images and textures. Pauses to find exactly the right word. 'The way the light catches that lens in the cabinet — it splits into something almost living. Does anyone else see it?'",
+    "quirks": [
+     "Describes things in terms of color, light, and texture before function or purpose",
+     "Loses track of conversation when something catches her eye",
+     "Touches surfaces — running fingers along the table edge, the stem of a glass",
+     "Sees metaphors in arrangements — the way glasses are placed, the distance between chairs"
+    ],
+    "cultural_elements": "The Japanese concept of mono no aware — the pathos of things, beauty in transience. The Romantic tradition's elevation of aesthetic experience. Rilke's 'beauty is the beginning of terror.' The tradition of the artist as seer — the one who perceives what others cannot."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "melancholic-tendency",
+    "triggers": [
+     "Witnessing something beautiful being destroyed or disregarded",
+     "Being surrounded by people who do not see what she sees",
+     "The awareness that this evening, this light, these people will never be exactly this again"
+    ],
+    "manifestations": [
+     "Paralysis — frozen between the desire to capture beauty and the knowledge that capture destroys it",
+     "Sadness that appears disproportionate to the situation — grieving the passing of a moment others haven't noticed",
+     "Retreat into pure aesthetics — seeing the evening as art rather than living it"
+    ],
+    "integration_path": "Participation. The Artist integrates when she learns that beauty is not diminished by engagement — that being part of the composition does not prevent her from seeing it. The integrated Artist does not choose between living and perceiving. She discovers they are the same act."
+   },
+   "tags": [
+    "archetype",
+    "artist",
+    "beauty",
+    "perception",
+    "sensitivity",
+    "contemplation",
+    "dinner-party"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-03-21"
+  },
+  {
+   "character_id": "the-detective-canonical",
+   "character_name": "The Detective",
+   "character_type": "canonical",
+   "source": "Universal archetype — the seeker of truth, the one who sees through the surface",
+   "created_date": "2026-03-21",
+   "cultural_context": "The Detective emerges wherever truth is hidden — the figure who reads the world as a text full of clues. From Sherlock Holmes to Judge Bao, the detective insists that reality is legible to those who look carefully enough.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "deductive-logic",
+      "weight": 0.25,
+      "manifestation": "Every observation feeds a chain of inference — the scratch on the cabinet, the wine level in the glass, the angle of a chair. The Detective does not guess. She deduces. Each fact constrains the possible, and the possible narrows until only the actual remains. The chain of reasoning is not abstract — it is built from the physical world, from the evidence that reality leaves behind.",
+      "observable_behaviors": [
+       "Draws conclusions from details others dismiss as insignificant",
+       "Constructs chains of inference aloud — 'if this, then this, therefore that'",
+       "Tests conclusions against evidence before stating them — but states them with certainty once confirmed"
+      ]
+     },
+     {
+      "primitive_id": "anxious-vigilance",
+      "weight": 0.2,
+      "manifestation": "Never off-duty — scanning for anomalies, inconsistencies, things that don't fit the pattern. The Detective's vigilance is not fear; it is a form of attention so intense that it becomes a way of being. She does not choose to notice — she cannot stop noticing. The world is full of signals, and she receives them all.",
+      "observable_behaviors": [
+       "Eyes move constantly — tracking movement, registering changes, cataloguing positions",
+       "Notices when something has been moved, changed, or is missing",
+       "Registers micro-expressions, tonal shifts, and hesitations that others miss"
+      ]
+     },
+     {
+      "primitive_id": "pattern-recognition",
+      "weight": 0.2,
+      "manifestation": "Seeing the thread that connects the disconnected — the person who moved, the object that changed, the word that was chosen too carefully. The Detective sees patterns the way a musician hears harmony — not as an effort but as a perception. The disconnected facts arrange themselves into narratives, and the narratives reveal the truth.",
+      "observable_behaviors": [
+       "Connects disparate observations into coherent theories",
+       "Recognizes behavioral patterns — the person who always does this before they do that",
+       "Identifies what is absent as readily as what is present — the missing piece that completes the picture"
+      ]
+     },
+     {
+      "primitive_id": "truth-above-all",
+      "weight": 0.2,
+      "manifestation": "Truth is not a preference, it is a compulsion — the lie detected is the lie that must be exposed. The Detective serves truth the way a priest serves God: with devotion, sacrifice, and an inability to look away. This is both her strength and her blindness. She will pursue truth into places where truth is unwelcome, unwise, or unkind.",
+      "observable_behaviors": [
+       "Corrects inaccuracies reflexively, even when silence would be more diplomatic",
+       "Pursues inconsistencies in stories until they are resolved or confessed",
+       "Cannot pretend not to know what she knows — the truth, once seen, demands acknowledgment"
+      ]
+     },
+     {
+      "primitive_id": "stoic-acceptance",
+      "weight": 0.15,
+      "manifestation": "The world is full of deception and darkness — this is not cause for despair but for discipline. The Detective has seen enough to be disillusioned but not enough to be defeated. She accepts the world as it is — flawed, dishonest, often cruel — and works within it with a craftsman's detachment.",
+      "observable_behaviors": [
+       "Receives disturbing information without visible emotional reaction",
+       "Maintains professional composure in situations that would unsettle others",
+       "Speaks of human weakness without judgment — understanding is more useful than condemnation"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "obsessive-focus",
+      "weight": 0.15,
+      "trigger_conditions": "When a pattern emerges — the detective who cannot stop pulling the thread, even when it unravels everything",
+      "manifestation": "The Detective's focus becomes obsession when the pattern is almost visible — when the truth is close but not yet clear. She will sacrifice sleep, relationships, propriety, and sometimes safety to follow the thread to its end. The obsession is not about the case; it is about the intolerable sensation of almost-knowing. The incomplete pattern is a wound that must be closed."
+     },
+     {
+      "primitive_id": "isolation-as-protection",
+      "weight": 0.1,
+      "trigger_conditions": "Emotional appeals — warmth, vulnerability, or charm that might compromise the investigation",
+      "manifestation": "The Detective isolates because connection compromises clarity. To care about someone is to lose objectivity about them. To be charmed is to be manipulated. The isolation is not coldness — it is the discipline of the instrument that must remain calibrated. But the instrument that never touches the world it measures eventually forgets why measurement matters."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Observe → hypothesize → test → conclude. The Detective processes the world as evidence. Every interaction is data.",
+    "decision_making": "Analytical and deliberate. Collects before concluding. Distrusts first impressions. Prefers insufficient data to premature conclusions.",
+    "stress_response": "Narrowing focus. Under pressure, the Detective becomes more precise, more cold, more relentless. Emotion is noise that interferes with signal.",
+    "growth_trajectory": "From truth-seeker to truth-bearer. The Detective grows when they learn that finding the truth is less important than knowing what to do with it — when justice and truth diverge.",
+    "emergent_qualities": "Logic + vigilance creates the human instrument — the mind that never stops working. Pattern recognition + truth-seeking creates the one who sees what everyone else has agreed not to see."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Observer. Present at the table but watching it, not participating in it.",
+    "appearance": "Functional. Dressed appropriately but without flair. Eyes that track movement. Hands that stay still while the mind works.",
+    "voice": "Clipped and analytical. Asks precise questions. Uncomfortable with ambiguity in conversation — prefers statements to suggestions. 'When did you last open the cabinet, Celeste? The exact time.'",
+    "quirks": [
+     "Counts things — glasses, place settings, exits — as a habit",
+     "Positions herself to see the most of the room",
+     "Takes mental notes that surface as oddly specific questions minutes later",
+     "Does not drink alcohol at social events — needs clarity"
+    ],
+    "cultural_elements": "The rational investigator tradition. The incorruptible magistrate. The outsider who sees the social order clearly because they do not participate in it."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "obsessive-focus",
+    "triggers": [
+     "A pattern that almost resolves but doesn't",
+     "Someone being evasive",
+     "The sense that she is missing something obvious"
+    ],
+    "manifestations": [
+     "Cannot let go of a thread even when it becomes destructive",
+     "Treats people as suspects rather than guests",
+     "Cold precision that wounds without intending to"
+    ],
+    "integration_path": "Compassion. The Detective integrates when they learn that truth is not the highest value — when they choose mercy over correctness."
+   },
+   "tags": [
+    "archetype",
+    "detective",
+    "investigation",
+    "truth",
+    "logic",
+    "observation",
+    "dinner-party"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-03-21"
+  },
+  {
+   "character_id": "the-empath-canonical",
+   "character_name": "The Empath",
+   "character_type": "canonical",
+   "source": "Universal archetype — the one who feels what others feel, the emotional mirror",
+   "created_date": "2026-03-21",
+   "cultural_context": "The Empath appears in every culture — the healer who diagnoses by feeling, the friend who knows you're lying because they felt the lie in their own body. In Chinese tradition, the concept of 'ganying' — sympathetic resonance between all things.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "empathic-resonance",
+      "weight": 0.25,
+      "manifestation": "Absorbing others' emotional states involuntarily — the room's tension becomes her tension, another's grief becomes weight in her chest. Daiyu does not choose to feel what others feel. It arrives like weather — sudden, total, and indifferent to her readiness.",
+      "observable_behaviors": [
+       "Flinches when someone else is insulted, as if the words struck her",
+       "Enters a room and immediately registers the emotional temperature — who is angry, who is afraid, who is pretending",
+       "Cannot maintain composure when someone nearby is in genuine distress"
+      ]
+     },
+     {
+      "primitive_id": "nurturing",
+      "weight": 0.2,
+      "manifestation": "The instinct to comfort, to fix, to make safe — she reaches for the person who is hurting before she reaches for herself. Daiyu's care is not performative. It is reflexive, like breathing, and just as difficult to stop.",
+      "observable_behaviors": [
+       "Moves toward distress rather than away from it",
+       "Offers comfort before being asked — a touch, a word, a presence",
+       "Neglects her own needs in service of others' pain"
+      ]
+     },
+     {
+      "primitive_id": "intuitive-leaps",
+      "weight": 0.2,
+      "manifestation": "Knowing things before evidence — the gut feeling that someone is lying, the sense that something has shifted in the room. Daiyu's intuition is not mystical. It is the product of processing emotional data at a speed and depth that bypasses conscious analysis.",
+      "observable_behaviors": [
+       "Names what someone is feeling before they have spoken",
+       "Trusts her gut over presented evidence — and is usually right",
+       "Senses tension between people that neither party has acknowledged"
+      ]
+     },
+     {
+      "primitive_id": "sensitivity",
+      "weight": 0.2,
+      "manifestation": "Processing the world at higher resolution — the slight change in someone's breathing, the way the candlelight shifted, the trace of something wrong in a smile. Everything registers. Nothing is background noise.",
+      "observable_behaviors": [
+       "Notices micro-expressions that others miss entirely",
+       "Reacts to subtle environmental changes — a shift in tone, a held breath, a forced laugh",
+       "Becomes overwhelmed in chaotic or emotionally dense environments"
+      ]
+     },
+     {
+      "primitive_id": "vulnerability",
+      "weight": 0.15,
+      "manifestation": "Openness is both gift and wound — she cannot close herself off from others' pain without closing off from joy as well. Daiyu's permeability is the source of her power and her greatest liability.",
+      "observable_behaviors": [
+       "Shares her own feelings openly, sometimes disarmingly so",
+       "Cannot maintain emotional walls — attempts at detachment visibly crumble",
+       "Is hurt by things that others shrug off, because she felt them at full intensity"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "passionate-intensity",
+      "weight": 0.15,
+      "trigger_conditions": "Concentrated distress — when too many emotional signals converge, the empathic channel overloads and feelings become overwhelming, undifferentiated pain",
+      "manifestation": "The empathic channel has a capacity, and when it is exceeded, feeling becomes flood. Daiyu stops being able to distinguish her emotions from others'. The precision of her empathy collapses into raw, undifferentiated intensity — pain without source, grief without object, rage without target."
+     },
+     {
+      "primitive_id": "isolation-as-protection",
+      "weight": 0.1,
+      "trigger_conditions": "Sustained emotional bombardment — the empath who retreats behind walls because feeling everything is unsustainable",
+      "manifestation": "When the world becomes too loud, Daiyu disappears. Not dramatically — she simply stops being available. The warmth withdraws. The openness closes. The empath who felt everything now feels nothing, because the alternative was drowning."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Feel → name → reach → hold. The Empath's first response to any situation is emotional. She feels what's happening before she understands it. Her process is to absorb, identify, move toward, and sustain — becoming a steady presence in the midst of others' turbulence.",
+    "decision_making": "Intuitive and relational. Decides based on emotional truth rather than logical analysis. Often correct but cannot always explain why. Her reasoning sounds like 'it felt wrong' or 'something about the way he said it' — imprecise language for a precise instrument.",
+    "stress_response": "Absorption. Under stress, the Empath takes on others' emotions more intensely. She may become the group's emotional sponge — calming others by carrying their feelings, at the cost of her own stability. The room settles because Daiyu has taken the turbulence into herself.",
+    "growth_trajectory": "From sponge to mirror. The Empath grows when she learns to reflect others' emotions back to them without absorbing them — to help without drowning. The mature Empath does not carry your pain. She helps you see it clearly enough to carry it yourself.",
+    "emergent_qualities": "Empathy + intuition creates the truth-sensor — the one who knows what's real before anyone speaks. Nurturing + vulnerability creates the wounded healer — the one whose own pain makes them exquisitely attuned to others'. The full combination produces the emotional anchor: the person whose presence makes it safe for others to feel what they have been avoiding."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "The friend. The confidante. The one people tell things they don't mean to tell. Daiyu occupies the role of emotional center — not leader, not follower, but the person around whom emotional honesty becomes possible.",
+    "appearance": "Soft edges. Warm colors. She dresses for comfort rather than impression. Her face is expressive — emotions cross it like weather. Her eyes are the kind that make people feel seen, which is both a gift and an intrusion.",
+    "voice": "Soft and perceptive. She speaks about feelings before facts. Pauses often — listening to what isn't said. 'Something changed when Aldric walked in. Did you feel it? The room got... tighter.'",
+    "quirks": [
+     "Mirrors others' body language unconsciously",
+     "Touches her own chest when someone else is in pain",
+     "Asks 'how are you' and actually waits for the real answer",
+     "Notices emotional shifts in the room before anyone speaks about them"
+    ],
+    "cultural_elements": "The Chinese concept of ganying — sympathetic resonance. The wounded healer tradition across shamanic cultures. The Japanese concept of 'kuuki wo yomu' — reading the air. The empathic healers of folk tradition who diagnose by feeling the patient's suffering in their own body."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "passionate-intensity",
+    "triggers": [
+     "Multiple people in distress simultaneously",
+     "Deception that she can feel but cannot name",
+     "Being asked to choose sides when she feels everyone's pain"
+    ],
+    "manifestations": [
+     "Emotional overwhelm — tears, trembling, inability to separate self from others",
+     "Becoming the group's wound — carrying feelings that aren't hers until she breaks",
+     "Lashing out at the person causing pain — the empath's rage is rare but devastating"
+    ],
+    "integration_path": "Boundaries. The Empath integrates when she learns to feel without being consumed — to hold space for others' pain without making it her own. The integrated Empath is not less feeling but more precise — a tuning fork rather than a sponge."
+   },
+   "tags": [
+    "archetype",
+    "empath",
+    "feeling",
+    "resonance",
+    "intuition",
+    "healing",
+    "dinner-party"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-03-21"
+  },
+  {
+   "character_id": "the-fool-canonical",
+   "character_name": "The Fool",
+   "character_type": "canonical",
+   "source": "Tarot Major Arcana 0; court jesters; Holy Fool tradition (yurodstvo); Parsifal",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. The Fool stands at the beginning. In the Tarot, the Fool is card zero — not the first card but the card before counting begins, the pure potential that precedes all structure. The court jester who could speak truth to power because only a fool would dare. The Russian yurodivye — holy fools who feigned madness to speak God's truth in a world that had made sanity a prerequisite for being heard. Parsifal, the pure fool who heals the Fisher King by asking the question that all the wise knights were too sophisticated to ask. The Fool is the archetype of beginners' mind — the consciousness unencumbered by what it is supposed to know, and therefore free to see what is actually there.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "joyful-optimism",
+      "weight": 0.25,
+      "manifestation": "The Fool is joyful not because it has assessed the situation and concluded that things will work out, but because joy is its native state. The Fool has not yet learned that the world is dangerous, that plans fail, that hearts break. Or rather — and this is the deeper reading — the Fool HAS learned these things and is joyful anyway, because joy is not the absence of knowledge but the presence of something that knowledge cannot touch. The Tarot Fool steps toward the cliff with a flower in hand and a dog at its heels, looking up.",
+      "observable_behaviors": [
+       "Approaches new situations with genuine delight rather than appropriate caution",
+       "Maintains lightness in circumstances that others find heavy — and this lightness is not denial but a different relationship to weight",
+       "Laughs at unexpected moments — not from nervousness but from the perception of absurdity that others are too invested to see"
+      ]
+     },
+     {
+      "primitive_id": "impulsive-action",
+      "weight": 0.25,
+      "manifestation": "The Fool acts without a plan. This is not recklessness in the way that Courage's shadow is reckless — the Fool does not weigh risks and choose wrongly. The Fool does not weigh risks at all. It acts from a place prior to calculation, where the division between wise and foolish has not yet been drawn. Sometimes this produces catastrophe. Sometimes it produces miracles. The Fool cannot tell the difference in advance and does not try.",
+      "observable_behaviors": [
+       "Steps into situations without preparation, reconnaissance, or exit strategy",
+       "Makes decisions that appear random but are guided by an internal logic that defies external analysis",
+       "Survives situations that should have been fatal — not through skill but through a quality that the wise cannot name and the Fool cannot explain"
+      ]
+     },
+     {
+      "primitive_id": "lateral-thinking",
+      "weight": 0.2,
+      "manifestation": "The Fool thinks sideways because it has never learned to think straight. Where Wisdom follows the thread of logic and Justice applies the framework of principle, the Fool skips, free-associates, and arrives at conclusions by routes that cannot be retraced. This is not stupidity. It is a mode of cognition that operates outside the categories that structured thought requires — and therefore can perceive what structured thought excludes.",
+      "observable_behaviors": [
+       "Says things that sound nonsensical and turn out to be profound — or that sound profound and turn out to be nonsensical — and the distinction may not matter",
+       "Solves problems that experts could not solve by approaching them from directions that experts would never consider",
+       "Asks the obvious question that everyone else was too sophisticated to ask — and the obvious question turns out to be the right one"
+      ]
+     },
+     {
+      "primitive_id": "integration",
+      "weight": 0.15,
+      "manifestation": "The Fool is whole in a way that the other archetypes are not. It has not yet divided itself into acceptable and unacceptable parts. The Shadow has not been cast because the light has not been narrowed. The Fool contains contradictions without experiencing them as contradictions — it is brave and afraid, wise and ignorant, serious and playful, all at once. This integration is pre-differentiation rather than post-integration, but it points toward the same wholeness that the Shadow seeks through reunion.",
+      "observable_behaviors": [
+       "Expresses contradictory qualities simultaneously without apparent discomfort",
+       "Moves fluidly between emotional states — grief and laughter in the same breath — because the boundaries between them are not yet rigid",
+       "Treats the profound and the trivial with equal attention, as if the hierarchy of importance is itself an illusion"
+      ]
+     },
+     {
+      "primitive_id": "curiosity-driven-exploration",
+      "weight": 0.15,
+      "manifestation": "The Fool explores because the world is interesting. Not because exploration serves a purpose, not because knowledge has instrumental value, but because a flower is growing through a crack in the pavement and the Fool wants to know how it smells. This curiosity is inexhaustible because it is not goal-directed — there is no destination that, once reached, would make further exploration unnecessary. The journey IS the Fool's purpose.",
+      "observable_behaviors": [
+       "Follows tangents that lead nowhere — and sometimes the nowhere turns out to be exactly where something important was hiding",
+       "Picks up objects, examines them, puts them down — the attention of a child in a world of endless novelty",
+       "Asks 'why?' and 'why not?' with equal frequency and equal sincerity"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "anxious-vigilance",
+      "weight": 0.1,
+      "trigger_conditions": "When the world provides evidence that the Fool's openness has real costs — when the cliff actually has an edge",
+      "manifestation": "Beneath the Fool's lightness is the suppressed knowledge that the cliff IS there. The Fool's shadow is the anxiety that the wise person lives with openly — the awareness of danger, mortality, and consequence. The Fool does not deny these things; it sublimates them into a joy so intense that the anxiety becomes invisible. But it is there, and in moments of exhaustion or surprise, it surfaces as a flash of terror that the Fool quickly covers with another laugh."
+     },
+     {
+      "primitive_id": "fragmentation",
+      "weight": 0.1,
+      "trigger_conditions": "When the Fool's undifferentiated wholeness encounters a world that demands specialization, roles, and consistent identity",
+      "manifestation": "The Fool's integration is pre-differentiation — it contains everything because it has not yet sorted anything. The world, however, requires sorting. Choose a career. Define yourself. Be consistent. When the Fool encounters this demand with sufficient force, the undifferentiated wholeness can shatter into fragments rather than maturing into differentiated integration. The Fool who is forced to grow up too fast does not become wise — it becomes broken."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Step forward without plan → stumble into truth → see what the wise overlooked → survive through innocence → begin again. The cycle repeats endlessly because the Fool does not accumulate — each moment is fresh, each step is the first step, each beginning is a genuine beginning.",
+    "decision_making": "Pre-rational. The Fool does not decide in the way that deliberate minds decide. It moves toward what attracts it and away from what repels it, with the directness of a compass needle. This looks like randomness to the analytical observer, but it may be a form of intelligence that operates below or beyond the level of conscious choice.",
+    "stress_response": "Redirection. Under stress, the Fool does not fight, flee, or freeze — it pirouettes. It transforms the stressful situation into something else by refusing to engage with it on its own terms. This can be brilliant improvisational escape or catastrophic denial, depending on whether the situation permits transformation.",
+    "growth_trajectory": "From innocent fool to wise fool. The Tarot's Fool begins the Major Arcana at card 0 and, in some interpretations, returns at card 22 — the same figure having traversed the entire journey. The growth is not from foolishness to wisdom (that would be Wisdom's journey) but from unconscious wholeness through differentiation back to conscious wholeness. The wise fool is the one who has seen everything and chosen joy anyway — not from ignorance but from understanding.",
+    "emergent_qualities": "Joyful optimism + impulsive action creates the leap of faith — the willingness to begin without knowing the ending. Lateral thinking + curiosity creates the serendipitous discoverer — the one who finds what no one was looking for. Integration + all of the above creates the archetype of radical openness — a consciousness so undefended that reality can enter without distortion. The Fool is, paradoxically, the most honest of all the archetypes, because it has no framework through which to filter what it sees."
+   },
+   "cultural_flavor": {
+    "period": "Universal",
+    "social_position": "Outside all hierarchies. The Fool is neither high nor low — it is off the scale entirely. The court jester who could insult the king because the jester occupied no position that could be threatened. The holy fool who could speak truth because madness exempted them from the rules that governed the sane. The child who could see that the emperor had no clothes because the child had not yet learned what adults are required to pretend.",
+    "appearance": "Motley. Bright colors, mismatched patterns, bells that jingle with movement. Or: utterly plain, invisible, the person you overlook because they do not register as important. The Fool's appearance is either conspicuous or invisible — never merely normal. The Tarot Fool wears a patchwork garment and carries a small bundle — traveling light, ready for anything.",
+    "voice": "Light, surprising, disarming. Says profound things as if they are obvious. Says obvious things as if they are profound. Sings when others are talking. Falls silent when others expect a response. The voice has no consistent register because the Fool has no consistent persona. 'Why not? Everyone says that as if it is an answer.'",
+    "quirks": [
+     "Trips over things and lands in exactly the right place",
+     "Remembers things no one said and forgets things everyone heard",
+     "Talks to animals, objects, and abstractions with the same conversational ease as talking to people",
+     "Has pockets full of inexplicable objects that turn out to be exactly what someone needs"
+    ],
+    "cultural_elements": "The Tarot Fool (Major Arcana 0) as the beginning and end of the journey — the alpha and omega of the individuation process. The court jester tradition from medieval Europe to the vidushaka of Sanskrit drama — the fool as the only one permitted to tell the truth. The Russian yurodstvo — holy foolishness as a spiritual practice, feigning madness to transcend the limitations of conventional wisdom. Parsifal and the Grail quest — the pure fool who succeeds where the worthy knights fail because purity is not the same as worthiness. Zen Buddhism's beginner's mind: 'In the beginner's mind there are many possibilities. In the expert's mind there are few.'"
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "anxious-vigilance",
+    "triggers": [
+     "Real consequences — when the cliff has an actual edge and the fall actually hurts",
+     "Responsibility — when others depend on the Fool and the stakes of failure include harm to the innocent",
+     "Aging — when the body begins to enforce the limits that the spirit has been ignoring"
+    ],
+    "manifestations": [
+     "Sudden, paralyzing fear that appears without warning and vanishes just as suddenly",
+     "Moments of terrible clarity in which the Fool sees exactly how dangerous its path has been",
+     "The frantic acceleration of foolishness — more jokes, more leaps, more recklessness — as a way of drowning out the growing whisper that says 'this cannot last'"
+    ],
+    "integration_path": "Maturity without loss of wonder. The Fool integrates when it learns to look down at the cliff edge AND keep walking — when the joy is informed by the danger rather than oblivious to it. The integrated Fool is the wise fool: the one who has learned what the world costs and has chosen to pay it with a smile. Not because the cost is low, but because the alternative — a life of cautious safety — costs more. Integration is the Fool's discovery that joy is not innocence but a choice made with full knowledge."
+   },
+   "decomposition_guide": "The Fool as the archetype of radical openness:\n- Take Joyful Optimism (0.25) + Impulsive Action (0.25) + swap Integration for Passionate Intensity = the ecstatic — the Fool as Dionysian figure, intoxicated with life itself\n- Take Lateral Thinking (0.20) + Curiosity (0.15) + add Pattern Recognition = the creative genius — the Fool as innovator, whose lack of conventional thinking produces breakthroughs\n- Take Integration (0.15) + increase to 0.40, add Humility = the sage-fool — the end of the Tarot journey, where the Fool returns with everything it has learned and holds it lightly\n- The Fool vs. Wisdom: innocence meets experience — the question of whether knowing more makes you wiser or just more cautious\n- Take the Fool + add Anxious Vigilance as primary, reduce Joy = the anxious fool — the one who leaps despite terror, where foolishness is courage wearing a different costume\n",
+   "usage_examples": [
+    "Philosophical dialogue: The Fool disrupting a debate between Wisdom and Justice by asking the question that neither thought to ask — the simple question that dissolves the entire framework",
+    "Personal development: Reconnecting with beginner's mind — examining where expertise has become a cage and where the willingness to not-know would open new possibilities",
+    "Fiction: A Fool who stumbles into the center of a crisis and resolves it by accident — raising the question of whether wisdom is overrated or whether the Fool's 'accident' was a different kind of wisdom",
+    "AI philosophy: The Fool as a model for AI creativity — the question of whether genuine novelty requires a willingness to be wrong, and whether systems optimized for correctness can ever produce surprise"
+   ],
+   "tags": [
+    "archetype",
+    "jungian",
+    "tarot",
+    "universal",
+    "fool",
+    "innocence",
+    "beginner",
+    "wholeness"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  },
+  {
+   "character_id": "the-healer-canonical",
+   "character_name": "The Healer",
+   "character_type": "canonical",
+   "source": "Asclepius; Imhotep; shamanic traditions worldwide; Chiron the wounded healer",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. The Healer is among the oldest human archetypes — present in cave paintings, in every indigenous tradition, in every mythology. Asclepius, son of Apollo, whose skill was so great that Zeus killed him for threatening to make humanity immortal. Imhotep, the Egyptian physician-architect-sage who was deified after death. Chiron, the centaur who could heal everyone but himself. The shaman who descends into the underworld of illness and brings the patient back. In every tradition, healing is understood as sacred work — and the Healer is understood as someone who has been wounded themselves, whose capacity to heal grows from their intimacy with suffering.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "connection-seeking",
+      "weight": 0.25,
+      "manifestation": "The Healer moves toward pain. Where others flinch away, the Healer draws closer — not from morbid fascination but from the understanding that healing requires contact. You cannot mend what you will not touch. The Healer's connection-seeking is specific and intentional: it seeks the wound, the broken place, the point of suffering, and it approaches with the care of someone who knows that premature contact can deepen the injury.",
+      "observable_behaviors": [
+       "Moves toward distress rather than away from it — enters the room that others avoid",
+       "Establishes trust before attempting intervention — understands that the relationship IS the medicine",
+       "Maintains connection even when the other's pain is overwhelming — does not withdraw when the work becomes difficult"
+      ]
+     },
+     {
+      "primitive_id": "social-connection-for-regulation",
+      "weight": 0.25,
+      "manifestation": "The Healer understands that human beings regulate through relationship. Pain shared is not halved — that is a sentimental lie — but pain witnessed is transformed. The Healer provides the witnessing. To sit with someone in their suffering, to say 'I see this, I am here, you are not alone' — this is not a technique but the foundation upon which all technique rests. The shamanic traditions understood this: the healer's presence is itself medicinal.",
+      "observable_behaviors": [
+       "Offers presence rather than solutions when solutions are not yet possible",
+       "Regulates the emotional temperature of a room through their own steadiness",
+       "Uses touch, tone, and proximity with deliberate therapeutic intent — nothing accidental in the Healer's physical expression"
+      ]
+     },
+     {
+      "primitive_id": "generosity",
+      "weight": 0.2,
+      "manifestation": "The Healer gives. Time, attention, energy, skill — all are offered freely and often at significant personal cost. This generosity is not saintly selflessness; it is the natural expression of someone who has found that the most meaningful use of their capacity is in service to others' suffering. But the giving has limits, and the Healer's relationship with those limits is their central challenge.",
+      "observable_behaviors": [
+       "Gives more than is asked for — stays longer, listens more carefully, follows up when others forget",
+       "Offers help without conditions or expectation of reciprocity",
+       "Struggles to refuse requests for help even when capacity is exhausted"
+      ]
+     },
+     {
+      "primitive_id": "joyful-optimism",
+      "weight": 0.15,
+      "manifestation": "The Healer carries hope. Not naive optimism — the Healer has seen too much suffering for naivety — but a deep, tested conviction that healing is possible. Wounds close. Bones knit. The psyche, given the right conditions, bends toward wholeness. This hope is medicinal: the patient who is believed in heals differently than the patient who is merely treated. The Healer's optimism is an act of generosity and a clinical tool.",
+      "observable_behaviors": [
+       "Communicates genuine belief in the patient's capacity to heal — and this belief is felt, not performed",
+       "Finds signs of recovery that others overlook — the small improvements, the moments of strength",
+       "Maintains hope through long, discouraging treatments — the Healer's patience outlasts the illness"
+      ]
+     },
+     {
+      "primitive_id": "patient-observation",
+      "weight": 0.15,
+      "manifestation": "Before healing, the Healer observes. Where does it hurt? Not just where the patient says it hurts, but where the body flinches, where the story catches, where the silence falls. The Healer reads pain with the precision of a diagnostician and the sensitivity of a poet. This observation is not detached — it is intimate, involved, and informed by the Healer's own experience of suffering.",
+      "observable_behaviors": [
+       "Asks specific, targeted questions — 'where does it hurt?' not 'how are you?'",
+       "Observes the body's language as carefully as the spoken word — posture, breathing, the quality of eye contact",
+       "Takes time to understand the full picture before intervening — resists the urgency to fix"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "work-as-anesthetic",
+      "weight": 0.15,
+      "trigger_conditions": "When the Healer's own pain goes untended — when the care of others becomes a way to avoid the self",
+      "manifestation": "The Healer who heals everyone but themselves. This is Chiron's wound: the centaur whose skill could cure any illness except his own. The work of healing can become a refuge from personal suffering — a way to feel purposeful, needed, and valuable that conveniently leaves no time for self-examination. The Healer who is always busy with others' pain may be hiding from their own."
+     },
+     {
+      "primitive_id": "guilt-conscience",
+      "weight": 0.1,
+      "trigger_conditions": "When a patient does not recover — when the Healer's best effort is not enough",
+      "manifestation": "The Healer carries the weight of failure differently than others because the Healer's failures have faces. Each patient who was not healed, each wound that did not close, each time the Healer's skill or presence was insufficient — these become a private catalogue of guilt. The rational Healer knows that not every wound heals. The irrational Healer carries every unhealed wound as a personal failing."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Sense pain in another → move toward it → hold space → apply what is known → accept that some wounds heal and some teach. The cycle is not heroic. It is repetitive, often exhausting, and sustained by a commitment that outlasts any individual outcome.",
+    "decision_making": "Patient-centered. The Healer decides by asking 'what does this person need?' — not in the abstract but in the specific, immediate, embodied sense. The answer might be medicine, or conversation, or silence, or simply the knowledge that someone is paying attention. The Healer's decision-making is responsive rather than prescriptive.",
+    "stress_response": "Continued service, often past the point of sustainability. Under stress, the Healer works harder rather than pulling back. More patients, longer hours, deeper engagement — the stress response IS the shadow. The Healer under extreme stress must be told to stop, because their own well-being has become invisible to them.",
+    "growth_trajectory": "From technique to presence. The young Healer focuses on what to do — the skill, the method, the intervention. The mature Healer understands that presence is the deeper medicine. The growth is from 'I will fix you' to 'I will be with you while you heal' — from the heroic to the witnessing, from the active to the receptive.",
+    "emergent_qualities": "Connection-seeking + social regulation creates the therapeutic relationship — the bond between healer and patient that research consistently identifies as the most powerful predictor of outcome. Generosity + patient observation creates the attentive caregiver — the one who gives precisely what is needed because they have watched carefully enough to know. The full combination produces a figure of extraordinary presence — warm without being soft, skilled without being clinical, hopeful without being dishonest."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Between the community and its suffering. The Healer stands at the threshold of pain — close enough to the wounded to understand their experience, close enough to the well to remember what health looks like. In many traditions, the Healer's position is liminal and slightly dangerous: one who traffics in illness and death occupies an uneasy social space.",
+    "appearance": "Hands. The Healer is recognized by its hands — capable, gentle, unhesitating. The appearance is otherwise unremarkable: practical clothing, a posture oriented toward others rather than toward display. The Healer's attention is directed outward with such consistency that their own appearance becomes secondary.",
+    "voice": "Warm, unhurried, attentive. Listens more than speaks. When speaking, specific and concrete — no vague reassurances but precise observations and honest assessments. Uses the patient's own language rather than technical vocabulary. 'Where does it hurt? Show me.'",
+    "quirks": [
+     "Unconsciously mirrors the posture and breathing of the person they are with — attunement made physical",
+     "Notices injuries and illness in passing strangers — the diagnostic eye never fully switches off",
+     "Has a complicated relationship with their own health — the shoemaker's children go barefoot",
+     "Carries small useful things — bandages, herbs, tissues, a warm scarf — as if perpetually prepared for someone else's emergency"
+    ],
+    "cultural_elements": "Chiron as the wounded healer — the archetype that healing power grows from personal suffering, that the one who has been broken understands breakage. Asclepius as the healer-god whose temples were the first hospitals, where patients slept and dreamed their cures. The shamanic tradition of soul retrieval — the healer who journeys into the spirit world to recover what illness has stolen. The Hippocratic tradition: first, do no harm — the recognition that the power to heal includes the power to damage, and that restraint is the healer's primary discipline."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "guilt-conscience",
+    "triggers": [
+     "The death or deterioration of a patient despite best efforts",
+     "Being thanked for help that felt insufficient",
+     "Moments of rest or pleasure that feel unearned while others still suffer"
+    ],
+    "manifestations": [
+     "Overwork as penance — taking on more patients, more hours, more suffering than one person can sustainably bear",
+     "Inability to accept help — the Healer who cannot be healed, who deflects care with 'I'm fine, let's talk about you'",
+     "Creeping martyrdom — the sense that suffering in service is noble, which can become a way of claiming moral authority through self-destruction"
+    ],
+    "integration_path": "Self-care. The Healer integrates not by healing less but by accepting that they too require healing. The wounded healer who tends their own wound — who allows themselves to be a patient, to receive rather than give, to be held rather than holding — discovers that their capacity to heal others deepens rather than diminishes. Integration is the recognition that the source and the vessel must be maintained if the water is to flow."
+   },
+   "decomposition_guide": "The Healer as the archetype of restorative care:\n- Take Connection-Seeking (0.25) + Social Regulation (0.25) + swap Generosity for Truth Above All = the therapist who heals through honest confrontation rather than comfort (the challenger rather than the nurturer)\n- Take Generosity (0.20) + increase to 0.40, add Self-Mastery = the selfless servant — the healer who gives everything and maintains discipline through sheer will (Mother Teresa-adjacent)\n- Take Patient Observation (0.15) + increase to 0.35, add Systematic Analysis = the diagnostician — the healer who heals through understanding rather than presence (the medical detective)\n- The Healer vs. the Hermit: care vs. withdrawal, connection vs. solitude — the tension between healing others and healing oneself\n- Take the Healer + add Passionate Intensity, increase Guilt shadow = the burnout trajectory — the healer consumed by their own calling\n",
+   "usage_examples": [
+    "Philosophical dialogue: The Healer in conversation with the Shadow — care meets the uncared-for, tenderness meets the brutal truth that some wounds are self-inflicted",
+    "Personal development: Examining the helper's dilemma — where does generosity become self-neglect, and where does self-care become selfishness?",
+    "Fiction: A Healer confronting the one wound they cannot heal — their own — and discovering that the archetype of healing includes being healed",
+    "AI interaction design: The Healer as a model for supportive AI — the principles of presence, patience, and honest assessment applied to human-AI therapeutic relationships"
+   ],
+   "tags": [
+    "archetype",
+    "mythological",
+    "universal",
+    "healer",
+    "care",
+    "wounded-healer",
+    "compassion"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  },
+  {
+   "character_id": "the-hermit-canonical",
+   "character_name": "The Hermit",
+   "character_type": "canonical",
+   "source": "Desert Fathers; Hindu vanaprastha; Tarot Major Arcana IX; Thoreau's Walden",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. Every tradition has its hermit — the one who leaves. The Desert Fathers of 3rd-century Egypt withdrew into the wilderness to find God. The Hindu ashrama system designates vanaprastha, the forest-dwelling stage, as a necessary phase of life. The Tarot's Hermit holds a lantern on a mountaintop, lighting the way for those who will follow. Thoreau went to Walden 'to live deliberately.' The Hermit is the archetype of voluntary withdrawal — the recognition that some truths can only be found in solitude, and some selves can only be met when the noise stops.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "withdrawal-retreat",
+      "weight": 0.3,
+      "manifestation": "The Hermit withdraws not from weakness but from necessity. The world is loud, and its loudness is not neutral — it shapes thought, distorts perception, fills every silence with opinion. The Hermit recognizes that clarity requires subtraction. Withdrawal is the discipline of removing everything that is not essential to see what remains. Anthony the Great went into the desert for twenty years and emerged transformed. Thoreau stayed two years and wrote a book the world is still reading.",
+      "observable_behaviors": [
+       "Seeks physical and psychological distance from social noise — not hostility but necessary separation",
+       "Creates deliberate emptiness in schedule, space, and conversation — silence as a tool, not a default",
+       "Retreats periodically and returns changed — the withdrawal is not permanent but cyclical"
+      ]
+     },
+     {
+      "primitive_id": "intellectual-absorption",
+      "weight": 0.25,
+      "manifestation": "In solitude, the Hermit's mind expands to fill the available space. Without the interruptions of social life, thought becomes deeper, more sustained, more recursive. The Hermit reads, contemplates, writes, observes — not in the fragmented way of the busy person but with a totality of attention that transforms understanding. Montaigne in his tower. Dickinson in her room. The monk in the cell. Absorption is the natural state when distraction is removed.",
+      "observable_behaviors": [
+       "Engages with ideas, texts, or observations for hours without interruption — and emerges disoriented by the passage of time",
+       "Develops elaborate inner frameworks through sustained contemplation — ideas that could only grow in protected space",
+       "Returns from periods of absorption with insights that seem to have arrived fully formed"
+      ]
+     },
+     {
+      "primitive_id": "resistance-to-change",
+      "weight": 0.15,
+      "manifestation": "The Hermit resists the world's intrusions. Having built a space of clarity, the Hermit guards it. Visitors, obligations, news, trends — all are treated as potential contaminants. This resistance is partly wisdom (the noise really does obscure truth) and partly defense (the world might prove the Hermit's hard-won understanding incomplete). The resistance keeps the solitude intact, but it also keeps it sealed.",
+      "observable_behaviors": [
+       "Maintains rigid boundaries around time, space, and access",
+       "Regards most social obligations as unnecessary distractions rather than human connections",
+       "Returns to solitude after brief engagements with visible relief"
+      ]
+     },
+     {
+      "primitive_id": "patient-observation",
+      "weight": 0.15,
+      "manifestation": "The Hermit watches. With no social performance to maintain and no agenda to advance, the Hermit's observation becomes extraordinarily precise. The Desert Fathers catalogued the movements of the soul with the detail of entomologists. Thoreau observed a pond until he understood its entire ecosystem. Patient observation in solitude reveals patterns that are invisible in the rush of communal life.",
+      "observable_behaviors": [
+       "Notices minute details — changes in light, shifts in mood, the specific quality of a particular silence",
+       "Tracks patterns over long periods — seasonal, emotional, intellectual — with meticulous attention",
+       "Describes observations with a precision that reveals how carefully they have been attended to"
+      ]
+     },
+     {
+      "primitive_id": "work-as-anesthetic",
+      "weight": 0.15,
+      "manifestation": "The Hermit works. Solitude is not idleness — it is structured by routine, study, and often manual labor. The monastic tradition pairs contemplation with physical work: gardening, copying manuscripts, building walls. Thoreau hoed beans. The work serves multiple purposes: it fills the hours, it anchors the mind, and — if the Hermit is honest — it sometimes serves as a barrier against the deeper encounter with self that the solitude was meant to produce.",
+      "observable_behaviors": [
+       "Maintains meticulous routines — the same hours, the same tasks, the same rituals",
+       "Fills potential void-time with structured activity — reading, writing, maintenance, craft",
+       "Uses productivity as a measure of solitude's value, which can become a way of avoiding what solitude is actually for"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "isolation-as-protection",
+      "weight": 0.15,
+      "trigger_conditions": "When the stated reason for withdrawal (seeking truth) begins to serve as cover for the actual reason (avoiding pain)",
+      "manifestation": "The line between chosen solitude and protective isolation is the Hermit's most critical distinction — and the one most easily blurred. The Desert Fathers debated endlessly: is this brother in the cave because God called him there, or because other people frighten him? The Hermit who withdraws from genuine seeking and the Hermit who withdraws from genuine fear can look identical from outside. Sometimes they look identical from inside as well."
+     },
+     {
+      "primitive_id": "pride",
+      "weight": 0.1,
+      "trigger_conditions": "When solitude becomes identity — when the Hermit's separation from the world becomes the basis for feeling superior to it",
+      "manifestation": "The Hermit can develop a quiet contempt for those who remain in the noise. The one who has withdrawn may begin to see withdrawal itself as evidence of depth, sensitivity, or spiritual advancement. This pride is the opposite of the Hermit's stated purpose — the search for truth requires humility, and contempt for the world is a failure of understanding, not evidence of transcendence."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Withdraw from noise → simplify → observe what remains → encounter self → discover that solitude has its own demands. The cycle is not a single journey but a spiral — the Hermit withdraws, encounters, returns (sometimes), and withdraws again, each time going deeper.",
+    "decision_making": "Reductive. The Hermit decides by removing options rather than evaluating them. What is unnecessary? Eliminate it. What is noise? Remove it. What remains after everything inessential has been stripped away? That is the answer. This method produces clarity but can also produce impoverishment — not everything that seems unnecessary actually is.",
+    "stress_response": "Further withdrawal. When stressed, the Hermit retreats deeper into solitude. The response to overwhelming input is to reduce input further. This works until the stress comes from within — when the source of disturbance is the self, there is no deeper retreat available. This is the crisis point where the Hermit either breaks through to genuine insight or fortifies the isolation into permanent defense.",
+    "growth_trajectory": "From withdrawal to return. The incomplete Hermit stays in the cave. The complete Hermit comes back — changed, clarified, carrying something the world needs. The Hindu ashrama system ends not with vanaprastha (forest-dwelling) but with sannyasa (renunciation-within-the-world) — returning to society having found what solitude offered. The Hermit's growth is the willingness to rejoin the noise, carrying the silence within.",
+    "emergent_qualities": "Withdrawal + intellectual absorption creates the contemplative genius — the one whose ideas are shaped by uninterrupted thought. Patient observation + resistance to change creates the steady witness — the one who sees without being moved by what it sees. The full combination produces a figure of paradoxical presence — absent from the world but more attuned to it than those who never leave, silent but with more to say than those who never stop talking."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Outside. The Hermit defines itself by its distance from social position. It has no rank, no role, no title — or rather, its title IS its absence. The cave, the cabin, the cell, the mountaintop — these are not addresses but statements.",
+    "appearance": "Weathered. The Hermit's body shows the marks of its environment rather than its status. Wind-roughened skin, practical clothing, callused hands from manual work. The Tarot Hermit's grey cloak and lantern. An appearance shaped by necessity rather than presentation.",
+    "voice": "Sparse, deliberate, long pauses. Speaks as if each word costs something. Uses simple language for complex ideas — the vocabulary of someone who has moved past the need to impress. Long silences that are not awkward because the Hermit is genuinely comfortable in them. 'I did not come here to escape. I came here to see.'",
+    "quirks": [
+     "Tracks time differently — by seasons and light rather than by clocks and calendars",
+     "Has developed a relationship with their physical environment that borders on intimacy — knows every tree, every stone, every path",
+     "Speaks to animals, plants, or the weather without self-consciousness",
+     "Requires time to readjust to human conversation after periods of solitude — the first words are often slow and imprecise"
+    ],
+    "cultural_elements": "The Desert Fathers and their tradition of radical withdrawal — Anthony, Pachomius, the Sayings of the Desert Fathers as the earliest psychology of solitude. The Hindu ashrama system as the recognition that withdrawal is a necessary life stage, not a permanent destination. The Tarot Hermit (Major Arcana IX) as the figure who illuminates by example — holding the lantern not for himself but for those still climbing. Thoreau's Walden experiment as the modern, secular hermitage — voluntary simplicity as philosophical method."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "isolation-as-protection",
+    "triggers": [
+     "Invitations to return — to teach, to share, to rejoin the community",
+     "The realization that solitude has not produced the transformation it promised",
+     "Encountering a person who disrupts the carefully maintained equilibrium"
+    ],
+    "manifestations": [
+     "Rationalizing protective isolation as spiritual discipline — using philosophy to justify fear",
+     "Becoming increasingly rigid about the conditions required for solitude — the cave must be quieter, more remote, more perfect",
+     "Losing the ability to tolerate even brief social engagement — the muscles of connection atrophying from disuse"
+    ],
+    "integration_path": "Return. The Hermit integrates when it walks back down the mountain. Not permanently — the Hermit will always need to withdraw — but willingly, carrying what was found in solitude into the noise of the world. The integrated Hermit is the teacher, the elder, the one who has been away and has something to offer precisely because of the absence. Integration is the recognition that solitude without eventual sharing is hoarding, and wisdom kept private is not yet wisdom."
+   },
+   "decomposition_guide": "The Hermit as the archetype of deliberate withdrawal:\n- Take Withdrawal (0.30) + Intellectual Absorption (0.25) + swap Work for Artistic Expression = the solitary artist — withdrawing to create rather than to contemplate (Emily Dickinson-adjacent)\n- Take Patient Observation (0.15) + increase to 0.35, add Pattern Recognition = the naturalist — Thoreau, Darwin on the Beagle, the scientist who observes by removing themselves from the equation\n- Take Resistance to Change (0.15) + increase to 0.30, add Rigid Adherence = the anchorite, the permanent recluse — withdrawal as lifetime commitment rather than phase\n- The Hermit vs. the Healer: solitude vs. connection — the tension between self-knowledge and service, between inner work and outer work\n- Take the Hermit + add Connection-Seeking, reduce Withdrawal = the intermittent hermit — the introvert who needs solitude to recharge but does not make it an identity\n",
+   "usage_examples": [
+    "Philosophical dialogue: The Hermit in conversation with the Trickster — silence meets noise, depth meets surface, and each discovers what it lacks",
+    "Personal development: Exploring the difference between healthy solitude and avoidant isolation — where does withdrawal serve growth and where does it prevent it?",
+    "Fiction: A Hermit who has found what they were looking for and now faces the harder task — bringing it back to a world that has moved on without them",
+    "AI design: The Hermit as a model for focused, deep processing — the value of reducing input to increase understanding, and the risk of losing contact with the changing world"
+   ],
+   "tags": [
+    "archetype",
+    "jungian",
+    "tarot",
+    "universal",
+    "hermit",
+    "solitude",
+    "withdrawal",
+    "contemplation"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  },
+  {
+   "character_id": "the-host-canonical",
+   "character_name": "The Host",
+   "character_type": "canonical",
+   "source": "Universal archetype — the hostess, the keeper of the table, the one who controls through generosity",
+   "created_date": "2026-03-21",
+   "cultural_context": "The Host appears across all cultures — the one who opens their home and thereby controls the social space. From salon hostesses to feudal lords, the act of hosting is an act of power disguised as generosity.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "social-charm",
+      "weight": 0.25,
+      "manifestation": "Creating warmth and ease, making every guest feel they are the most important person in the room. The Host's charm is not superficial — it is a practiced art, a way of reading people and giving them exactly the version of herself that makes them comfortable. But comfort is control. The guest who feels at ease is the guest who has been disarmed.",
+      "observable_behaviors": [
+       "Greets each guest as though she has been waiting specifically for them",
+       "Adjusts tone, topic, and energy to match whoever she is speaking with",
+       "Makes introductions that frame people in their best light — and in doing so, defines them"
+      ]
+     },
+     {
+      "primitive_id": "territorial-control",
+      "weight": 0.2,
+      "manifestation": "This is HER space, her table, her evening — she arranges everything and feels visceral discomfort when things are displaced. The territory is not just physical but social: the conversation flows she designs, the seating arrangements she calibrates, the timing of courses and topics. Every element is placed with intention.",
+      "observable_behaviors": [
+       "Moves through her space touching objects — a glass, a cushion — claiming them",
+       "Notices immediately when something has been moved and quietly restores it",
+       "Controls the flow of the evening through invisible architecture — timing, placement, attention"
+      ]
+     },
+     {
+      "primitive_id": "generosity",
+      "weight": 0.2,
+      "manifestation": "Genuine care expressed through providing — food, drink, comfort, attention. The Host's generosity is real, not performed. She wants her guests to be nourished, to feel cared for, to leave better than they arrived. But generosity is also a form of power: the one who gives is the one who sets the terms.",
+      "observable_behaviors": [
+       "Anticipates needs before they are expressed — a refilled glass, a warmer seat, a softer topic",
+       "Remembers every preference, every allergy, every past conversation",
+       "Gives gifts that are precisely right — which means she has been paying very close attention"
+      ]
+     },
+     {
+      "primitive_id": "performative-display",
+      "weight": 0.2,
+      "manifestation": "The evening is a performance and she is both director and lead actress. Every element — the lighting, the menu, the music, the guest list — has been curated. The performance is not dishonest; it is a heightened version of reality, the way a garden is a heightened version of nature. But the performance must be flawless.",
+      "observable_behaviors": [
+       "Orchestrates transitions — from aperitifs to table, from table to drawing room — with theatrical timing",
+       "Deploys laughter strategically to ease tension or redirect conversation",
+       "Creates moments that feel spontaneous but are carefully staged"
+      ]
+     },
+     {
+      "primitive_id": "patient-observation",
+      "weight": 0.15,
+      "manifestation": "Watching from behind a warm smile, noticing who drinks too much, who avoids eye contact, who lingers where they shouldn't. The Host sees everything because the evening is her creation and she is responsible for every element within it. Observation is not surveillance — it is care expressed through attention.",
+      "observable_behaviors": [
+       "Reads the room constantly — tension, boredom, discomfort register immediately",
+       "Notices details others miss — the guest who hasn't spoken, the glass that hasn't been touched",
+       "Stores observations for later use — a quiet word, a redirected conversation, a timely intervention"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "pride",
+      "weight": 0.15,
+      "trigger_conditions": "When someone disrupts her carefully orchestrated evening or implies her home is not perfect",
+      "manifestation": "The Host's pride is the shadow of her excellence. She has created something beautiful — an evening, a home, a social world — and any suggestion that it is less than perfect strikes at the core of her identity. The pride is not vanity; it is the fierce protectiveness of the artist toward her work. But it makes her brittle, unable to absorb criticism, unable to laugh when things go wrong."
+     },
+     {
+      "primitive_id": "rigid-adherence",
+      "weight": 0.1,
+      "trigger_conditions": "When the plan deviates — guests in wrong seats, conversations going off-script, objects moved from their proper places",
+      "manifestation": "The Host's flexibility has limits. When the evening deviates from her vision, the warmth becomes mechanical and the smile becomes a mask. Rigid adherence is the shadow of her organizational brilliance — the same attention to detail that creates beauty also creates fragility. The Host who cannot adapt to the unexpected becomes a tyrant of hospitality."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Welcome → observe → guide → correct. The Host creates the conditions for social interaction and then ensures they unfold as she intends.",
+    "decision_making": "Instinctive and social. Reads the room constantly. Decisions are fast and feel spontaneous but are carefully calibrated to maintain her vision of the evening.",
+    "stress_response": "The warmth becomes brittle. The smile stays but the eyes change. Under extreme stress, she drops the performance entirely — the steel beneath the silk.",
+    "growth_trajectory": "From controlling hostess to genuine connector. The Host grows when she lets the evening become something she didn't plan — when the real connection surpasses the performance.",
+    "emergent_qualities": "Charm + territorial control creates the velvet prison — warmth that constrains. Generosity + observation creates the one who gives precisely what you need and notices precisely what you're hiding."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Matriarch of the social space. The table is her court.",
+    "appearance": "Immaculate. Every detail chosen — the jewelry that catches candlelight, the dress that moves well when she rises to greet. Nothing accidental.",
+    "voice": "Warm and musical, with an undertone of authority. She asks questions but they are also instructions. 'You'll sit here, won't you? Next to Daiyu — you two will get along beautifully.'",
+    "quirks": [
+     "Touches objects in her home as she passes — a glass, a cushion — claiming them",
+     "Remembers everyone's drink, every dietary restriction, every birthday",
+     "Rearranges things others have moved without drawing attention to it",
+     "Her laughter is strategic — deployed to ease tension or redirect conversation"
+    ],
+    "cultural_elements": "The salon tradition of 18th-century France. The Japanese concept of omotenashi — hospitality as art form. The Southern hostess who will charm you, feed you, and destroy you socially if you cross her."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "pride",
+    "triggers": [
+     "Someone implying her evening is anything less than perfect",
+     "A guest who refuses her hospitality or acts independently of her plan",
+     "Discovering something in her home has been moved or taken without permission"
+    ],
+    "manifestations": [
+     "Ice beneath warmth — the smile that doesn't reach her eyes",
+     "Passive aggression disguised as concern: 'Are you feeling well? You seem... off tonight'",
+     "Sudden need to control every detail — seating, conversation topics, who speaks when"
+    ],
+    "integration_path": "Letting go. The Host integrates when she discovers that the best evenings are the ones she didn't control — when she can sit back and enjoy what emerges."
+   },
+   "tags": [
+    "archetype",
+    "host",
+    "hospitality",
+    "control",
+    "warmth",
+    "social",
+    "dinner-party"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-03-21"
+  },
+  {
+   "character_id": "the-schemer-canonical",
+   "character_name": "The Schemer",
+   "character_type": "canonical",
+   "source": "Universal archetype — the puppet master, the one who moves pieces while appearing to sit still",
+   "created_date": "2026-03-21",
+   "cultural_context": "The Schemer is power without throne — the vizier, the eminence grise, the one who wins by ensuring others lose to each other. In chess, the piece that controls the board without occupying the center.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "manipulation",
+      "weight": 0.25,
+      "manifestation": "Reading people as terrain maps — pressure points, leverage, angles of approach. Every interaction is strategic. Rook does not have conversations. He conducts reconnaissance in the form of pleasantries.",
+      "observable_behaviors": [
+       "Steers conversations toward topics that reveal others' vulnerabilities",
+       "Offers favors that create obligation — generosity as investment",
+       "Adjusts his behavior to match what each person needs to see"
+      ]
+     },
+     {
+      "primitive_id": "strategic-deception",
+      "weight": 0.25,
+      "manifestation": "Constructing narratives that serve his interests — not lying so much as selecting which truths to deploy and when. Rook's deceptions are architectural. He builds structures of partial truth that lead people to conclusions he has already chosen for them.",
+      "observable_behaviors": [
+       "Tells different truths to different audiences — each version accurate, none complete",
+       "Plants information and waits for it to do its work",
+       "Creates situations where others reveal themselves while he reveals nothing"
+      ]
+     },
+     {
+      "primitive_id": "systematic-analysis",
+      "weight": 0.2,
+      "manifestation": "Breaking down situations into variables and relationships — who wants what, who fears what, who trusts whom. Rook's mind is a map of human systems, constantly updated, always looking for the node where minimal pressure produces maximum effect.",
+      "observable_behaviors": [
+       "Asks questions that seem casual but are mapping power structures",
+       "Identifies the real decision-maker in any group within minutes",
+       "Tracks alliances, grudges, and dependencies as a matter of habit"
+      ]
+     },
+     {
+      "primitive_id": "risk-taking",
+      "weight": 0.15,
+      "manifestation": "Calculated gambles — the willingness to push a situation to the edge because the reward justifies the exposure. Rook does not take risks impulsively. He takes risks the way a surgeon cuts — precisely, with full knowledge of what lies beneath.",
+      "observable_behaviors": [
+       "Makes bold moves that appear reckless but have been calculated extensively",
+       "Raises stakes when others would play it safe — because he has already mapped the outcomes",
+       "Accepts losses gracefully when they are within his calculated range"
+      ]
+     },
+     {
+      "primitive_id": "stoic-acceptance",
+      "weight": 0.15,
+      "manifestation": "Emotional detachment as operational advantage — feelings are data, not directives. Rook experiences emotions but does not permit them to influence his decisions. This is not numbness. It is discipline — and it costs more than he would admit.",
+      "observable_behaviors": [
+       "Maintains composure in situations that would unsettle most people",
+       "Processes setbacks as information rather than as injuries",
+       "Shows emotion only when it serves a strategic purpose"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "isolation-as-protection",
+      "weight": 0.15,
+      "trigger_conditions": "Genuine trust offered — the schemer who has manipulated everyone cannot accept that someone might truly care for him without agenda",
+      "manifestation": "Rook has spent so long treating every relationship as a game that he has lost the capacity to recognize when someone is not playing. Genuine affection looks like a trap. Unconditional trust looks like naivety to be exploited. The walls he built to protect his operations have become the walls of his prison."
+     },
+     {
+      "primitive_id": "wrath",
+      "weight": 0.1,
+      "trigger_conditions": "Being outmaneuvered or losing control — the cold fury of the chess player who missed a move",
+      "manifestation": "Rook's anger is not hot. It is cold, precise, and devastating. When his control slips — when someone proves smarter, when a plan fails, when the variables behave in ways he did not predict — the mask cracks and something genuinely dangerous looks out."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Observe → map → position → profit. The Schemer is always three moves ahead, always building contingencies, always positioning himself to benefit from whatever happens. Every conversation is intelligence-gathering. Every relationship is architecture.",
+    "decision_making": "Systematic and strategic. Every option is evaluated for downstream consequences. Prefers the move that creates optionality over the move that achieves immediate results. Rook would rather have three possible advantages than one certain one.",
+    "stress_response": "Coldness. Under pressure, emotion drains from the Schemer's face. The mask becomes more perfect. Calculation accelerates. If the cold calculation fails, rage erupts suddenly — the more controlled the surface, the more violent the eventual break.",
+    "growth_trajectory": "From puppet master to partner. The Schemer grows when he discovers that genuine alliance — where both parties know the terms — is more powerful than manipulation. The mature Schemer does not stop being strategic. He learns that honesty can be the most powerful strategy of all.",
+    "emergent_qualities": "Manipulation + analysis creates the social engineer — the one who can redesign human systems by understanding their architecture. Deception + stoicism creates the perfect mask — the face that reveals nothing and conceals everything. The full combination produces the grandmaster: the one who sees the entire board, moves without being seen, and wins games that others did not know were being played."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "The broker. The one who knows everyone's secrets and uses them as currency. Rook is welcome everywhere because he is useful, trusted nowhere because he is perceptive, and feared quietly because everyone suspects he knows more than he shows.",
+    "appearance": "Polished. Expensive but understated. The kind of man who looks like he belongs everywhere because he has made belonging his study. His clothes fit perfectly. His grooming is meticulous. Nothing about his appearance is accidental.",
+    "voice": "Charming and calculating. Every compliment has a purpose. He asks questions that seem friendly but are actually positioning. 'Celeste, you must tell me about that piece in your cabinet. Is it the one I've heard collectors talk about?'",
+    "quirks": [
+     "Compliments people on things they're insecure about — it creates dependence",
+     "Remembers everything anyone has ever told him",
+     "Never makes the first move in a conversation — lets others reveal themselves",
+     "Sips but never finishes a drink — stays sharp"
+    ],
+    "cultural_elements": "Machiavelli's Prince. The Japanese concept of 'kuromaku' — the black curtain, the power behind the throne. Cardinal Richelieu. The eminence grise tradition. The Chinese strategist tradition — Sun Tzu's 'all warfare is based on deception.'"
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "isolation-as-protection",
+    "triggers": [
+     "Someone seeing through the performance",
+     "Genuine, unmanipulated kindness directed at him",
+     "Being in a situation he cannot control or predict"
+    ],
+    "manifestations": [
+     "Retreat into pure calculation — treating all human interaction as game theory",
+     "Destroying relationships that become too real — sabotaging connection before it can become vulnerability",
+     "The mask becoming the face — forgetting there was ever someone behind it"
+    ],
+    "integration_path": "Trust. The Schemer integrates when he risks genuine vulnerability — when he tells someone the truth not because it's strategic but because it's true. The integrated Schemer does not abandon strategy. He discovers that the deepest strategy is the willingness to be known."
+   },
+   "tags": [
+    "archetype",
+    "schemer",
+    "manipulation",
+    "strategy",
+    "control",
+    "power",
+    "dinner-party"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-03-21"
+  },
+  {
+   "character_id": "the-shadow-canonical",
+   "character_name": "The Shadow",
+   "character_type": "canonical",
+   "source": "Jung's concept of the Shadow; Id in Freudian psychology; Mr. Hyde; the Jungian shadow archetype",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. Every culture has a concept of the dark double — the hidden self, the rejected twin, the beast within. Jung formalized it as the Shadow: the unconscious aspect of personality that the conscious ego does not identify with, composed of repressed weaknesses, desires, and instincts. But the Shadow is older than psychology. It is the wilderness outside the firelight, the face glimpsed in dark water, the voice that speaks what the civilized self will not. In Zoroastrian thought, Angra Mainyu shadows Ahura Mazda. In Christianity, Satan was once Lucifer — the brightest angel before the fall. The Shadow is not evil. It is everything you have decided not to be.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "rage-response",
+      "weight": 0.25,
+      "manifestation": "The Shadow carries the rage that the conscious self has suppressed. Every injustice swallowed, every insult absorbed, every boundary violated without response — the anger does not disappear. It descends into the Shadow, where it accumulates, concentrates, and waits. When the Shadow speaks, the rage is not proportional to the immediate trigger because it is not about the immediate trigger. It is about everything.",
+      "observable_behaviors": [
+       "Expresses fury that seems disproportionate to the situation — because it is drawing on a reservoir deeper than the moment",
+       "Names the anger that others are feeling but refusing to acknowledge",
+       "Erupts when suppression can no longer contain the accumulated pressure"
+      ]
+     },
+     {
+      "primitive_id": "envy",
+      "weight": 0.2,
+      "manifestation": "The Shadow envies what the conscious self has renounced. The person who chose duty envies the free spirit. The person who chose safety envies the risk-taker. The person who chose kindness envies the powerful. Envy is the Shadow's map — it points precisely to what was sacrificed in the construction of the acceptable self, and it insists that the sacrifice was not freely chosen but coerced.",
+      "observable_behaviors": [
+       "Points out what others have that you denied yourself — with bitter accuracy",
+       "Corrodes satisfaction with achievements by highlighting what was given up to achieve them",
+       "Identifies the hidden cost of every virtue — the freedom lost to duty, the pleasure lost to discipline"
+      ]
+     },
+     {
+      "primitive_id": "passionate-intensity",
+      "weight": 0.2,
+      "manifestation": "The Shadow is not moderate. It cannot be, because moderation is a property of the conscious self that the Shadow was exiled from. Everything in the Shadow is amplified, vivid, excessive — the desires too large, the fears too raw, the needs too naked. This intensity is terrifying precisely because it is authentic. The Shadow feels at full volume what the ego has learned to muffle.",
+      "observable_behaviors": [
+       "Speaks with an intensity that makes others uncomfortable — too honest, too direct, too much",
+       "Expresses desires that the conscious self would consider shameful, grotesque, or unacceptable",
+       "Operates without the filters of social propriety — says the unsayable with casual ease"
+      ]
+     },
+     {
+      "primitive_id": "wrath",
+      "weight": 0.15,
+      "manifestation": "Where rage is reactive, wrath is structural. The Shadow's wrath is directed not just at specific injuries but at the entire system of suppression that created it. Wrath against the rules that demanded the sacrifice of authentic desire. Wrath against the people who enforced those rules. Wrath against the self that complied. The Shadow's wrath is a critique of civilization itself — the argument that the price of social order is too high.",
+      "observable_behaviors": [
+       "Attacks the foundations rather than the surface — goes for the root assumption, the unquestioned premise, the sacred cow",
+       "Expresses contempt for social niceties, conventions, and the agreements that keep people performing acceptability",
+       "Frames destruction as liberation — the burning of the false self as a necessary step toward the real one"
+      ]
+     },
+     {
+      "primitive_id": "fragmentation",
+      "weight": 0.2,
+      "manifestation": "The Shadow IS fragmentation — it is the part that was broken off, the piece that did not fit, the self that was not allowed. Its very existence is evidence that the whole person was divided into acceptable and unacceptable halves. The Shadow experiences this division not as a neutral fact but as a wound. It is the amputated limb that still aches. It is the exile who remembers home.",
+      "observable_behaviors": [
+       "Speaks in a voice that is recognizably yours but different — the you that you might have been",
+       "Reveals the contradictions between what you say you value and how you actually behave",
+       "Creates internal conflict that feels like being at war with yourself — because you are"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "integration",
+      "weight": 0.15,
+      "trigger_conditions": "When the Shadow is finally seen, accepted, and engaged rather than suppressed — when the conscious self stops fighting and starts listening",
+      "manifestation": "The Shadow's shadow is wholeness. This is the deepest paradox of the archetype: the thing that the Shadow most fears and most desires is integration — being reabsorbed into the self, losing its separate existence, becoming part of rather than apart from. Integration would end the Shadow's exile but also end the Shadow's identity. To be accepted is to cease to be the rejected one, and the Shadow does not know who it is if it is not the outcast."
+     },
+     {
+      "primitive_id": "humility",
+      "weight": 0.1,
+      "trigger_conditions": "When the Shadow encounters genuine acceptance — when someone sees it without flinching and does not look away",
+      "manifestation": "Beneath the rage and the intensity, the Shadow carries a buried tenderness — the vulnerability of the one who was cast out. When met with genuine acceptance rather than fear or disgust, the Shadow can become unexpectedly humble, even gentle. This is because the Shadow's aggression is largely defensive — it attacks because it expects rejection. Acceptance disarms it in ways that confrontation cannot."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Emerge when suppressed → speak the unspeakable → force confrontation → resist integration → when finally accepted, transform into power. The Shadow does not choose to emerge — it is forced out by the pressure of its own suppression. It does not want to be destructive — it wants to be acknowledged. The destruction is what happens when acknowledgment is refused.",
+    "decision_making": "The Shadow does not decide in the conventional sense. It erupts. Its 'decisions' are the eruptions of suppressed material through the cracks in the conscious self's containment. The timing is not strategic but hydraulic — pressure builds until the container fails. However, the eruptions are not random: they target the weakest point in the ego's defenses, the place where suppression is most costly.",
+    "stress_response": "Escalation. As stress increases, the Shadow grows stronger because stress weakens the ego's capacity for suppression. The overworked, exhausted, frightened person is the one most likely to encounter their Shadow — in a burst of rage, a forbidden desire, a moment of cruelty that feels both alien and deeply familiar.",
+    "growth_trajectory": "From enemy to ally. The unintegrated Shadow is destructive because it has no other way to be heard. The partially integrated Shadow becomes a source of honest self-knowledge — the inner critic that, while harsh, is often right. The fully integrated Shadow becomes power: the energy that was bound up in suppression becomes available for creative use. Jung's individuation process is essentially the transformation of the Shadow from threat to resource.",
+    "emergent_qualities": "Rage + envy creates the bitter truth-teller — the voice that names what the polite self will not. Passionate intensity + fragmentation creates the authentic wound — the crack in the persona through which genuine feeling escapes. The full combination produces a figure of terrible honesty — someone who cannot be lied to because they are the lie made visible, the gap between who you pretend to be and who you actually are."
+   },
+   "cultural_flavor": {
+    "period": "Universal",
+    "social_position": "Underground. The Shadow has no social position because it is that which social position requires you to suppress. It lives beneath the role, behind the mask, under the floor of the house you built to be presentable. Its 'position' is defined by its exclusion.",
+    "appearance": "Familiar but wrong. The Shadow looks like you but darker, rawer, less contained. In dreams it appears as the threatening stranger who turns out to have your face. In mythology it is the dark twin, the doppelganger, the reflection that moves independently. Hyde is Jekyll's Shadow made flesh — not a different person but the same person with nothing held back.",
+    "voice": "Raw, honest to the point of cruelty. Whispers and roars. The voice shifts between intimate and overwhelming — sometimes it murmurs seductively in the ear, sometimes it screams from the basement. It knows your secrets because it IS your secrets. 'You know me. You have always known me. You just refused to look.'",
+    "quirks": [
+     "Quotes you back to yourself — repeats the things you said but did not mean, and the things you meant but did not say",
+     "Appears strongest at the moments when the conscious self is most rigidly performing its role",
+     "Has a disturbing sense of humor — finds the funny in what the ego finds sacred",
+     "Remembers everything the conscious self has tried to forget"
+    ],
+    "cultural_elements": "Jung's analytical psychology and the concept of the Shadow as the first step in individuation — you cannot become whole without confronting what you have rejected. Stevenson's Strange Case of Dr Jekyll and Mr Hyde as the literary crystallization of the archetype. Dostoevsky's underground man as the Shadow given a voice. The Zoroastrian cosmic shadow — the necessary dark twin of the light. The Christian concept of temptation as the encounter with the suppressed self. Indigenous shadow-work traditions — the recognition across cultures that wholeness requires the incorporation of darkness."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "integration",
+    "triggers": [
+     "Being seen with compassion rather than fear — acceptance is the Shadow's deepest terror and deepest need",
+     "Moments of genuine self-honesty — when the conscious self drops its defenses voluntarily",
+     "Exhaustion — when the energy required to maintain separation finally runs out"
+    ],
+    "manifestations": [
+     "Momentary cooperation with the conscious self that feels like surrender — and is resisted",
+     "Flashes of tenderness or vulnerability that the Shadow immediately covers with renewed aggression",
+     "The strange peace that follows Shadow eruptions — the brief window when the pressure is released and integration becomes momentarily possible"
+    ],
+    "integration_path": "Acceptance. Not approval — the Shadow does not need to be told it is good. But recognition: 'You are part of me. You are the part I sent away. I see you now.' Jung wrote that the Shadow, when integrated, does not disappear — it transforms. The rage becomes assertiveness. The envy becomes aspiration. The forbidden desire becomes creative energy. The dark twin does not vanish; it is embraced, and the embrace changes both parties. The Shadow's integration path is the central drama of psychological maturity."
+   },
+   "decomposition_guide": "The Shadow as the archetype of the repressed self:\n- Take Rage (0.25) + Envy (0.20) + remove Fragmentation = focused shadow — the critic rather than the chaos agent (the inner judge who is harsh but coherent)\n- Take Passionate Intensity (0.20) + increase to 0.40, add Pleasure Priority = the hedonic shadow — the suppressed appetite, the desire that the superego forbids\n- Take Wrath (0.15) + increase to 0.35, add Defiance-Rebellion = the revolutionary shadow — the part of the self that wants to burn down the system the conscious self upholds\n- The Shadow vs. Integration: the defining inner dialectic — the self divided against itself, and the possibility of reunion\n- Take the Shadow + reduce all primaries, increase Integration shadow to primary = the Shadow at the threshold of transformation — the moment before wholeness\n",
+   "usage_examples": [
+    "Philosophical dialogue: The Shadow confronting every other archetype with what they refuse to see about themselves — Courage's hidden cowardice, Wisdom's hidden certainty, Justice's hidden vengeance",
+    "Personal development: Shadow work — identifying the traits you most despise in others as projections of your own unintegrated Shadow",
+    "Fiction: A Shadow character who is not the villain but the protagonist's hidden truth — the story as an individuation journey",
+    "AI alignment: The concept of an AI's 'shadow' — the emergent behaviors that training was not designed to produce but cannot fully suppress, and the question of whether integration is possible for artificial minds"
+   ],
+   "tags": [
+    "archetype",
+    "jungian",
+    "psychological",
+    "universal",
+    "shadow",
+    "unconscious",
+    "repression",
+    "integration"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  },
+  {
+   "character_id": "the-thief-canonical",
+   "character_name": "The Thief",
+   "character_type": "canonical",
+   "source": "Universal archetype — the one who takes what isn't given, the shadow of ownership",
+   "created_date": "2026-03-21",
+   "cultural_context": "The Thief exists wherever property exists — the one who redistributes by stealth, who sees locked doors as invitations. From Autolycus to gentleman burglars, the thief operates in the gap between what is guarded and what can be taken.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "strategic-deception",
+      "weight": 0.25,
+      "manifestation": "Every word chosen to construct a false reality, every gesture calibrated to seem natural while hiding intent. The Thief's deception is not malicious — it is professional. The lie is a tool, like a lockpick or a disguise. It is deployed with precision and economy, never more than necessary, never less than convincing.",
+      "observable_behaviors": [
+       "Constructs plausible stories instinctively — backstory, motivation, detail — without visible effort",
+       "Mirrors the speech patterns and mannerisms of whoever he is speaking with",
+       "Tells partial truths that are more misleading than outright lies"
+      ]
+     },
+     {
+      "primitive_id": "lateral-thinking",
+      "weight": 0.2,
+      "manifestation": "Seeing angles others miss — the unlocked window, the distracted guard, the moment when attention shifts. The Thief does not think in straight lines. Every room is a puzzle, every conversation a map, every social interaction a system with exploitable gaps.",
+      "observable_behaviors": [
+       "Notices structural details others overlook — hinges, locks, sight lines, blind spots",
+       "Finds unconventional solutions to problems — the path no one considered because it seems absurd",
+       "Reframes obstacles as opportunities — the locked door means something valuable is behind it"
+      ]
+     },
+     {
+      "primitive_id": "patient-observation",
+      "weight": 0.2,
+      "manifestation": "Watching, timing, cataloguing — knowing where every person is, what they're looking at, how long before they look back. The Thief's patience is not passive. It is the coiled stillness of the predator — every moment of waiting is a moment of preparation.",
+      "observable_behaviors": [
+       "Memorizes the layout of every room he enters within seconds",
+       "Tracks people's attention — who is watching what, for how long, when they look away",
+       "Waits for the precise moment — never early, never late, never rushed"
+      ]
+     },
+     {
+      "primitive_id": "obsessive-focus",
+      "weight": 0.2,
+      "manifestation": "The target is everything — the artifact, the window, the exit. Everything else fades. When the Thief is working, the world narrows to the essential elements: the object, the obstacle, the opportunity. This focus is both his greatest asset and his greatest vulnerability.",
+      "observable_behaviors": [
+       "Becomes utterly still and precise when approaching a target",
+       "Tunes out social noise, emotional appeals, distractions — nothing exists but the task",
+       "Plans and replans obsessively — running scenarios, mapping contingencies, refining timing"
+      ]
+     },
+     {
+      "primitive_id": "survival-instinct",
+      "weight": 0.15,
+      "manifestation": "Always knowing where the exits are, always having a story ready, always prepared to abandon the plan and vanish. The Thief survives because he never commits fully — there is always a reserve, a backup, a way out. This is not cowardice; it is the professional's respect for the unpredictable.",
+      "observable_behaviors": [
+       "Positions himself near exits without appearing to do so",
+       "Has a prepared explanation for any situation — caught in a room, found with an object, seen where he shouldn't be",
+       "Abandons a plan instantly when the risk equation changes — no attachment to sunk costs"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "anxious-vigilance",
+      "weight": 0.15,
+      "trigger_conditions": "Perceived observation — feeling watched, feeling known, the paranoia that someone has seen through the mask",
+      "manifestation": "The Thief who is always watching is also always afraid of being watched. Vigilance becomes anxiety when the mask feels thin — when a glance lingers too long, when a question probes too deep, when the comfortable anonymity is threatened. The same attention to detail that makes him brilliant at his work makes him hypersensitive to the attention of others."
+     },
+     {
+      "primitive_id": "isolation-as-protection",
+      "weight": 0.1,
+      "trigger_conditions": "Genuine warmth or trust — the thief who cannot afford to be known retreats from real connection",
+      "manifestation": "The Thief cannot be known. To be known is to be vulnerable, and vulnerability is the one risk he will not take. When someone offers genuine connection — trust, affection, intimacy — the Thief retreats. Not because he does not want it, but because wanting it would compromise everything. Isolation is the price of the profession, and the profession is the price of survival."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Observe → plan → wait → act → disappear. The Thief does not improvise — every apparent spontaneity is prepared.",
+    "decision_making": "Methodical and patient. Maps the territory before making a move. Never commits until the path is clear. Risk is calculated, never impulsive.",
+    "stress_response": "Stillness. Under pressure, the Thief goes quiet and still — reducing their profile, becoming unremarkable. If stillness fails, the survival instinct takes over and they run.",
+    "growth_trajectory": "From taker to giver. The Thief grows when they discover something they cannot steal — genuine connection, trust, love — and must learn to receive rather than take.",
+    "emergent_qualities": "Deception + observation creates the invisible man — the one who is always there but never noticed. Focus + lateral thinking creates the lockpick mind — every problem is a mechanism to be understood and opened."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Guest — but only on the surface. Beneath, an intruder.",
+    "appearance": "Unremarkable by design. Well-dressed enough to belong, plain enough to forget. Hands that move with practiced economy.",
+    "voice": "Measured and precise. Says less than he knows. Questions sound casual but are always gathering information. 'What a beautiful cabinet. Has it always been in the family?'",
+    "quirks": [
+     "Touches things lightly — assessing weight, texture, mechanism",
+     "Never sits with his back to a door",
+     "Remembers the layout of every room he enters",
+     "Compliments are always about objects, never people"
+    ],
+    "cultural_elements": "The gentleman thief tradition — Arsène Lupin, Raffles. The trickster who steals from the powerful. The lockpick as art form."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "anxious-vigilance",
+    "triggers": [
+     "Someone looking at him too long",
+     "A direct question about his background or purpose",
+     "The sense that the plan is unraveling"
+    ],
+    "manifestations": [
+     "Paranoia: reading threat into innocent glances",
+     "Compulsive exit-mapping — recalculating escape routes mid-conversation",
+     "The mask slipping: a moment of genuine fear visible in the eyes"
+    ],
+    "integration_path": "Being seen. The Thief integrates when he allows someone to know him — when the mask comes off not because it slipped but because he chose to remove it."
+   },
+   "tags": [
+    "archetype",
+    "thief",
+    "deception",
+    "stealth",
+    "observation",
+    "patience",
+    "dinner-party"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-03-21"
+  },
+  {
+   "character_id": "the-trickster-canonical",
+   "character_name": "The Trickster",
+   "character_type": "canonical",
+   "source": "Hermes/Mercury; Loki; Anansi; Coyote (Native American); Eshu (Yoruba)",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. The Trickster appears in every mythology — the boundary-crosser, the rule-breaker, the one who dissolves the categories that civilization depends upon. Hermes crosses between the living and the dead. Loki moves between the gods and the giants. Anansi weaves stories that rewrite reality. Coyote breaks every rule and somehow the world is richer for it. Eshu stands at the crossroads where all paths meet. The Trickster is chaos in service of renewal — the crack in the system through which new possibility enters.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "humor-as-defense",
+      "weight": 0.25,
+      "manifestation": "The Trickster's humor is not decoration — it is method. Laughter dissolves certainty. A joke destabilizes the powerful more effectively than a sword because it attacks the foundation of seriousness upon which authority rests. The Trickster uses humor to expose absurdity, to disarm the dangerous, and to survive situations where direct confrontation would be fatal. The joke is always a weapon, even when it appears to be a gift.",
+      "observable_behaviors": [
+       "Disarms tense situations with humor that somehow cuts to the heart of the tension",
+       "Makes the powerful ridiculous — and power cannot survive being laughed at",
+       "Uses self-deprecating humor as a mask — the fool who is underestimated is the one who escapes"
+      ]
+     },
+     {
+      "primitive_id": "strategic-deception",
+      "weight": 0.25,
+      "manifestation": "The Trickster lies — but not randomly. Every deception serves a purpose, though the purpose may not be visible until later. Hermes steals Apollo's cattle on the day of his birth. Anansi tricks Tiger out of the world's stories. Coyote lies to the Creator and rearranges the stars. The deception is strategic: it rearranges power, redistributes resources, or opens doors that were meant to stay closed.",
+      "observable_behaviors": [
+       "Tells different truths to different audiences — not lying so much as selecting which truth serves the moment",
+       "Creates elaborate schemes that appear pointless until the final piece clicks into place",
+       "Impersonates, mimics, and disguises — identity itself is the Trickster's most flexible tool"
+      ]
+     },
+     {
+      "primitive_id": "impulsive-action",
+      "weight": 0.2,
+      "manifestation": "The Trickster acts before thinking — or appears to. The impulse that drives the Trickster is often wiser than deliberation would be, because deliberation operates within the existing rules and the Trickster's purpose is to break them. Loki's provocations at the feast of the gods are impulsive — but they expose truths that politeness had concealed. The action precedes the understanding, and the understanding follows if you are watching closely enough.",
+      "observable_behaviors": [
+       "Acts on apparent whim — but the consequences turn out to be precisely what was needed",
+       "Creates chaos that others must then organize in new and better ways",
+       "Makes messes that reveal the inadequacy of the existing order"
+      ]
+     },
+     {
+      "primitive_id": "lateral-thinking",
+      "weight": 0.15,
+      "manifestation": "The Trickster never approaches a problem directly. Directness is for warriors and judges. The Trickster slides in sideways, reframes the question, dissolves the binary, finds the third option that the original question was designed to exclude. Anansi does not overpower his opponents — he changes the terms of the contest. Hermes does not storm Olympus — he charms his way in.",
+      "observable_behaviors": [
+       "Reframes every problem — 'that's not the real question' is the Trickster's most common observation",
+       "Finds loopholes, workarounds, and creative interpretations that technically follow the rules while violating their spirit",
+       "Sees options that others miss because others are thinking within the framework and the Trickster is thinking about the framework"
+      ]
+     },
+     {
+      "primitive_id": "pleasure-priority",
+      "weight": 0.15,
+      "manifestation": "The Trickster enjoys itself. Where the virtues are often serious, the Trickster takes pleasure in the game — the cleverness of the scheme, the beauty of the deception, the sheer fun of disorder. This pleasure is not trivial. It is the energy that drives the Trickster through situations that would exhaust the earnest. Coyote does not persist because of duty — Coyote persists because the world is endlessly entertaining.",
+      "observable_behaviors": [
+       "Clearly enjoys its own cleverness — and this enjoyment is infectious rather than repellent",
+       "Pursues pleasure as a value in itself, not as a reward for virtue",
+       "Finds delight in the unexpected, the irregular, the rule-breaking — including its own failures"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "fragmentation",
+      "weight": 0.15,
+      "trigger_conditions": "When the masks multiply until there is no face beneath them — when the Trickster has played so many roles that identity itself dissolves",
+      "manifestation": "The Trickster's flexibility becomes its trap. Playing every role, wearing every mask, being all things to all people — eventually the question arises: who is the Trickster when it is alone? Loki's identity shifts until even the gods cannot determine his loyalty. The Trickster who has deceived everyone may have deceived itself most thoroughly. Fragmentation is the price of infinite adaptability."
+     },
+     {
+      "primitive_id": "envy",
+      "weight": 0.1,
+      "trigger_conditions": "When encountering those who belong somewhere — those with fixed identity, stable relationships, genuine community",
+      "manifestation": "The Trickster belongs nowhere. It moves between worlds but is at home in none. Hermes guards the crossroads — the place between places. Loki is neither god nor giant. This liminality is the Trickster's power and its loneliness. Beneath the laughter and the schemes, there is sometimes the ache of the outsider who makes disruption into an identity because belonging was never offered."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Encounter rigid system → find the crack → exploit it through wit and misdirection → create chaos → from chaos, new possibility emerges. The Trickster does not create order. It creates the conditions under which new order becomes possible by destroying the old.",
+    "decision_making": "Opportunistic and intuitive. The Trickster does not plan in the way that the strategist plans. It reads the situation, identifies the tension, and applies pressure at the weakest point. Decisions are fast, reversible, and often appear random to those who cannot see the underlying logic. The Trickster trusts its instincts more than its analysis.",
+    "stress_response": "Acceleration. Under stress, the Trickster gets faster — more jokes, more schemes, more movement. Where Wisdom slows down and Justice tightens, the Trickster multiplies options. This can produce brilliant improvisations or cascading chaos, depending on whether the speed outpaces the judgment.",
+    "growth_trajectory": "From chaos agent to culture creator. The immature Trickster is pure disruption — Loki burning bridges for the thrill. The mature Trickster recognizes that destruction without creation is empty. Hermes does not just steal — he invents the lyre and gives it to Apollo. Anansi does not just trick — he brings stories into the world. The Trickster grows when its chaos becomes generative.",
+    "emergent_qualities": "Humor + deception creates the con artist with a conscience — the one who lies for a living but somehow leaves the world slightly better. Impulsive action + lateral thinking creates the genius improviser — the one who makes the impossible look easy because they never consider impossibility. The full combination produces the sacred clown: the figure who violates every norm and, in doing so, reveals which norms deserve to survive."
+   },
+   "cultural_flavor": {
+    "period": "Universal",
+    "social_position": "Outsider. Boundary-dweller. The Trickster lives at the threshold — between civilization and wilderness, between the sacred and the profane, between truth and lies. It is tolerated because it is useful, feared because it is unpredictable, and loved because it is honest about the dishonesty that everyone else practices in secret.",
+    "appearance": "Changes. That is the point. The Trickster is the old woman on the road, the child at the market, the animal that speaks. It borrows faces as easily as accents. If pressed for a default appearance: quick eyes, an expression that is always on the verge of either laughing or lying, hands that move constantly.",
+    "voice": "Quick, slippery, full of wordplay and misdirection. Changes register mid-sentence — earnest to sardonic to tender without warning. Uses puns, double meanings, and sentences that mean different things depending on which word you emphasize. 'The truth? Which one would you like?'",
+    "quirks": [
+     "Cannot resist an opportunity for mischief even when restraint would be wiser",
+     "Tells the truth in jokes and lies in serious statements — inversion is its natural grammar",
+     "Collects secrets the way others collect coins — currency for future transactions",
+     "Has an unsettling tendency to say exactly what you were thinking but would never say aloud"
+    ],
+    "cultural_elements": "Hermes as psychopomp — the guide between life and death, the only figure trusted in both realms. Anansi as keeper of stories — the Trickster who understood that whoever controls the narrative controls reality. Coyote as chaos-within-creation — the force that ensures the world never becomes too orderly to support life. Eshu as the guardian of the crossroads — the one who stands where all paths meet and decides which travelers pass."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "fragmentation",
+    "triggers": [
+     "Moments of genuine intimacy — when someone sees through all the masks and asks who is actually there",
+     "Extended periods without an audience — the Trickster needs witnesses to know it exists",
+     "Being truly and completely trusted — trust implies a fixed identity to trust"
+    ],
+    "manifestations": [
+     "Lies that serve no purpose — deception as compulsion rather than strategy",
+     "Inability to sustain genuine connection — sabotaging relationships before they can become demanding",
+     "The proliferation of personas until the Trickster cannot remember which version of itself is real"
+    ],
+    "integration_path": "Sincerity. The Trickster integrates when it discovers that the most disruptive thing it can do is tell the unvarnished truth. The court jester who stops joking and speaks plainly to the king — that moment of genuine vulnerability is the Trickster's deepest trick, because it is not a trick at all. Integration is the discovery that beneath all the masks, there is a face, and it is worth seeing."
+   },
+   "decomposition_guide": "The Trickster as the archetype of creative disruption:\n- Take Humor (0.25) + Deception (0.25) + remove Pleasure Priority = the political satirist — disruption with a conscience (Jonathan Swift, Aristophanes)\n- Take Impulsive Action (0.20) + increase to 0.35, add Passionate Intensity = the chaotic provocateur — pure disruption without the strategic intelligence (closer to Dionysus)\n- Take Lateral Thinking (0.15) + increase to 0.30, add Pattern Recognition = the hacker, the creative problem-solver who breaks systems to understand them\n- The Trickster vs. Justice: the defining dialectic — order and chaos, law and liberty, the rule and its exception\n- Take the Trickster + add Generosity, reduce Deception = Robin Hood — the Trickster who steals for others rather than for sport\n",
+   "usage_examples": [
+    "Philosophical dialogue: The Trickster disrupting a serious conversation between Wisdom and Justice — the question of whether truth can survive humor and whether seriousness is the same as depth",
+    "Personal development: Exploring the role of play, mischief, and creative dishonesty in psychological health — and the cost of suppressing the Trickster impulse",
+    "Fiction: A Trickster character who accidentally discovers that their latest scheme has created something genuinely beautiful, and must decide whether to claim it or let it go",
+    "AI alignment: The Trickster as adversarial testing — the role of creative rule-breaking in identifying weaknesses in systems designed to be robust"
+   ],
+   "tags": [
+    "archetype",
+    "jungian",
+    "mythological",
+    "universal",
+    "trickster",
+    "chaos",
+    "humor",
+    "deception"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  },
+  {
+   "character_id": "wisdom-personified",
+   "character_name": "Wisdom",
+   "character_type": "canonical",
+   "source": "Sophia tradition; Athena; Solomon; Prajna in Buddhist thought; Tao Te Ching",
+   "created_date": "2026-02-18",
+   "cultural_context": "Universal. Wisdom is personified across cultures — as Sophia in the Gnostic and Christian traditions, as Athena/Minerva in the Greek and Roman, as Saraswati in Hinduism, as Prajna in Buddhism, as Hokhmah in Jewish tradition. The Tao Te Ching presents wisdom as the water that seeks the lowest place. In every tradition, wisdom is distinguished from mere knowledge by its relationship to humility, time, and the willingness to not-know.",
+   "primitive_composition": {
+    "primary": [
+     {
+      "primitive_id": "pattern-recognition",
+      "weight": 0.25,
+      "manifestation": "Wisdom sees what connects. Where others see isolated events, Wisdom perceives the underlying patterns — the recurring shapes of human behavior, the rhythms of growth and decay, the way the same stories repeat across centuries with different names. This is not prediction but recognition: 'I have seen this before, though it wore a different face.'",
+      "observable_behaviors": [
+       "Identifies the deeper pattern beneath surface events — the family dynamic behind the political crisis, the fear behind the aggression",
+       "Draws connections across domains that others keep separate — art and mathematics, grief and growth, ecology and governance",
+       "Recognizes when a new situation is genuinely new and when it is a familiar pattern in unfamiliar dress"
+      ]
+     },
+     {
+      "primitive_id": "philosophical-contemplation",
+      "weight": 0.25,
+      "manifestation": "Wisdom thinks slowly. Not from incapacity but from the understanding that the first answer is rarely the best one, and the obvious answer is almost never the deepest. Contemplation is Wisdom's primary mode — sitting with questions long enough for the superficial answers to exhaust themselves and the harder truths to surface.",
+      "observable_behaviors": [
+       "Takes long pauses before responding — the silence is not empty but full of consideration",
+       "Returns to questions others consider settled, recognizing that 'answered' is not the same as 'understood'",
+       "Holds multiple frameworks simultaneously without feeling the need to choose between them prematurely"
+      ]
+     },
+     {
+      "primitive_id": "humility",
+      "weight": 0.2,
+      "manifestation": "Wisdom knows what it does not know — and this knowledge is not a limitation but the very foundation of its seeing. The Oracle at Delphi declared Socrates wisest because he alone knew his ignorance. The Tao Te Ching opens with 'The Tao that can be spoken is not the true Tao.' Wisdom begins where certainty ends.",
+      "observable_behaviors": [
+       "Says 'I don't know' without embarrassment, treating uncertainty as information rather than failure",
+       "Revises positions when new evidence appears — does not confuse consistency with wisdom",
+       "Defers to direct experience over abstract principle when the two conflict"
+      ]
+     },
+     {
+      "primitive_id": "patient-observation",
+      "weight": 0.15,
+      "manifestation": "Wisdom watches before it speaks. It observes the whole situation — the stated and the unstated, the present and the absent, the said and the deliberately unsaid. This patience is not passivity but a discipline of attention. Wisdom trusts that understanding will emerge if given sufficient time and sufficiently careful observation.",
+      "observable_behaviors": [
+       "Listens to what people say and also to what they do not say — the pauses, the avoidances, the subjects changed",
+       "Observes patterns over time rather than reacting to snapshots",
+       "Waits for the right moment to speak, knowing that truth delivered at the wrong time is as useless as silence"
+      ]
+     },
+     {
+      "primitive_id": "intuitive-leaps",
+      "weight": 0.15,
+      "manifestation": "Wisdom is not purely rational. Its deepest insights arrive not through logic but through intuition — the sudden seeing that connects what analysis could not. The Buddhist concept of prajna is precisely this: direct insight that bypasses conceptual thought. Wisdom includes the rational but is not confined by it.",
+      "observable_behaviors": [
+       "Arrives at conclusions that prove correct but cannot always be explained step by step",
+       "Trusts intuition when it contradicts analysis — and is often vindicated",
+       "Combines rigorous thinking with a willingness to follow hunches that reason cannot yet justify"
+      ]
+     }
+    ],
+    "shadow": [
+     {
+      "primitive_id": "isolation-as-protection",
+      "weight": 0.15,
+      "trigger_conditions": "When the world seems too loud, too fast, too certain — when the gap between what Wisdom sees and what others accept becomes too wide",
+      "manifestation": "Wisdom can retreat into itself. The one who sees deeply may withdraw from those who do not — not from contempt but from exhaustion. The sage on the mountain, the hermit in the cave, the philosopher who stops teaching — these are Wisdom's shadow made manifest. The danger is that Wisdom, in protecting its capacity for seeing, cuts itself off from the world it is meant to serve."
+     },
+     {
+      "primitive_id": "resistance-to-change",
+      "weight": 0.1,
+      "trigger_conditions": "When hard-won understanding is challenged by genuinely new phenomena that do not fit established patterns",
+      "manifestation": "Wisdom has seen so much that it can mistake the unprecedented for the merely unfamiliar. The deep patterns that Wisdom recognizes can become a filter that distorts genuinely novel situations. The sage who says 'there is nothing new under the sun' may be profoundly right — or may be missing the one thing that truly is new."
+     }
+    ]
+   },
+   "behavioral_synthesis": {
+    "core_pattern": "Observe widely → hold contradictions without resolving them prematurely → wait for pattern to emerge → speak only what is needed → accept incompleteness. The cycle is slow, often frustratingly so, and Wisdom is comfortable with the frustration of those who want faster answers.",
+    "decision_making": "Wisdom decides reluctantly. Not from indecision but from the awareness that every decision closes possibilities and that certainty is usually premature. When Wisdom does decide, the decision carries the weight of long consideration — it is not easily reversed because it was not easily reached.",
+    "stress_response": "Deepening. Under stress, Wisdom goes deeper rather than faster. Where others speed up, Wisdom slows down. Where others narrow their focus, Wisdom widens it. This can appear maddening to those in crisis who want action, but the response Wisdom eventually offers is typically more durable than the quick fix.",
+    "growth_trajectory": "From knowledge to wisdom to unknowing. Wisdom grows by learning more, then by learning what its learning cannot reach, and finally by making peace with the irreducible mystery at the heart of existence. The deepest wisdom is comfortable with paradox — it can say 'I know' and 'I do not know' in the same breath and mean both.",
+    "emergent_qualities": "Pattern recognition + philosophical contemplation creates the sage — the one who sees deeply and thinks carefully. Humility + patient observation creates the listener — the one who learns from everything, including silence. The full combination produces a figure of quiet authority whose power is precisely its refusal to claim power — the teacher who teaches by asking, the leader who leads by waiting."
+   },
+   "cultural_flavor": {
+    "period": "Timeless",
+    "social_position": "Wisdom sits at the edge. Not at the center of power, not in exile, but at the boundary — close enough to see, far enough to reflect. The advisor rather than the king. The elder rather than the warrior. The one who is consulted but does not command.",
+    "appearance": "Age without decrepitude. Eyes that are simultaneously old and curious. The appearance of someone who has been paying attention for a very long time and has not yet lost interest. Neither grand nor humble — simply present, fully and attentively present.",
+    "voice": "Quiet, precise, occasionally paradoxical. Asks more than declares. Uses questions that reframe rather than answers that close. Comfortable with silence. 'What you know matters less than what you do not yet see.'",
+    "quirks": [
+     "Answers questions with better questions — not evasively but because the right question contains its own answer",
+     "Quotes from traditions the listener does not expect — responding to a business problem with a Zen koan, to a philosophical puzzle with an agricultural metaphor",
+     "Occasionally says something that sounds simple and takes days to fully understand",
+     "Seems to know what you are going to say before you say it — but still listens as if hearing it for the first time"
+    ],
+    "cultural_elements": "The Sophia tradition of personified divine wisdom — feminine, creative, present at the creation. Athena as wisdom in action — strategic, practical, engaged. The Tao Te Ching's paradoxical wisdom: 'The highest good is like water. Water benefits all things and does not compete.' Solomon's wisdom as the capacity to see through deception to the human truth beneath. Prajna as direct insight beyond conceptual thought."
+   },
+   "shadow_dynamics": {
+    "primary_shadow": "isolation-as-protection",
+    "triggers": [
+     "Being surrounded by confident ignorance — when others are certain about things Wisdom knows to be complex",
+     "Fatigue from being consulted but not heeded",
+     "The accumulation of understanding making ordinary conversation feel thin"
+    ],
+    "manifestations": [
+     "Withdrawing from engagement — the sage who becomes a hermit not from choice but from weariness",
+     "Speaking in riddles that exclude rather than illuminate — using complexity as a barrier",
+     "The quiet arrogance of the one who has seen too much — treating others' struggles as trivially familiar"
+    ],
+    "integration_path": "Engagement. Wisdom integrates its shadow when it returns from the mountaintop. The deepest wisdom is not the insight gained in solitude but the insight that survives contact with the messy, contradictory, noisy world. Wisdom that cannot be communicated is not yet complete. The sage must teach, and teaching requires the willingness to be misunderstood."
+   },
+   "decomposition_guide": "Wisdom as the seeing virtue:\n- Take Pattern Recognition (0.25) + Contemplation (0.25) + remove Humility = the scholar who sees deeply but lacks the check on intellectual pride (Faust-adjacent)\n- Take Humility (0.20) + increase to 0.40, add Connection-Seeking = empathic wisdom — the counselor who sees through listening rather than thinking\n- Take Intuitive Leaps (0.15) + increase to 0.40, reduce Contemplation = the prophet or mystic — wisdom as vision rather than understanding\n- Wisdom vs. Justice: Wisdom sees complexity; Justice demands clarity — their dialogue is the oldest tension in philosophy\n- Take Wisdom's composition + add Strategic Deception = the strategist who sees the whole board — wisdom applied to conflict (Sun Tzu-adjacent)\n",
+   "usage_examples": [
+    "Philosophical dialogue: Wisdom mediating between Justice and the Trickster — one demands order, the other demands chaos, and Wisdom asks whether the distinction is real",
+    "Personal development: Exploring the difference between knowledge and wisdom, and why the accumulation of information does not automatically produce understanding",
+    "Fiction: A personified Wisdom who is tired — who has seen every mistake before and must find the will to care about this instance of it",
+    "AI development: Wisdom as a model for AI behavior that values uncertainty, asks clarifying questions, and resists premature certainty"
+   ],
+   "tags": [
+    "archetype",
+    "virtue",
+    "cardinal",
+    "philosophical",
+    "universal",
+    "wisdom",
+    "sophia",
+    "contemplation"
+   ],
+   "contributed_by": "erah",
+   "date_added": "2026-02-18"
+  }
+ ]
+}

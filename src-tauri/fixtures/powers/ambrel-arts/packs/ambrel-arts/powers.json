@@ -1,0 +1,105 @@
+{
+  "name": "ambrel-arts",
+  "version": "1",
+  "provenance": "Ambrel test world, Final VM Run slice 5.",
+  "abilities": [
+    {
+      "id": "tapper-warmth", "label": "Tapper's Warmth", "kind": "spell",
+      "meaning": "A tuned chime struck to a low Hour warms a hearth, a cold hand or a tight temper. It takes a memory the chimer does not choose.",
+      "needs": [{ "hands": 1 }, { "voice": true }],
+      "cost": [{ "tracker": "memory", "spend": 1 }],
+      "effect": ["{actor}: lower(agitation@{target}, 5, why=soothed by the chime)"],
+      "limit": { "per": "scene", "uses": 3 }
+    },
+    {
+      "id": "tapper-ease", "label": "Tapper's Ease", "kind": "spell",
+      "meaning": "A softer chime that dulls a pain for an hour. It does not heal. It takes a memory.",
+      "needs": [{ "hands": 1 }],
+      "cost": [{ "tracker": "memory", "spend": 1 }],
+      "limit": { "per": "scene", "uses": 2 }
+    },
+    {
+      "id": "ringer-turn", "label": "Ringer's Turn-Blade", "kind": "spell",
+      "meaning": "A ringer's sharp chime turns a blade or an arrow aside for one blow. It needs a chime in hand, a free hand and a voice, and it takes two memories.",
+      "needs": [{ "item": "chime", "say": "A Ringer's working wants a tuned chime in hand, and there is none." }, { "voice": true }],
+      "cost": [{ "tracker": "memory", "spend": 2 }],
+      "limit": { "per": "scene", "uses": 1 }
+    },
+    {
+      "id": "peal-binding", "label": "Peal-master's Binding", "kind": "spell",
+      "meaning": "A full peal binds a drake or cracks stone. Only Peal-masters ring it; it takes four memories, and old Peal-masters forget their mothers' faces.",
+      "needs": [{ "item": "chime" }, { "voice": true }],
+      "cost": [{ "tracker": "memory", "spend": 4 }],
+      "limit": { "per": "rest", "uses": 1 }
+    },
+    {
+      "id": "hours-blessing", "label": "Blessing of the Hour", "kind": "miracle",
+      "meaning": "A cantor asks the Hour of the day to steady someone. It spends a point of the gods' favour and quiets fear and anger around it.",
+      "needs": [{ "voice": true }, { "tracker": "devotion", "min": "1" }],
+      "cost": [{ "tracker": "devotion", "spend": 1 }],
+      "effect": ["{actor}: lower(agitation@{target}, 10, why=steadied by the blessing)"]
+    },
+    {
+      "id": "nenn-mercy", "label": "Nenn's Mercy", "kind": "miracle",
+      "meaning": "The last Hour answers a dying person with a quiet ending or, rarely, a held breath. It spends three points of favour and answers once between rests.",
+      "needs": [{ "voice": true }, { "tracker": "devotion", "min": "3", "say": "Nenn does not answer someone with so little favour stored." }],
+      "cost": [{ "tracker": "devotion", "spend": 3 }],
+      "limit": { "per": "rest", "uses": 1 }
+    },
+    {
+      "id": "unrung-chord", "label": "The Unrung Chord", "kind": "art",
+      "meaning": "A chord from the Tenth Hour that was struck from the liturgy. It does what no chime does, and the Unrung listens back: it raises corruption and takes two memories. Never taught; found, or given.",
+      "needs": [{ "item": "chime" }],
+      "cost": [{ "tracker": "corruption", "raise": 10 }, { "tracker": "memory", "spend": 2 }],
+      "limit": { "per": "rest", "uses": 1 }
+    },
+    {
+      "id": "cinder-feint", "label": "Cinder Feint", "kind": "technique",
+      "meaning": "A cinderback hunter's feint: show the flank, draw the gore, step inside it. It spends breath.",
+      "needs": [{ "hands": 1 }],
+      "cost": [{ "tracker": "stamina", "spend": 2 }]
+    },
+    {
+      "id": "braced-thrust", "label": "Braced Thrust", "kind": "technique",
+      "meaning": "Plant the back foot against the wall, ground or stone and drive the point through. It spends breath and wants both hands.",
+      "needs": [{ "hands": 2 }],
+      "cost": [{ "tracker": "stamina", "spend": 3 }]
+    },
+    {
+      "id": "swordwork", "label": "Swordwork", "kind": "skill",
+      "meaning": "Fighting with a blade: footing, measure and nerve. A use is a d20 check with the rank added.",
+      "rating": { "steps": ["novice", "trained", "veteran", "master"] }, "dc": 12
+    },
+    {
+      "id": "tracking", "label": "Tracking", "kind": "skill",
+      "meaning": "Reading ash-prints, scorched brush and droppings to follow a cinderback or a man across the Cinderstep.",
+      "rating": { "steps": ["amateur", "woodwise", "cinder-hunter", "pathfinder"] }, "dc": 12
+    },
+    {
+      "id": "court-intrigue", "label": "Court Intrigue", "kind": "skill",
+      "meaning": "Reading a room at the Brazen Hall: who owes whom, what a pause means, how to ask without asking.",
+      "rating": { "steps": ["naive", "cunning", "practised", "adept"] }, "dc": 12
+    },
+    {
+      "id": "cat-burglary", "label": "Cat Burglary", "kind": "skill",
+      "meaning": "Climbing, hiding and working a lock in the Ledger-House at night without a light.",
+      "rating": { "steps": ["clumsy", "quiet", "shadowed", "ghost"] }, "dc": 12
+    }
+  ],
+  "growth": [
+    { "ability": "swordwork", "on": "use", "when": "danger", "count": 3, "step": 1, "note": "the blade starts to feel like part of the hand" },
+    { "ability": "swordwork", "on": "training", "count": 2, "step": 1, "note": "drill in the Wyrmwall yard" },
+    { "ability": "tracking", "on": "use", "when": "success", "count": 3, "step": 1, "note": "the trail starts to read itself" },
+    { "ability": "court-intrigue", "on": "milestone", "label": "bargain struck", "count": 1, "step": 1, "note": "a bargain at the Brazen Hall that held" },
+    { "ability": "court-intrigue", "on": "use", "when": "success", "count": 4, "step": 1 },
+    { "ability": "cat-burglary", "on": "use", "when": "danger", "count": 3, "step": 1, "note": "the dark feels like a friend" },
+    { "ability": "cat-burglary", "on": "reward", "teaches": true, "step": 1, "note": "a fence teaches the trade" },
+    { "ability": "cinder-feint", "on": "reward", "teaches": true, "step": 1, "note": "a hunter shows the feint" },
+    { "ability": "braced-thrust", "on": "training", "teaches": true, "count": 2, "step": 1 },
+    { "ability": "tapper-warmth", "on": "reward", "teaches": true, "step": 1, "note": "a cantor shows the chime's pitch" },
+    { "ability": "tapper-ease", "on": "training", "teaches": true, "count": 2, "step": 1 },
+    { "ability": "peal-binding", "on": "milestone", "label": "drake sung", "teaches": true, "step": 1 },
+    { "ability": "hours-blessing", "on": "loss", "step": -1, "note": "the Hours turned their face away" },
+    { "ability": "tapper-warmth", "on": "loss", "step": -1, "note": "the pitch is gone from the memory" }
+  ]
+}

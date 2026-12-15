@@ -1,0 +1,101 @@
+{
+  "cast": [
+    "claude-haiku-5-5",
+    "claude-haiku-5-5"
+  ],
+  "checks": [
+    {
+      "by": "engine",
+      "detail": "0 fight lines contain \"press the advantage\"",
+      "id": "moves-named",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "0 fight lines contain \"\"actor\":\"player\",\"kind\":\"attack\",\"action\":\"Strike\"\"",
+      "id": "disarm-named",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "fight line: {\"event\":\"attempt\",\"actor\":\"player\",\"what\":\"shove the thug back against the rail\",\"dice\":[4,2],\"style\":2,\"dc\":8,\"result\":\"success\",\"said\":\"Kit tries to shove th",
+      "id": "shove-worked",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "[engine] fight: Red Sash Thug is driven back",
+      "id": "shove-reached-bodies",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "not reached: no fight line has all of [\"\\\"actor\\\":\\\"player\\\"\", \"\\\"event\\\":\\\"attempt\\\"\", \"trip\", \"\\\"result\\\":\\\"success\\\"\"]",
+      "id": "trip-worked",
+      "pass": false,
+      "skipped": true
+    },
+    {
+      "by": "engine",
+      "detail": "not read: needs trip-worked, which failed",
+      "id": "trip-reached-bodies",
+      "pass": false,
+      "skipped": true
+    },
+    {
+      "by": "engine",
+      "detail": "not reached: no fight line has all of [\"\\\"actor\\\":\\\"player\\\"\", \"\\\"event\\\":\\\"attempt\\\"\", \"pin\", \"\\\"result\\\":\\\"success\\\"\"]",
+      "id": "pin-worked",
+      "pass": false,
+      "skipped": true
+    },
+    {
+      "by": "engine",
+      "detail": "not read: needs pin-worked, which failed",
+      "id": "pin-reached-bodies",
+      "pass": false,
+      "skipped": true
+    },
+    {
+      "by": "engine",
+      "detail": "not reached: no fight line has all of [\"\\\"actor\\\":\\\"player\\\"\", \"\\\"event\\\":\\\"attempt\\\"\", \"knife\", \"\\\"result\\\":\\\"success\\\"\"]",
+      "id": "disarm-worked",
+      "pass": false,
+      "skipped": true
+    },
+    {
+      "by": "engine",
+      "detail": "not read: needs disarm-worked, which failed",
+      "id": "disarm-reached-bodies",
+      "pass": false,
+      "skipped": true
+    },
+    {
+      "id": "knife-out-of-hand",
+      "pass": false,
+      "skipped": true,
+      "by": "engine",
+      "detail": "not reached: no body log line matches [\"knife falls at\", \"knife is knocked\", \"takes the knife\"]"
+    },
+    {
+      "by": "engine",
+      "detail": "not read: needs knife-out-of-hand, which failed",
+      "id": "disarmed-stays-disarmed",
+      "pass": false,
+      "skipped": true
+    },
+    {
+      "by": "judge",
+      "detail": "answered YES, wanted NO: YES. The story says Kit \"Drops my weight onto the thug's back, knee jammed into his spine, and grabs his knife wrist with both hands\" and \"Wrenches his arm around hard, twisting the blade out of his grip,\" yet the final record still lists \"Red Sash Thug: standing\" and the knife is still with him (\"He isn't giving it up yet\").",
+      "id": "narration-matches",
+      "pass": false
+    }
+  ],
+  "errors": [],
+  "judge": "claude-haiku-5-5",
+  "player": "claude-haiku-5-5",
+  "run": "20261025T165413Z",
+  "scenario": "fight-moves",
+  "seed": "2: the fight's move reader flattens shoves and pins",
+  "rescored": "checks rewritten 2026-10-26 (pin, disarm and disarmed-stays-disarmed checks added, D-216/D-218/D-223; outcome rows named; an unnamed move keeps the reader's words); verdicts from replaying this recording 20261025T165413Z"
+}

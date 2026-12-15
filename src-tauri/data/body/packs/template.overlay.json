@@ -1,0 +1,71 @@
+{
+  "name": "overlay-template",
+  "version": "0.1",
+  "provenance": "Kyma body mod: the shape of an overlay pack, with placeholder names only. Copy it into the app's packs/body folder, rename it, and fill the families, labels, attributes and items from your own sources. Nothing here is content.",
+  "extends": "body-base",
+  "families": [
+    {
+      "id": "fam_x",
+      "label": "Family X (gated)",
+      "tier": "adult",
+      "parts": [
+        { "id": "part_a", "label": "part a", "on": "chest", "paired": true, "aka": ["part-a"], "accepts": ["insert"], "attrs": ["size", "shade", "feel_x", "depth", "width", "elasticity"] },
+        { "id": "part_b", "label": "part b", "on": "waist", "gives": ["insert"], "attrs": ["size", "marked", "length", "girth"] },
+        { "id": "part_b_root", "label": "part b root", "on": "waist", "with": ["part_b"], "hidden": true }
+      ],
+      "attrs": [
+        { "id": "size", "label": "size", "kind": "number", "unit": "cm" },
+        { "id": "depth", "label": "depth", "kind": "number", "unit": "cm" },
+        { "id": "width", "label": "width", "kind": "number", "unit": "cm" },
+        { "id": "length", "label": "length", "kind": "number", "unit": "cm" },
+        { "id": "girth", "label": "girth", "kind": "number", "unit": "cm" },
+        { "id": "elasticity", "label": "elasticity", "kind": "word", "values": ["tight", "loose", "loosest"], "factors": [1.0, 1.5, 2.0] },
+        { "id": "shade", "label": "shade", "kind": "word", "values": ["pale", "dark"] },
+        { "id": "marked", "label": "marked", "kind": "flag" },
+        { "id": "feel_x", "label": "feel x", "kind": "word", "values": ["rest x", "low x", "mid x", "top x"], "ladder": true }
+      ]
+    },
+    {
+      "id": "fam_y",
+      "label": "Family Y (ungated)",
+      "parts": [
+        { "id": "part_c", "label": "part c", "on": "back", "class": "other", "aka": ["word c", "other word c"] }
+      ],
+      "attrs": [
+        { "id": "feel_y", "label": "feel y", "kind": "word", "ladder": ["rest y", "low y", "top y"], "universal": true, "raised_by": ["touches"] }
+      ]
+    },
+    {
+      "id": "fam_z",
+      "label": "Family Z (every body has these)",
+      "default": true,
+      "parts": [
+        { "id": "part_d", "label": "part d", "on": "back", "aka": ["word of d"], "hidden": true }
+      ]
+    }
+  ],
+  "furniture": [
+    { "slug": "furniture_f", "label": "furniture f", "aka": ["word f"] }
+  ],
+  "fields": [
+    { "id": "fam_x.field_a", "label": "Field A", "kind": "text", "family": "fam_x", "help": "A gated field: shown only with gated content on and an age of 18 or over." },
+    { "id": "fam_x.part_a_size", "label": "Part A size", "kind": "number", "unit": "cm", "family": "fam_x", "part": "part_a", "attr": "size" },
+    { "id": "fam_y.part_c", "label": "Part C", "kind": "number", "family": "fam_y", "part": "part_c", "help": "How many; the body gets that many." },
+    { "id": "fam_y.about_c", "label": "About part C", "kind": "text", "family": "fam_y", "requires": ["part_c"], "help": "Shown only for a body that has part C." }
+  ],
+  "items": [
+    { "slug": "item_q", "label": "item q", "usual": "hand_r", "allowed": ["hand_r", "hand_l"], "family": "fam_x", "gives": ["insert"], "kg": 0.2 },
+    {
+      "slug": "item_r", "label": "item r", "usual": "waist", "allowed": ["waist"], "family": "fam_x", "kg": 0.3,
+      "effects": [
+        { "id": "closed", "label": "closed", "blocks": [ { "verbs": ["contact"], "parts": ["part_b"], "side": "both", "reason": "item-closed", "say": "{who}'s {item} is in the way" } ], "removed_by": ["take_off"] }
+      ]
+    },
+    {
+      "slug": "item_s", "label": "item s", "usual": "ankle_l", "allowed": ["ankle_l", "ankle_r"], "kg": 1.0,
+      "effects": [
+        { "id": "hobbled", "label": "hobbled", "blocks": [ { "verbs": ["move"], "side": "act", "reason": "hobbled", "say": "{who} can't move freely in the {item}" } ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "overlay-capacity",
+  "version": "0.1",
+  "provenance": "Kyma body mod: the shape of a pack that declares the capacity numbers the physics gate reads (wave1 T5). Placeholder names only, and nothing here is content.",
+  "extends": "body-base",
+  "items": [
+    { "slug": "stilettto", "label": "stilettto", "usual": "hand_r", "allowed": ["hand_r", "hand_l"], "family": "fam_cap", "gives": ["insert"], "kg": 0.1 }
+  ],
+  "families": [
+    {
+      "id": "fam_cap",
+      "label": "Family Capacity (gated)",
+      "tier": "adult",
+      "parts": [
+        { "id": "opening", "label": "opening", "on": "waist", "paired": true, "aka": ["the opening"], "accepts": ["insert"], "attrs": ["depth", "width", "elasticity"] },
+        { "id": "rod", "label": "rod", "on": "waist", "aka": ["the rod"], "gives": ["insert"], "attrs": ["length", "girth"] }
+      ],
+      "attrs": [
+        { "id": "depth", "label": "depth", "kind": "number", "unit": "cm" },
+        { "id": "width", "label": "width", "kind": "number", "unit": "cm" },
+        { "id": "length", "label": "length", "kind": "number", "unit": "cm" },
+        { "id": "girth", "label": "girth", "kind": "number", "unit": "cm" },
+        { "id": "elasticity", "label": "elasticity", "kind": "word", "values": ["tight", "loose", "loosest"], "factors": [1.0, 1.5, 2.0] }
+      ]
+    }
+  ]
+}

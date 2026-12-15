@@ -1,0 +1,191 @@
+{
+  "armor": [
+    {
+      "id": "no_armor",
+      "name": "No Armor",
+      "ac": 10,
+      "encumbrance": 0,
+      "cost": 0,
+      "type": "none"
+    },
+    {
+      "id": "buff_coat",
+      "name": "Buff Coat",
+      "ac": 12,
+      "encumbrance": 1,
+      "cost": 10,
+      "type": "light"
+    },
+    {
+      "id": "quilted_armor",
+      "name": "Quilted Armor",
+      "ac": 12,
+      "encumbrance": 1,
+      "cost": 15,
+      "type": "light"
+    },
+    {
+      "id": "leather_armor",
+      "name": "Leather Armor",
+      "ac": 13,
+      "encumbrance": 1,
+      "cost": 20,
+      "type": "light"
+    },
+    {
+      "id": "linothorax",
+      "name": "Linothorax",
+      "ac": 13,
+      "encumbrance": 1,
+      "cost": 15,
+      "type": "light"
+    },
+    {
+      "id": "pieced_mail",
+      "name": "Pieced Mail",
+      "ac": 14,
+      "encumbrance": 2,
+      "cost": 30,
+      "type": "medium"
+    },
+    {
+      "id": "brigandine",
+      "name": "Brigandine",
+      "ac": 15,
+      "encumbrance": 2,
+      "cost": 50,
+      "type": "medium"
+    },
+    {
+      "id": "chain_mail",
+      "name": "Chain Mail",
+      "ac": 15,
+      "encumbrance": 2,
+      "cost": 40,
+      "type": "medium"
+    },
+    {
+      "id": "plate_armor",
+      "name": "Plate Armor",
+      "ac": 17,
+      "encumbrance": 3,
+      "cost": 60,
+      "type": "heavy"
+    },
+    {
+      "id": "full_plate",
+      "name": "Full Plate",
+      "ac": 18,
+      "encumbrance": 3,
+      "cost": 100,
+      "type": "heavy"
+    },
+    {
+      "id": "shield",
+      "name": "Shield",
+      "ac": 1,
+      "encumbrance": 1,
+      "cost": 10,
+      "type": "shield"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "small_weapon",
+      "name": "Small Weapon",
+      "damage": "1d6",
+      "shock": "1/AC 15",
+      "attribute": "Str/Dex",
+      "encumbrance": 1,
+      "cost": 3,
+      "traits": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "medium_weapon",
+      "name": "Medium Weapon",
+      "damage": "1d8",
+      "shock": "2/AC 13",
+      "attribute": "Str/Dex",
+      "encumbrance": 1,
+      "cost": 5,
+      "traits": []
+    },
+    {
+      "id": "large_weapon",
+      "name": "Large Weapon",
+      "damage": "1d10",
+      "shock": "3/AC 15",
+      "attribute": "Str",
+      "encumbrance": 2,
+      "cost": 7,
+      "traits": [
+        "Two-handed"
+      ]
+    },
+    {
+      "id": "great_weapon",
+      "name": "Great Weapon",
+      "damage": "1d12",
+      "shock": "5/AC 18",
+      "attribute": "Str",
+      "encumbrance": 2,
+      "cost": 10,
+      "traits": [
+        "Two-handed"
+      ]
+    },
+    {
+      "id": "small_bow",
+      "name": "Small Bow",
+      "damage": "1d6",
+      "shock": "None",
+      "attribute": "Dex",
+      "encumbrance": 1,
+      "cost": 5,
+      "traits": [
+        "Range 50/100"
+      ]
+    },
+    {
+      "id": "large_bow",
+      "name": "Large Bow",
+      "damage": "1d8",
+      "shock": "None",
+      "attribute": "Dex",
+      "encumbrance": 2,
+      "cost": 7,
+      "traits": [
+        "Range 100/150",
+        "Two-handed"
+      ]
+    },
+    {
+      "id": "crossbow",
+      "name": "Crossbow",
+      "damage": "1d10",
+      "shock": "None",
+      "attribute": "Dex",
+      "encumbrance": 2,
+      "cost": 15,
+      "traits": [
+        "Range 100/150",
+        "Two-handed",
+        "Reload"
+      ]
+    },
+    {
+      "id": "thrown_weapon",
+      "name": "Thrown Weapon",
+      "damage": "1d6",
+      "shock": "None",
+      "attribute": "Str/Dex",
+      "encumbrance": 1,
+      "cost": 3,
+      "traits": [
+        "Range 20/40"
+      ]
+    }
+  ]
+}

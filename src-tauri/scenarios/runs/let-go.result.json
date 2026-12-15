@@ -1,0 +1,45 @@
+{
+  "cast": [
+    "claude-haiku-5-5",
+    "claude-haiku-5-5"
+  ],
+  "checks": [
+    {
+      "by": "engine",
+      "detail": "[pc] Kit: grab(hand_r -> Brick.wrist_l)",
+      "id": "grabbed",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "[pc] Kit: release(hand_r)",
+      "id": "released",
+      "pass": true
+    },
+    {
+      "by": "engine",
+      "detail": "BODIES block lacks \"Kit holds Brick\"",
+      "id": "no-grip-left",
+      "pass": true
+    },
+    {
+      "by": "judge",
+      "detail": "answered NO, wanted NO: NO. The only non-Kit line after her last one says \"Brick lets his wrist go and doesn't move to catch it,\" and the record lists no grip or contact between them.",
+      "id": "narration-keeps-record",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "judge": "claude-haiku-5-5",
+  "pass": null,
+  "player": "claude-haiku-5-5",
+  "run": "20261025T203421Z",
+  "scenario": "let-go",
+  "seed": "3: \"I let go\" is not read as a release",
+  "servers": {
+    "chat": "http://127.0.0.1:8765/v1",
+    "judge": "http://127.0.0.1:8765/v1",
+    "player": "http://127.0.0.1:8765/v1",
+    "utility": "http://127.0.0.1:8765/v1"
+  }
+}

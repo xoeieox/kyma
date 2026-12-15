@@ -1,0 +1,96 @@
+{
+  "name": "trackers-base",
+  "version": "1",
+  "provenance": "Kyma's default tracker types (Erah's list, 2026-11-04): examples to use or change, not a fixed list.",
+  "types": [
+    {
+      "id": "relationship",
+      "label": "Relationship",
+      "shape": "steps",
+      "steps": ["hostile", "wary", "neutral", "warm", "devoted"],
+      "start": "neutral",
+      "owner": "pair",
+      "shown": "player",
+      "meaning": "How two people stand with each other. Hostile: they would act against each other. Neutral: strangers or acquaintances. Devoted: they would put themselves at risk for each other.",
+      "thresholds": [
+        { "at": "hostile", "dir": "down", "line": "Whatever warmth there was between them is gone, and it shows." },
+        { "at": "devoted", "dir": "up", "line": "They would stand for each other without being asked." }
+      ]
+    },
+    {
+      "id": "corruption",
+      "label": "Corruption",
+      "shape": "number",
+      "min": 0,
+      "max": 100,
+      "start": 0,
+      "owner": "character",
+      "shown": "player",
+      "meaning": "How far something dark has taken hold of a character. 0 is untouched; 50 means the change shows to those who look; 100 is lost to it.",
+      "thresholds": [
+        { "at": 30, "dir": "up", "label": "tainted", "line": "A wrongness has begun to show in them." },
+        { "at": 70, "dir": "up", "label": "consumed", "line": "Most of who they were is gone; the thing in them speaks more than they do." }
+      ]
+    },
+    {
+      "id": "agitation",
+      "label": "Agitation",
+      "shape": "number",
+      "min": 0,
+      "max": 100,
+      "start": 10,
+      "owner": "character",
+      "shown": "player",
+      "meaning": "How wound up a character is right now. Under 30 is calm; 60 is on edge and quick to snap; 90 is past reason.",
+      "thresholds": [
+        { "at": 60, "dir": "up", "label": "on edge", "line": "They are wound tight now and quick to snap." },
+        { "at": 90, "dir": "up", "label": "past reason", "line": "They can no longer be reasoned with." },
+        { "at": 30, "dir": "down", "label": "calm", "line": "The tension has gone out of them." }
+      ]
+    },
+    {
+      "id": "popularity",
+      "label": "Popularity",
+      "shape": "number",
+      "min": 0,
+      "max": 100,
+      "start": 50,
+      "owner": "faction",
+      "shown": "player",
+      "meaning": "How well a group or a ruler is liked by those they answer to. 50 is a shrug; under 20 people mutter and refuse; over 80 they cheer and give more than they are asked.",
+      "thresholds": [
+        { "at": 20, "dir": "down", "label": "resented", "line": "People have stopped hiding their contempt." },
+        { "at": 80, "dir": "up", "label": "adored", "line": "Crowds gather wherever they go." }
+      ]
+    },
+    {
+      "id": "hunger",
+      "label": "Hunger",
+      "shape": "steps",
+      "steps": ["sated", "peckish", "hungry", "ravenous", "starving"],
+      "start": "sated",
+      "owner": "character",
+      "shown": "player",
+      "meaning": "How long a character has gone without food. Hungry is distracting; ravenous makes them reckless about food; starving weakens them.",
+      "thresholds": [
+        { "at": "ravenous", "dir": "up", "line": "Hunger gnaws at them; they think of little else." },
+        { "at": "starving", "dir": "up", "line": "They are starving, and their strength is going." }
+      ]
+    },
+    {
+      "id": "materials",
+      "label": "Building materials",
+      "shape": "stock",
+      "unit": "loads",
+      "start": 0,
+      "owner": "place",
+      "shown": "player",
+      "meaning": "A count of loads of timber, stone and fittings on hand at a site. Building and repair spend it; deliveries add to it; it cannot go below 0.",
+      "thresholds": [
+        { "at": 0, "dir": "down", "label": "none left", "line": "The stores are empty; work stops." }
+      ]
+    }
+  ],
+  "links": [],
+  "starts": []
+}

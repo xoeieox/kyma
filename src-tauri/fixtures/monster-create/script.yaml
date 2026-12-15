@@ -1,0 +1,6 @@
+# A monster made With Kyma (D-190, M1 to M3): words and per-mod facets
+# proposed in the Create conversation.
+session: fx-monster-create
+steps:
+  - monster: Tide Hound
+  - monster_say: "A dog-shaped thing of wet sand and kelp that hunts along the tideline at night. Give it words, then its combat numbers."

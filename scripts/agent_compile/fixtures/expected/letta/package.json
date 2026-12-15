@@ -1,0 +1,12 @@
+{
+  "agent_id": "agent-3b6c1e5a-0000-4000-8000-00000000a0f1",
+  "compiler": "kyma-agent-compile",
+  "compiler_version": "0.1.0",
+  "files": {
+    "orrin-vale.card.json": "c32936f611e959dbf648e324606ed6f86f60c97bc3cd9ce07166b40f6f78ebe4",
+    "orrin-vale.history.jsonl": "00b435305334340391df5bbe7a31a3932860ee596da87abcf9da8cc6e5c810ac"
+  },
+  "kyma_agent_package": 1,
+  "package_sha256": "badd1fb2754aa5fba786a4fa63c3edd7620530f6dfa7f41c3d831bc7ed945191",
+  "rev": "f2d686630578746a"
+}

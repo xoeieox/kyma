@@ -1,0 +1,1350 @@
+{
+  "ratings": [
+    {
+      "name": "Cunning",
+      "range": [
+        1,
+        8
+      ],
+      "description": "Guile, subterfuge, and subtlety. Low means straightforward; high means Machiavellian."
+    },
+    {
+      "name": "Force",
+      "range": [
+        1,
+        8
+      ],
+      "description": "Military prowess and martial competence. Low means inept at violence; high means military culture."
+    },
+    {
+      "name": "Wealth",
+      "range": [
+        1,
+        8
+      ],
+      "description": "Prosperity, material resources, and facility with money. Low means poor; high means rich."
+    },
+    {
+      "name": "Magic",
+      "range": [
+        "None",
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "description": "Magical resources available. None through High based on institutional magical capacity."
+    }
+  ],
+  "actions": [
+    {
+      "id": "attack",
+      "name": "Attack",
+      "description": "The faction directs Assets to attack hostile Assets. Force vs Force, Cunning vs Cunning, or Wealth vs Wealth. Attacker rolls damage on success; defender may Counterattack with a defending Asset."
+    },
+    {
+      "id": "move_asset",
+      "name": "Move Asset",
+      "description": "Move one or more Assets up to one turn's movement each (about 100 miles for a one-month turn). Receiving location must not forbid non-Subtle Assets."
+    },
+    {
+      "id": "repair_asset",
+      "name": "Repair Asset",
+      "description": "Spend 1 Treasure per Asset to heal half relevant attribute value in HP (rounded up). Additional repairs cost +1 Treasure each."
+    },
+    {
+      "id": "expand_influence",
+      "name": "Expand Influence",
+      "description": "Establish a new Base of Influence. Must have an Asset there already. Spend 1 Treasure per HP of the new base. Rivals with Assets present may contest via Cunning vs Cunning check and immediate Attack."
+    },
+    {
+      "id": "create_asset",
+      "name": "Create Asset",
+      "description": "Buy one Asset at a location with a Base of Influence. Must meet attribute and Magic prerequisites and pay Treasure cost. One Asset per turn."
+    },
+    {
+      "id": "hide_asset",
+      "name": "Hide Asset",
+      "description": "Requires Cunning 3+. Spend 2 Treasure to give one Asset the Stealth quality. Cannot hide Assets where a rival has a Base of Influence."
+    },
+    {
+      "id": "sell_asset",
+      "name": "Sell Asset",
+      "description": "Decommission an Asset, gaining half its purchase cost in Treasure (rounded down). Damaged Assets yield no Treasure."
+    }
+  ],
+  "tags": [
+    {
+      "id": "antimagical",
+      "name": "Antimagical",
+      "description": "Assets requiring Medium+ Magic roll attribute checks twice against this faction during Attack and take the worst roll."
+    },
+    {
+      "id": "concealed",
+      "name": "Concealed",
+      "description": "All Assets purchased enter play with the Stealth quality."
+    },
+    {
+      "id": "imperialist",
+      "name": "Imperialist",
+      "description": "Once per turn, can use Expand Influence as a special ability instead of a full action."
+    },
+    {
+      "id": "innovative",
+      "name": "Innovative",
+      "description": "Can purchase Assets as if attribute ratings were 2 points higher. Max 2 such over-complex Assets."
+    },
+    {
+      "id": "machiavellian",
+      "name": "Machiavellian",
+      "description": "Rolls an extra die for all Cunning checks. Cunning must always be highest attribute."
+    },
+    {
+      "id": "martial",
+      "name": "Martial",
+      "description": "Rolls an extra die for all Force checks. Force must always be highest attribute."
+    },
+    {
+      "id": "massive",
+      "name": "Massive",
+      "description": "Automatically wins checks if attribute is more than twice opposing side's, unless they're also Massive."
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile",
+      "description": "Faction turn movement range is doubled."
+    },
+    {
+      "id": "populist",
+      "name": "Populist",
+      "description": "Assets costing 5 Treasure or less cost 1 less (minimum 1)."
+    },
+    {
+      "id": "rich",
+      "name": "Rich",
+      "description": "Rolls extra die for all Wealth checks. Wealth must always be highest attribute."
+    },
+    {
+      "id": "scavenger",
+      "name": "Scavenger",
+      "description": "When an Asset is destroyed in a location with this faction's Assets, gain 1 Treasure."
+    }
+  ],
+  "goals": [
+    {
+      "id": "blood_the_enemy",
+      "name": "Blood the Enemy",
+      "difficulty": 2,
+      "description": "Inflict HP damage on enemy faction assets/bases equal to your total Force + Cunning + Wealth."
+    },
+    {
+      "id": "destroy_the_foe",
+      "name": "Destroy the Foe",
+      "difficulty": "2 + avg(F,C,W)",
+      "description": "Destroy a rival faction. Difficulty equals 2 plus average of target's Force, Cunning, Wealth."
+    },
+    {
+      "id": "eliminate_target",
+      "name": "Eliminate Target",
+      "difficulty": 1,
+      "description": "Choose an undamaged rival Asset. Destroy it within 3 turns. Failure: pick new goal without paralysis."
+    },
+    {
+      "id": "expand_influence",
+      "name": "Expand Influence",
+      "difficulty": "1-2",
+      "description": "Plant a Base of Influence at a new location. +1 difficulty if a rival contests it."
+    },
+    {
+      "id": "inside_enemy_territory",
+      "name": "Inside Enemy Territory",
+      "difficulty": 2,
+      "description": "Have Stealthed assets equal to Cunning score in locations with rival Bases of Influence."
+    },
+    {
+      "id": "invincible_valor",
+      "name": "Invincible Valor",
+      "difficulty": 2,
+      "description": "Destroy a Force asset with minimum purchase rating higher than your Force rating."
+    },
+    {
+      "id": "peaceable_kingdom",
+      "name": "Peaceable Kingdom",
+      "difficulty": 1,
+      "description": "Don't take an Attack action for 4 turns."
+    },
+    {
+      "id": "root_out_the_enemy",
+      "name": "Root Out the Enemy",
+      "difficulty": "half avg(F,C,W)",
+      "description": "Destroy a Base of Influence of a rival faction in a specific location."
+    },
+    {
+      "id": "sphere_dominance",
+      "name": "Sphere Dominance",
+      "difficulty": "1 per 2 destroyed",
+      "description": "Choose Wealth/Force/Cunning. Destroy rival assets of that type equal to your score."
+    },
+    {
+      "id": "wealth_of_kingdoms",
+      "name": "Wealth of Kingdoms",
+      "difficulty": 2,
+      "description": "Spend Treasure equal to 4x Wealth rating on bribes. Must increase Wealth before repeating."
+    }
+  ],
+  "assets": [
+    {
+      "id": "informers_cunning",
+      "name": "Informers",
+      "type": "cunning",
+      "min_rating": 1,
+      "cost": 2,
+      "hp": 3,
+      "magic_requirement": "None",
+      "attack": "C v. C/Special",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "petty_seers_cunning",
+      "name": "Petty Seers",
+      "type": "cunning",
+      "min_rating": 1,
+      "cost": 2,
+      "hp": 2,
+      "magic_requirement": "Medium",
+      "attack": "None",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "smugglers_cunning",
+      "name": "Smugglers",
+      "type": "cunning",
+      "min_rating": 1,
+      "cost": 2,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "C v. W/1d4 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Action"
+      ]
+    },
+    {
+      "id": "useful_idiots_cunning",
+      "name": "Useful Idiots",
+      "type": "cunning",
+      "min_rating": 1,
+      "cost": 1,
+      "hp": 2,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "blackmail_cunning",
+      "name": "Blackmail",
+      "type": "cunning",
+      "min_rating": 2,
+      "cost": 4,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "C v. C/1d4 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "dancing_girls_cunning",
+      "name": "Dancing Girls",
+      "type": "cunning",
+      "min_rating": 2,
+      "cost": 4,
+      "hp": 3,
+      "magic_requirement": "None",
+      "attack": "C v. W/2d4 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "hired_friends_cunning",
+      "name": "Hired Friends",
+      "type": "cunning",
+      "min_rating": 2,
+      "cost": 4,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "C v. C/1d6 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "saboteurs_cunning",
+      "name": "Saboteurs",
+      "type": "cunning",
+      "min_rating": 2,
+      "cost": 5,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "C v. W/2d4 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "bewitching_charmer_cunning",
+      "name": "Bewitching Charmer",
+      "type": "cunning",
+      "min_rating": 3,
+      "cost": 6,
+      "hp": 4,
+      "magic_requirement": "Low",
+      "attack": "C v. C/Special",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "covert_transport_cunning",
+      "name": "Covert Transport",
+      "type": "cunning",
+      "min_rating": 3,
+      "cost": 8,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "occult_infiltrators_cunning",
+      "name": "Occult Infiltrators",
+      "type": "cunning",
+      "min_rating": 3,
+      "cost": 6,
+      "hp": 4,
+      "magic_requirement": "Medium",
+      "attack": "C v. C/2d6 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "spymaster_cunning",
+      "name": "Spymaster",
+      "type": "cunning",
+      "min_rating": 3,
+      "cost": 8,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "C v. C/1d6 damage",
+      "counterattack": "2d6 damage",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "court_patronage_cunning",
+      "name": "Court Patronage",
+      "type": "cunning",
+      "min_rating": 4,
+      "cost": 8,
+      "hp": 8,
+      "magic_requirement": "None",
+      "attack": "C v. C/1d6 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "idealistic_thugs_cunning",
+      "name": "Idealistic Thugs",
+      "type": "cunning",
+      "min_rating": 4,
+      "cost": 8,
+      "hp": 12,
+      "magic_requirement": "None",
+      "attack": "C v. F/1d6 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "seditionists_cunning",
+      "name": "Seditionists",
+      "type": "cunning",
+      "min_rating": 4,
+      "cost": 12,
+      "hp": 8,
+      "magic_requirement": "None",
+      "attack": "Special",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "vigilant_agents_cunning",
+      "name": "Vigilant Agents",
+      "type": "cunning",
+      "min_rating": 4,
+      "cost": 12,
+      "hp": 8,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "1d4 damage",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "cryptomancers_cunning",
+      "name": "Cryptomancers",
+      "type": "cunning",
+      "min_rating": 5,
+      "cost": 14,
+      "hp": 6,
+      "magic_requirement": "Low",
+      "attack": "C v. C/Special",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "organization_moles_cunning",
+      "name": "Organization Moles",
+      "type": "cunning",
+      "min_rating": 5,
+      "cost": 8,
+      "hp": 10,
+      "magic_requirement": "None",
+      "attack": "C v. C/2d6 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "shapeshifters_cunning",
+      "name": "Shapeshifters",
+      "type": "cunning",
+      "min_rating": 5,
+      "cost": 14,
+      "hp": 8,
+      "magic_requirement": "Medium",
+      "attack": "C v. C/2d6 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "interrupted_logistics_cunning",
+      "name": "Interrupted Logistics",
+      "type": "cunning",
+      "min_rating": 6,
+      "cost": 20,
+      "hp": 10,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "prophet_cunning",
+      "name": "Prophet",
+      "type": "cunning",
+      "min_rating": 6,
+      "cost": 20,
+      "hp": 10,
+      "magic_requirement": "None",
+      "attack": "C v. C/2d8 damage",
+      "counterattack": "1d8 damage",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "underground_roads_cunning",
+      "name": "Underground Roads",
+      "type": "cunning",
+      "min_rating": 6,
+      "cost": 18,
+      "hp": 15,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "expert_treachery_cunning",
+      "name": "Expert Treachery",
+      "type": "cunning",
+      "min_rating": 7,
+      "cost": 10,
+      "hp": 5,
+      "magic_requirement": "None",
+      "attack": "C v. C/Special",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "mindbenders_cunning",
+      "name": "Mindbenders",
+      "type": "cunning",
+      "min_rating": 7,
+      "cost": 20,
+      "hp": 10,
+      "magic_requirement": "Medium",
+      "attack": "None",
+      "counterattack": "2d8 damage",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "popular_movement_cunning",
+      "name": "Popular Movement",
+      "type": "cunning",
+      "min_rating": 7,
+      "cost": 25,
+      "hp": 16,
+      "magic_requirement": "None",
+      "attack": "C v. C/2d6 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "just_as_planned_cunning",
+      "name": "Just As Planned",
+      "type": "cunning",
+      "min_rating": 8,
+      "cost": 40,
+      "hp": 15,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "1d10 damage",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "omniscient_seers_cunning",
+      "name": "Omniscient Seers",
+      "type": "cunning",
+      "min_rating": 8,
+      "cost": 30,
+      "hp": 10,
+      "magic_requirement": "High",
+      "attack": "None",
+      "counterattack": "1d8 damage",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "levy_troops_force",
+      "name": "Levy Troops",
+      "type": "force",
+      "min_rating": 1,
+      "cost": 1,
+      "hp": 3,
+      "magic_requirement": "None",
+      "attack": "F v. F/1d4 damage",
+      "counterattack": "1d4 damage",
+      "qualities": []
+    },
+    {
+      "id": "reserve_corps_force",
+      "name": "Reserve Corps",
+      "type": "force",
+      "min_rating": 1,
+      "cost": 2,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "F v. F/1d4 damage",
+      "counterattack": "1d4 damage",
+      "qualities": []
+    },
+    {
+      "id": "scouts_force",
+      "name": "Scouts",
+      "type": "force",
+      "min_rating": 1,
+      "cost": 2,
+      "hp": 3,
+      "magic_requirement": "None",
+      "attack": "F v. C/1d4 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle",
+        "Special"
+      ]
+    },
+    {
+      "id": "cavalry_force",
+      "name": "Cavalry",
+      "type": "force",
+      "min_rating": 2,
+      "cost": 4,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "F v. F/1d6 damage",
+      "counterattack": "1d4 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "infantry_force",
+      "name": "Infantry",
+      "type": "force",
+      "min_rating": 2,
+      "cost": 4,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "F v. F/1d6 damage",
+      "counterattack": "1d6 damage",
+      "qualities": []
+    },
+    {
+      "id": "war_fleet_force",
+      "name": "War Fleet",
+      "type": "force",
+      "min_rating": 2,
+      "cost": 6,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "F v. F/1d6 damage",
+      "counterattack": "1d4 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "arcane_soldiers_force",
+      "name": "Arcane Soldiers",
+      "type": "force",
+      "min_rating": 3,
+      "cost": 8,
+      "hp": 6,
+      "magic_requirement": "Low",
+      "attack": "F v. F/1d8 damage",
+      "counterattack": "1d6 damage",
+      "qualities": []
+    },
+    {
+      "id": "demonic_slayer_force",
+      "name": "Demonic Slayer",
+      "type": "force",
+      "min_rating": 3,
+      "cost": 6,
+      "hp": 3,
+      "magic_requirement": "Medium",
+      "attack": "F v. F/1d10 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "mercenaries_force",
+      "name": "Mercenaries",
+      "type": "force",
+      "min_rating": 3,
+      "cost": 6,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "F v. F/1d8 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "siege_experts_force",
+      "name": "Siege Experts",
+      "type": "force",
+      "min_rating": 3,
+      "cost": 8,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "F v. W/1d8 damage",
+      "counterattack": "None",
+      "qualities": []
+    },
+    {
+      "id": "brilliant_general_force",
+      "name": "Brilliant General",
+      "type": "force",
+      "min_rating": 4,
+      "cost": 12,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "Special",
+      "counterattack": "Special",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "elite_troops_force",
+      "name": "Elite Troops",
+      "type": "force",
+      "min_rating": 4,
+      "cost": 8,
+      "hp": 8,
+      "magic_requirement": "None",
+      "attack": "F v. F/1d8 damage",
+      "counterattack": "1d8 damage",
+      "qualities": []
+    },
+    {
+      "id": "purity_rites_force",
+      "name": "Purity Rites",
+      "type": "force",
+      "min_rating": 4,
+      "cost": 8,
+      "hp": 6,
+      "magic_requirement": "Low",
+      "attack": "None",
+      "counterattack": "Special",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "undead_legion_force",
+      "name": "Undead Legion",
+      "type": "force",
+      "min_rating": 4,
+      "cost": 10,
+      "hp": 8,
+      "magic_requirement": "Medium",
+      "attack": "F v. F/1d8 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "apocalypse_engine_force",
+      "name": "Apocalypse Engine",
+      "type": "force",
+      "min_rating": 5,
+      "cost": 18,
+      "hp": 8,
+      "magic_requirement": "Medium",
+      "attack": "F v. F/2d8 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "battle_mages_force",
+      "name": "Battle Mages",
+      "type": "force",
+      "min_rating": 5,
+      "cost": 14,
+      "hp": 6,
+      "magic_requirement": "High",
+      "attack": "F v. F/2d6 damage",
+      "counterattack": "1d8 damage",
+      "qualities": []
+    },
+    {
+      "id": "monster_riders_force",
+      "name": "Monster Riders",
+      "type": "force",
+      "min_rating": 5,
+      "cost": 14,
+      "hp": 8,
+      "magic_requirement": "Low",
+      "attack": "F v. F/1d10 damage",
+      "counterattack": "1d8 damage",
+      "qualities": []
+    },
+    {
+      "id": "fortifications_force",
+      "name": "Fortifications",
+      "type": "force",
+      "min_rating": 6,
+      "cost": 20,
+      "hp": 16,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "1d12 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "legendary_hero_force",
+      "name": "Legendary Hero",
+      "type": "force",
+      "min_rating": 6,
+      "cost": 20,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "F v. F/1d10 damage",
+      "counterattack": "1d10 damage",
+      "qualities": []
+    },
+    {
+      "id": "war_academy_force",
+      "name": "War Academy",
+      "type": "force",
+      "min_rating": 6,
+      "cost": 16,
+      "hp": 10,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "golem_army_force",
+      "name": "Golem Army",
+      "type": "force",
+      "min_rating": 7,
+      "cost": 30,
+      "hp": 10,
+      "magic_requirement": "High",
+      "attack": "F v. F/2d10 damage",
+      "counterattack": "1d10 damage",
+      "qualities": []
+    },
+    {
+      "id": "invincible_warlord_force",
+      "name": "Invincible Warlord",
+      "type": "force",
+      "min_rating": 7,
+      "cost": 25,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "F v. F/2d10 damage",
+      "counterattack": "1d10 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "terrorbeast_force",
+      "name": "Terrorbeast",
+      "type": "force",
+      "min_rating": 7,
+      "cost": 20,
+      "hp": 6,
+      "magic_requirement": "Medium",
+      "attack": "F v. F/2d8 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "dragon_force",
+      "name": "Dragon",
+      "type": "force",
+      "min_rating": 8,
+      "cost": 40,
+      "hp": 10,
+      "magic_requirement": "High",
+      "attack": "F v. F/2d12 damage",
+      "counterattack": "2d10 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "theurgic_enforcer_force",
+      "name": "Theurgic Enforcer",
+      "type": "force",
+      "min_rating": 8,
+      "cost": 35,
+      "hp": 8,
+      "magic_requirement": "High",
+      "attack": "F v. F/2d10 damage",
+      "counterattack": "2d8 damage",
+      "qualities": []
+    },
+    {
+      "id": "hired_bodyguards_wealth",
+      "name": "Hired Bodyguards",
+      "type": "wealth",
+      "min_rating": 1,
+      "cost": 1,
+      "hp": 3,
+      "magic_requirement": "None",
+      "attack": "W v. F/1d4 damage",
+      "counterattack": "1d4 damage",
+      "qualities": []
+    },
+    {
+      "id": "informers_wealth",
+      "name": "Informers",
+      "type": "wealth",
+      "min_rating": 1,
+      "cost": 2,
+      "hp": 3,
+      "magic_requirement": "None",
+      "attack": "W v. C/1d4 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Subtle"
+      ]
+    },
+    {
+      "id": "petty_merchants_wealth",
+      "name": "Petty Merchants",
+      "type": "wealth",
+      "min_rating": 1,
+      "cost": 2,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d4 damage",
+      "counterattack": "1d4 damage",
+      "qualities": []
+    },
+    {
+      "id": "monopolists_wealth",
+      "name": "Monopolists",
+      "type": "wealth",
+      "min_rating": 2,
+      "cost": 4,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d6 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "peddlers_and_factors_wealth",
+      "name": "Peddlers and Factors",
+      "type": "wealth",
+      "min_rating": 2,
+      "cost": 4,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d6 damage",
+      "counterattack": "1d4 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "shipping_combine_wealth",
+      "name": "Shipping Combine",
+      "type": "wealth",
+      "min_rating": 2,
+      "cost": 6,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d6 damage",
+      "counterattack": "1d4 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "caravan_masters_wealth",
+      "name": "Caravan Masters",
+      "type": "wealth",
+      "min_rating": 3,
+      "cost": 8,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d6 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "guild_masters_wealth",
+      "name": "Guild Masters",
+      "type": "wealth",
+      "min_rating": 3,
+      "cost": 8,
+      "hp": 8,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d8 damage",
+      "counterattack": "1d6 damage",
+      "qualities": []
+    },
+    {
+      "id": "magical_academy_wealth",
+      "name": "Magical Academy",
+      "type": "wealth",
+      "min_rating": 3,
+      "cost": 8,
+      "hp": 6,
+      "magic_requirement": "Medium",
+      "attack": "W v. W/1d8 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "merchant_prince_wealth",
+      "name": "Merchant Prince",
+      "type": "wealth",
+      "min_rating": 3,
+      "cost": 6,
+      "hp": 4,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d8 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "bank_wealth",
+      "name": "Bank",
+      "type": "wealth",
+      "min_rating": 4,
+      "cost": 12,
+      "hp": 10,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d8 damage",
+      "counterattack": "1d8 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "luxury_trade_wealth",
+      "name": "Luxury Trade",
+      "type": "wealth",
+      "min_rating": 4,
+      "cost": 10,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d8 damage",
+      "counterattack": "1d4 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "noble_patronage_wealth",
+      "name": "Noble Patronage",
+      "type": "wealth",
+      "min_rating": 4,
+      "cost": 8,
+      "hp": 6,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d6 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "tax_farmers_wealth",
+      "name": "Tax Farmers",
+      "type": "wealth",
+      "min_rating": 4,
+      "cost": 8,
+      "hp": 8,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d6 damage",
+      "counterattack": "1d6 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "monopoly_control_wealth",
+      "name": "Monopoly Control",
+      "type": "wealth",
+      "min_rating": 5,
+      "cost": 16,
+      "hp": 12,
+      "magic_requirement": "None",
+      "attack": "W v. W/2d6 damage",
+      "counterattack": "1d8 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "plantation_wealth",
+      "name": "Plantation",
+      "type": "wealth",
+      "min_rating": 5,
+      "cost": 14,
+      "hp": 10,
+      "magic_requirement": "None",
+      "attack": "W v. W/1d8 damage",
+      "counterattack": "1d8 damage",
+      "qualities": []
+    },
+    {
+      "id": "trade_hegemony_wealth",
+      "name": "Trade Hegemony",
+      "type": "wealth",
+      "min_rating": 5,
+      "cost": 16,
+      "hp": 10,
+      "magic_requirement": "None",
+      "attack": "W v. W/2d6 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "industrial_base_wealth",
+      "name": "Industrial Base",
+      "type": "wealth",
+      "min_rating": 6,
+      "cost": 20,
+      "hp": 14,
+      "magic_requirement": "None",
+      "attack": "W v. W/2d6 damage",
+      "counterattack": "1d8 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "master_artificer_wealth",
+      "name": "Master Artificer",
+      "type": "wealth",
+      "min_rating": 6,
+      "cost": 18,
+      "hp": 4,
+      "magic_requirement": "Medium",
+      "attack": "W v. W/2d8 damage",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "treasure_hoard_wealth",
+      "name": "Treasure Hoard",
+      "type": "wealth",
+      "min_rating": 6,
+      "cost": 20,
+      "hp": 12,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "ancient_ruin_mine_wealth",
+      "name": "Ancient Ruin Mine",
+      "type": "wealth",
+      "min_rating": 7,
+      "cost": 30,
+      "hp": 8,
+      "magic_requirement": "Low",
+      "attack": "W v. W/2d8 damage",
+      "counterattack": "1d10 damage",
+      "qualities": []
+    },
+    {
+      "id": "economic_stranglehold_wealth",
+      "name": "Economic Stranglehold",
+      "type": "wealth",
+      "min_rating": 7,
+      "cost": 25,
+      "hp": 15,
+      "magic_requirement": "None",
+      "attack": "W v. W/2d10 damage",
+      "counterattack": "1d8 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "royal_treasury_wealth",
+      "name": "Royal Treasury",
+      "type": "wealth",
+      "min_rating": 7,
+      "cost": 25,
+      "hp": 12,
+      "magic_requirement": "None",
+      "attack": "None",
+      "counterattack": "1d10 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "mercantile_empire_wealth",
+      "name": "Mercantile Empire",
+      "type": "wealth",
+      "min_rating": 8,
+      "cost": 40,
+      "hp": 16,
+      "magic_requirement": "None",
+      "attack": "W v. W/2d12 damage",
+      "counterattack": "1d10 damage",
+      "qualities": [
+        "Special"
+      ]
+    },
+    {
+      "id": "philosopher_s_stone_wealth",
+      "name": "Philosopher's Stone",
+      "type": "wealth",
+      "min_rating": 8,
+      "cost": 35,
+      "hp": 6,
+      "magic_requirement": "High",
+      "attack": "Special",
+      "counterattack": "None",
+      "qualities": [
+        "Special"
+      ]
+    }
+  ],
+  "creation_guidelines": {
+    "small": {
+      "best": [
+        3,
+        4
+      ],
+      "second": [
+        2,
+        3
+      ],
+      "worst": [
+        1,
+        2
+      ],
+      "assets": "As GM sees fit"
+    },
+    "medium": {
+      "best": [
+        5,
+        6
+      ],
+      "second": [
+        4,
+        5
+      ],
+      "worst": [
+        2,
+        3
+      ],
+      "assets": "2 primary + 2 others"
+    },
+    "large": {
+      "best": [
+        7,
+        8
+      ],
+      "second": [
+        6,
+        7
+      ],
+      "worst": [
+        3,
+        4
+      ],
+      "assets": "4 primary + 4 others"
+    }
+  },
+  "hp_table": [
+    {
+      "rating": 1,
+      "xp_cost": 0,
+      "hp_value": 1
+    },
+    {
+      "rating": 2,
+      "xp_cost": 2,
+      "hp_value": 2
+    },
+    {
+      "rating": 3,
+      "xp_cost": 4,
+      "hp_value": 4
+    },
+    {
+      "rating": 4,
+      "xp_cost": 6,
+      "hp_value": 6
+    },
+    {
+      "rating": 5,
+      "xp_cost": 9,
+      "hp_value": 9
+    },
+    {
+      "rating": 6,
+      "xp_cost": 12,
+      "hp_value": 12
+    },
+    {
+      "rating": 7,
+      "xp_cost": 16,
+      "hp_value": 16
+    },
+    {
+      "rating": 8,
+      "xp_cost": 20,
+      "hp_value": 20
+    }
+  ]
+}

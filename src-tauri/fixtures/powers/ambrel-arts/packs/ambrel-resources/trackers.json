@@ -1,0 +1,26 @@
+{
+  "name": "ambrel-resources",
+  "version": "1",
+  "extends": "trackers-base",
+  "provenance": "Ambrel test world, Final VM Run slice 5.",
+  "types": [
+    {
+      "id": "memory", "label": "Memory", "shape": "stock", "unit": "memories", "start": 6, "owner": "character", "shown": "player",
+      "meaning": "Remembrance a chimer can spend. Each chime working takes a memory, chosen by the working and never by the chimer: a face, a name, a song. At 0 there is nothing left to give and the working fails to ring.",
+      "thresholds": [
+        { "at": 2, "dir": "down", "label": "wearing thin", "line": "Faces and names slip: they reach for a memory and it is not where it was." },
+        { "at": 0, "dir": "down", "label": "spent", "line": "There is nothing left to give; the chime rings hollow in their hand." }
+      ]
+    },
+    {
+      "id": "devotion", "label": "Devotion", "shape": "stock", "unit": "favour", "start": 4, "owner": "character", "shown": "player",
+      "meaning": "The favour of the Nine Hours a person has stored through prayer, fasting and rites. Miracles spend it. A day of faithful hours earns a little back; it cannot be borrowed.",
+      "thresholds": [{ "at": 1, "dir": "down", "label": "running dry", "line": "The Hours feel far away; the words come but nothing answers them." }]
+    },
+    {
+      "id": "stamina", "label": "Stamina", "shape": "stock", "unit": "breaths", "start": 6, "owner": "character", "shown": "player",
+      "meaning": "Wind and strength for hard work. A fighting technique spends breaths; a proper rest gives them back. At 0 the body will not do one more hard thing.",
+      "thresholds": [{ "at": 1, "dir": "down", "label": "winded", "line": "Their breath is short and their arms heavy." }]
+    }
+  ]
+}

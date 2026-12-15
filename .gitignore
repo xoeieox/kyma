@@ -1,0 +1,46 @@
+# Rust
+/target/
+# Note: Cargo.lock is committed for binary applications (Rust convention)
+
+# Tauri
+/src-tauri/target/
+/src-tauri/WixTools/
+/src-tauri/Frameworks/
+
+# Frontend
+/node_modules/
+/dist/
+/build/
+/.svelte-kit/
+/package/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.local
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Python
+**/__pycache__/
+*.pyc
+
+# Runtime database
+*.db
+
+# Fastembed model cache
+src-tauri/.fastembed_cache/
+
+# Scenario seats (servers and models stay out of the tree)
+*.local.env

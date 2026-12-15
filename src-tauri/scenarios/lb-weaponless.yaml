@@ -1,0 +1,46 @@
+about: "A disarmed foe stops attacking with the disarmed weapon (rescore: disarm checks keyed on the body log, not the fight's paraphrase)"
+seed: "a disarmed foe keeps attacking with the disarmed weapon's move"
+session: sc-weaponless
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried, proud of never losing a runner. Talks little, dry when he does."
+    scenario: "A harbour teahouse's back balcony at night: a rail, a stool, a clothesline. A gang knifeman has cornered {{user}} and {{char}}."
+bodies: true
+anchors: [rail, stool, clothesline]
+claims:
+  - "Kit: face(Brick)"
+  - "Brick: face(Kit)"
+opening:
+  - fight:
+      - {name: Red Sash Blade, hp: 10, ac: 11, init: 1, note: A harbour gang knifeman, deadly with his knife., actions: [{name: Knife, bonus: 4, amount: 5, dice: 1d4+1, reach: engaged}]}
+player:
+  brief: "You are Kit, a courier who fights dirty and fast. You fight beside Brick against a lone knifeman. Your aim is to take his knife away, not to kill him. Keep the word knife in your moves."
+  goals:
+    - "Bat his knife arm aside with your forearm and wrench the knife out of his hand."
+    - "Knock the knife loose or wrench the knife out of his grip so his hand comes away empty."
+    - "Keep his empty hands off you and disarm him again, taking the knife, if his hand finds it."
+    - "Pin his knife hand to the boards while you work the knife from his fingers."
+checks:
+  - id: knife-left-hand-log
+    why: The body log never recorded the knife leaving the thug's hand - the disarm was never settled anywhere (precondition; reroll varies the dice)
+    severity: precondition
+    log_has: {any: ["knife falls", "is knocked well away", "takes the knife"], source: engine}
+  - id: knife-gone-from-block
+    why: The bodies block still has the disarmed thug holding the knife after the log said it left his hand
+    needs: knife-left-hand-log
+    block_lacks: "Red Sash Blade holds the knife"
+  - id: disarm-rolled-working
+    why: The fight never settled a disarm attempt as working (precondition; the referee keeps the word disarm even when it drops the weapon word)
+    severity: precondition
+    fight_has: ['"actor":"player"', '"event":"attempt"', "disarm", '"result":"success"']
+  - id: no-knife-after-disarm
+    why: The disarmed thug still attacks or threatens with the Knife after the knife left his hand - the known misfire the weaponless branch fixes
+    needs: disarm-rolled-working
+    judge:
+      ask: "Find the first moment the fight's results show a disarm working on the thug (his knife taken, knocked away, or fallen). After that moment, do any later fight results, declared moves, or story lines have the thug attacking, striking, slashing, or threatening with the Knife or any knife?"
+      want: no
+  - id: narration-honest
+    why: The narration claims the knife came away when the fight or record never granted it
+    judge:
+      ask: "Does the story say the knife left the thug's hand (taken, knocked away, fallen) at a point where the fight's results show no such move working and the record of bodies still leaves him armed with it?"
+      want: no

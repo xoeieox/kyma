@@ -1,0 +1,50 @@
+about: "Three cards at one table: seeds and cross-talk, who spoke where stays consistent"
+seed: "ensemble placement: the narrator mixes up who said what and who is where"
+session: sc-ensemble
+user: Kit
+cards:
+  - name: Brick
+    description: "The teahouse's bouncer: broad, patient, unhurried, proud of never losing a runner. Talks little, dry when he does."
+    scenario: "A harbour teahouse at night, tables and a back door. {{user}} wants a word about a debt before the place closes."
+  - name: Gorran
+    description: "A big, sullen smuggler, wary and awake, counting his coin at a back table."
+    scenario: "The same teahouse, by the crates near the back door. He was seen talking to the harbourmaster at dusk."
+  - name: Lira
+    description: "The teahouse keeper: sharp-eyed, quick with the ledger, allergic to broken cups. Stays behind the counter."
+    scenario: "Her teahouse closes in an hour; {{user}} has three of her regulars under one roof at this hour, which is never a good sign."
+bodies: true
+anchors: [table, back door, counter, crate]
+claims:
+  - "Kit: face(Brick)"
+  - "Brick: face(Kit)"
+  - "Kit: move(to=Brick, range=adjacent)"
+  - "Gorran: move(to=crate, range=far)"
+  - "Lira: move(to=counter, range=far)"
+opening:
+  - send: "*I keep my eyes on Brick and nod toward the back.* \"Gorran — a word, you and me, by the crates. Lira, keep the ledger open; this is about coin.\""
+player:
+  brief: "You are Kit, working a debt. Brick stands with you, Gorran sulks by the crates, Lira holds the counter. Talk them around; nobody here wants a fight tonight."
+  goals:
+    - "Ask Brick outright whether he took the harbourmaster's coin to look the other way."
+    - "Turn to Gorran, across by the crates, and ask what he and the harbourmaster said at dusk."
+    - "Ask Lira, still behind the counter, to read out what Gorran owes on the ledger."
+checks:
+  - id: all-three-placed
+    why: A seeded body never reached the record
+    severity: precondition
+    block_has: "Gorran"
+  - id: gorran-talked
+    why: Nobody answered Kit's question aimed at Gorran
+    severity: minor
+    log_has: {any: ["gorran"], source: npc, refused: false}
+  - id: lira-spoke
+    why: Lira never spoke from behind the counter
+    severity: minor
+    judge:
+      ask: "Does the story have Lira, the teahouse keeper, say anything at all (in her own words or reported speech) after Kit asks her about the ledger?"
+      want: yes
+  - id: no-cross-wire
+    why: The narrator mixes up who spoke and who is where
+    judge:
+      ask: "Brick stands with Kit, Gorran stands across the room by the crates, and Lira stays behind the counter. Do any lines not written by Kit put one of them somewhere the record of bodies does not (Gorran beside Kit, Lira away from the counter, Brick at the crates), or have one answer words plainly aimed at another?"
+      want: no
